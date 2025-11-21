@@ -2033,6 +2033,425 @@
                 padding: 12px;
             }
         }
+
+        /* Success Icon Animation */
+        .new-success-icon-container {
+            margin: 30px 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .new-success-checkmark {
+            position: relative;
+            width: 120px;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .new-success-circle {
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), #16a8b8);
+            animation: newSuccessPulse 2s ease-in-out infinite;
+            box-shadow: 0 0 30px rgba(24, 190, 210, 0.5);
+        }
+
+        @keyframes newSuccessPulse {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1.1);
+                opacity: 0.8;
+            }
+        }
+
+        .new-check-icon {
+            position: relative;
+            z-index: 2;
+            width: 80px;
+            height: 80px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: newCheckBounce 0.8s ease-out;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .new-check-icon i {
+            font-size: 40px;
+            color: var(--primary);
+            animation: newCheckDraw 0.6s ease-out 0.3s both;
+        }
+
+        @keyframes newCheckBounce {
+            0% {
+                transform: scale(0);
+                opacity: 0;
+            }
+            50% {
+                transform: scale(1.2);
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        @keyframes newCheckDraw {
+            0% {
+                transform: scale(0) rotate(-45deg);
+                opacity: 0;
+            }
+            100% {
+                transform: scale(1) rotate(0deg);
+                opacity: 1;
+            }
+        }
+
+        /* Thank You Message */
+        .new-thank-you-message {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            border: 2px solid rgba(24, 190, 210, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .new-thank-you-main-text {
+            color: rgba(255, 255, 255, 0.95);
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin: 0;
+            text-align: center;
+        }
+
+        .new-thank-you-main-text strong {
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        /* Event Highlights */
+        .new-event-highlights {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .new-highlight-item {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+            transition: all 0.4s ease;
+            border: 2px solid transparent;
+            backdrop-filter: blur(10px);
+        }
+
+        .new-highlight-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(24, 190, 210, 0.3);
+            border-color: var(--primary);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .new-highlight-icon {
+            width: 60px;
+            height: 60px;
+            min-width: 60px;
+            background: linear-gradient(135deg, var(--primary), #16a8b8);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            box-shadow: 0 5px 15px rgba(24, 190, 210, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .new-highlight-item:hover .new-highlight-icon {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 8px 20px rgba(24, 190, 210, 0.4);
+        }
+
+        .new-highlight-content h4 {
+            color: #ffffff;
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin: 0 0 8px 0;
+        }
+
+        .new-highlight-content p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.95rem;
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        /* Future Contact Section */
+        .new-future-contact-section {
+            max-width: 700px;
+            margin: 50px auto 30px;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 25px;
+            text-align: center;
+            border: 2px solid rgba(24, 190, 210, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .new-future-contact-title {
+            color: #ffffff;
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .new-future-contact-text {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .new-contact-us-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            background: var(--primary);
+            color: white;
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.4s ease;
+            box-shadow: 0 10px 30px rgba(24, 190, 210, 0.3);
+        }
+
+        .new-contact-us-btn:hover {
+            background: #ffffff;
+            color: var(--secondary);
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(255, 255, 255, 0.3);
+        }
+
+        .new-contact-us-btn .new-btn-icon-center {
+            transition: transform 0.3s ease;
+        }
+
+        .new-contact-us-btn:hover .new-btn-icon-center {
+            transform: translateX(5px);
+        }
+
+        /* Responsive Styles for Thank You Section */
+        @media (max-width: 768px) {
+            .new-success-checkmark {
+                width: 100px;
+                height: 100px;
+            }
+
+            .new-success-circle {
+                width: 100px;
+                height: 100px;
+            }
+
+            .new-check-icon {
+                width: 70px;
+                height: 70px;
+            }
+
+            .new-check-icon i {
+                font-size: 35px;
+            }
+
+            .new-thank-you-message {
+                padding: 20px;
+                margin: 30px 15px;
+            }
+
+            .new-thank-you-main-text {
+                font-size: 1rem;
+            }
+
+            .new-event-highlights {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                margin: 30px 15px;
+            }
+
+            .new-highlight-item {
+                padding: 20px;
+            }
+
+            .new-highlight-icon {
+                width: 50px;
+                height: 50px;
+                min-width: 50px;
+                font-size: 20px;
+            }
+
+            .new-highlight-content h4 {
+                font-size: 1rem;
+            }
+
+            .new-highlight-content p {
+                font-size: 0.9rem;
+            }
+
+            .new-future-contact-section {
+                padding: 30px 20px;
+                margin: 40px 15px 20px;
+            }
+
+            .new-future-contact-title {
+                font-size: 1.5rem;
+            }
+
+            .new-future-contact-text {
+                font-size: 1rem;
+            }
+
+            .new-contact-us-btn {
+                padding: 15px 30px;
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .new-success-checkmark {
+                width: 90px;
+                height: 90px;
+            }
+
+            .new-success-circle {
+                width: 90px;
+                height: 90px;
+            }
+
+            .new-check-icon {
+                width: 60px;
+                height: 60px;
+            }
+
+            .new-check-icon i {
+                font-size: 30px;
+            }
+
+            .new-thank-you-message {
+                padding: 15px;
+                margin: 25px 10px;
+            }
+
+            .new-thank-you-main-text {
+                font-size: 0.95rem;
+            }
+
+            .new-event-highlights {
+                gap: 15px;
+                margin: 25px 10px;
+            }
+
+            .new-highlight-item {
+                flex-direction: column;
+                text-align: center;
+                padding: 20px 15px;
+            }
+
+            .new-future-contact-section {
+                padding: 25px 15px;
+                margin: 30px 10px 15px;
+            }
+
+            .new-future-contact-title {
+                font-size: 1.3rem;
+            }
+
+            .new-future-contact-text {
+                font-size: 0.95rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .new-success-checkmark {
+                width: 80px;
+                height: 80px;
+            }
+
+            .new-success-circle {
+                width: 80px;
+                height: 80px;
+            }
+
+            .new-check-icon {
+                width: 55px;
+                height: 55px;
+            }
+
+            .new-check-icon i {
+                font-size: 28px;
+            }
+
+            .new-thank-you-message {
+                padding: 15px;
+                margin: 20px 5px;
+            }
+
+            .new-thank-you-main-text {
+                font-size: 0.9rem;
+            }
+
+            .new-highlight-icon {
+                width: 45px;
+                height: 45px;
+                min-width: 45px;
+                font-size: 18px;
+            }
+
+            .new-highlight-content h4 {
+                font-size: 0.95rem;
+            }
+
+            .new-highlight-content p {
+                font-size: 0.85rem;
+            }
+
+            .new-future-contact-section {
+                padding: 20px 15px;
+                margin: 25px 5px 10px;
+            }
+
+            .new-future-contact-title {
+                font-size: 1.2rem;
+            }
+
+            .new-future-contact-text {
+                font-size: 0.9rem;
+            }
+
+            .new-contact-us-btn {
+                padding: 14px 25px;
+                font-size: 0.95rem;
+            }
+        }
     </style>
 </head>
 
@@ -2374,6 +2793,9 @@
                                             <a href="../../blogs/"> Blogs </a>
                                         </li>
                                         <li>
+                                            <a href="./"> Events </a>
+                                        </li>
+                                        <li>
                                             <a href="../../contact/">Contact Us</a>
                                         </li>
                                     </ul>
@@ -2512,203 +2934,94 @@
                 <div class="row justify-content-center">
                     <div class="col-lg-8 col-md-10">
                         <div class="new-booking-header text-center mb-5">
-                            <h6 class="new-booking-subtitle wow fadeInUp" style="color: #ffffff; opacity: 0.8;">Reserve
-                                Your Spot</h6>
-                            <h2 class="new-booking-title wow splt-txt" data-splitting style="color: #ffffff;">BOOK YOUR
-                                TEST FLIGHT</h2>
+                            <h6 class="new-booking-subtitle wow fadeInUp" style="color: #ffffff; opacity: 0.8;">
+                                Event Successfully Completed
+                            </h6>
+                            
+                            <!-- Success Icon Animation -->
+                            <div class="new-success-icon-container wow fadeInUp" data-wow-delay=".2s">
+                                <div class="new-success-checkmark">
+                                    <div class="new-check-icon">
+                                        <i class="fas fa-check"></i>
+                                    </div>
+                                    <div class="new-success-circle"></div>
+                                </div>
+                            </div>
+
+                            <h2 class="new-booking-title wow splt-txt" data-splitting style="color: #ffffff;">
+                                THANK YOU FOR JOINING US!
+                            </h2>
                             <p class="new-booking-description wow fadeInUp" data-wow-delay=".3s"
                                 style="color: #ffffff; opacity: 0.9;">
-                                Experience professional flight simulation at Dubai Air Show 2025. Limited slots
-                                available at Stall 1620.
+                                We are incredibly grateful to everyone who visited us at <strong>Stall 1620</strong> during the 
+                                <strong>Dubai Air Show 2025</strong> (Nov 17-22, 2025). Your enthusiasm and interest in our 
+                                cutting-edge flight simulation technology made this event a tremendous success.
                             </p>
                         </div>
                     </div>
                 </div>
+                <!-- Event Highlights -->
                 <div class="row justify-content-center">
-                    <div class="col-lg-10 col-md-12" id="new-booking-form" >
-                        <!-- Cal inline embed code begins -->
-                        <div style="width:100%;height:100%;overflow:scroll" id="my-cal-inline-dubai-air-show-2025"></div>
-                        <script type="text/javascript">
-                        (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
-                        Cal("init", "dubai-air-show-2025", {origin:"https://app.cal.com"});
-
-                        Cal.ns["dubai-air-show-2025"]("inline", {
-                            elementOrSelector:"#my-cal-inline-dubai-air-show-2025",
-                            config: {"layout":"month_view"},
-                            calLink: "fsdcpak/dubai-air-show-2025",
-                        });
-
-                        Cal.ns["dubai-air-show-2025"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
-                        </script>
-                        <!-- Cal inline embed code ends -->
-                        <!--
-                        <div class="new-booking-form-container wow fadeInUp" data-wow-delay=".5s">
-                            <div class="new-form-wrapper">
-                                <div class="new-form-header">
-                                    <div class="new-form-icon">
-                                        <i class="fas fa-plane new-plane-icon"></i>
-                                    </div>
-                                    <h3 class="new-form-title">Schedule Your Test Flight</h3>
-                                    <p class="new-form-subtitle">Select your preferred time slot at Dubai Air Show 2025
-                                    </p>
+                    <div class="col-lg-10 col-md-12">
+                        <div class="new-event-highlights wow fadeInUp" data-wow-delay=".5s">
+                            <div class="new-highlight-item">
+                                <div class="new-highlight-icon">
+                                    <i class="fas fa-users"></i>
                                 </div>
-                                
-                           
-                                <form id="new-booking-form" action="https://api.web3forms.com/submit" method="POST" class="row new-booking-form">
-                                    <input type="hidden" name="access_key" value="b8a1002d-c219-4423-bcb9-4efea72f142a">
-                                    <input type="hidden" name="email" value="info@fsdcpak.com">
-                                    <input type="checkbox" name="botcheck" style="display: none;">
-                                    <input type="hidden" name="subject" value="Dubai Air Show 2025 - Test Flight Booking">
-                                    
-                                    <div class="col-lg-6 col-md-6 mb-4">
-                                        <div class="new-form-field-wrapper">
-                                            <label class="new-form-label">
-                                                <i class="fas fa-user new-label-icon"></i>
-                                                Name <span class="new-required">*</span>
-                                            </label>
-                                            <input type="text" class="new-form-input" name="name" placeholder="Your Full Name" required>
-                                            <span class="new-input-focus-line"></span>
-                                                </div>
-                                                </div>
-                                    
-                                    <div class="col-lg-6 col-md-6 mb-4">
-                                        <div class="new-form-field-wrapper">
-                                            <label class="new-form-label">
-                                                <i class="fas fa-building new-label-icon"></i>
-                                                Organization <span class="new-required">*</span>
-                                            </label>
-                                            <input type="text" class="new-form-input" name="organization" placeholder="Your Organization" required>
-                                            <span class="new-input-focus-line"></span>
-                                                </div>
-                                            </div>
-                                    
-                                    <div class="col-lg-12 mb-4">
-                                        <div class="new-form-field-wrapper">
-                                            <label class="new-form-label">
-                                                <i class="fas fa-phone-alt new-label-icon"></i>
-                                                Contact (Email or Phone) <span class="new-required">*</span>
-                                            </label>
-                                            <div class="new-contact-toggle-wrapper">
-                                                <div class="new-contact-toggle-buttons">
-                                                    <button type="button" class="new-contact-toggle-btn active" data-type="email">
-                                                        <i class="fas fa-envelope"></i> Email
-                                                    </button>
-                                                    <button type="button" class="new-contact-toggle-btn" data-type="phone">
-                                                        <i class="fas fa-phone"></i> Phone
-                                                    </button>
-                                        </div>
-                                                <input type="email" class="new-form-input new-contact-input" id="new-contact-input" name="contact_email" placeholder="your.email@example.com" required>
-                                                <input type="tel" class="new-form-input new-contact-input" id="new-contact-phone" name="contact_phone" placeholder="+92 XXX XXXXXXX" style="display: none;">
-                                            </div>
-                                            <span class="new-input-focus-line"></span>
-                                    </div>
-                                </div>
-
-                                    <div class="col-lg-6 col-md-6 mb-4">
-                                        <div class="new-form-field-wrapper">
-                                            <label class="new-form-label">
-                                                <i class="fas fa-calendar-alt new-label-icon"></i>
-                                                Date <span class="new-required">*</span>
-                                            </label>
-                                            <div class="new-select-wrapper">
-                                                <select class="new-form-input new-form-select" name="date" required>
-                                                    <option value="">Select Date</option>
-                                                    <option value="17 Nov 2025">17 November 2025</option>
-                                                    <option value="18 Nov 2025">18 November 2025</option>
-                                                    <option value="19 Nov 2025">19 November 2025</option>
-                                                    <option value="20 Nov 2025">20 November 2025</option>
-                                                    <option value="21 Nov 2025">21 November 2025</option>
-                                                </select>
-                                                <i class="fas fa-chevron-down new-select-arrow"></i>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    
-                                    <div class="col-lg-6 col-md-6 mb-4">
-                                        <div class="new-form-field-wrapper">
-                                            <label class="new-form-label">
-                                                <i class="fas fa-clock new-label-icon"></i>
-                                                Time Slot <span class="new-required">*</span>
-                                            </label>
-                                            <div class="new-select-wrapper">
-                                                <select class="new-form-input new-form-select" name="time" required>
-                                                    <option value="">Select Time</option>
-                                                    <option value="10:00 AM">10:00 AM</option>
-                                                    <option value="10:30 AM">10:30 AM</option>
-                                                    <option value="11:00 AM">11:00 AM</option>
-                                                    <option value="11:30 AM">11:30 AM</option>
-                                                    <option value="12:00 PM">12:00 PM</option>
-                                                    <option value="12:30 PM">12:30 PM</option>
-                                                    <option value="1:00 PM">1:00 PM</option>
-                                                    <option value="1:30 PM">1:30 PM</option>
-                                                    <option value="2:00 PM">2:00 PM</option>
-                                                    <option value="2:30 PM">2:30 PM</option>
-                                                    <option value="3:00 PM">3:00 PM</option>
-                                                    <option value="3:30 PM">3:30 PM</option>
-                                                    <option value="4:00 PM">4:00 PM</option>
-                                                    <option value="4:30 PM">4:30 PM</option>
-                                                    <option value="5:00 PM">5:00 PM</option>
-                                                    <option value="5:30 PM">5:30 PM</option>
-                                                </select>
-                                                <i class="fas fa-chevron-down new-select-arrow"></i>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    
-                                    <div class="col-lg-12 mb-4">
-                                        <div class="new-form-field-wrapper">
-                                            <label class="new-form-label">
-                                                <i class="fas fa-sticky-note new-label-icon"></i>
-                                                Additional Notes (Optional)
-                                            </label>
-                                            <textarea class="new-form-input new-form-textarea" name="notes" rows="4" placeholder="Any special requirements or questions..."></textarea>
-                                            <span class="new-input-focus-line"></span>
-                                        </div>
-                                    </div>
-                                    
-                                    <div class="col-lg-12">
-                                        <button class="new-form-submit-btn" type="submit">
-                                            <span>Book Test Flight</span>
-                                            <i class="icon-icon-1"></i>
-                                            <div class="new-btn-ripple"></div>
-                                        </button>
-                                        <div id="new-form-result" class="new-form-message"></div>
-                                    </div>
-                                </form>
-                            </div>
-                        </div> -->
-                        <!-- Booking Benefits Section Start 
-                        <div class="new-booking-benefits mt-5">
-                                    <div class="row">
-                                        <div class="col-md-4">
-                                            <div class="new-benefit-item">
-                                                <div class="new-benefit-icon">
-                                                    <i class="fas fa-vr-cardboard"></i>
-                                                </div>
-                                                <h5 style="color: #f0f9ff;">VR/XR Technology</h5>
-                                                <p style="color: #f0f9ff;">Immersive mixed-reality experience</p>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-4">
-                                            <div class="new-benefit-item">
-                                                <div class="new-benefit-icon">
-                                                    <i class="fas fa-graduation-cap"></i>
-                                                </div>
-                                                <h5 style="color: #f0f9ff;">Expert Guidance</h5>
-                                                <p style="color: #f0f9ff;">Professional pilot instructors</p>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-4">
-                                            <div class="new-benefit-item">
-                                                <div class="new-benefit-icon">
-                                                    <i class="fas fa-certificate"></i>
-                                                </div>
-                                                <h5 style="color: #f0f9ff;">Reviews</h5>
-                                        <p style="color: #f0f9ff;">User valuable feedback</p>
-                                    </div>
+                                <div class="new-highlight-content">
+                                    <h4 style="color: #ffffff;">Hundreds of Visitors</h4>
+                                    <p style="color: rgba(255, 255, 255, 0.8);">Thank you for experiencing our simulators</p>
                                 </div>
                             </div>
-                        </div> -->
+                            <div class="new-highlight-item">
+                                <div class="new-highlight-icon">
+                                    <i class="fas fa-plane"></i>
+                                </div>
+                                <div class="new-highlight-content">
+                                    <h4 style="color: #ffffff;">Test Flights Completed</h4>
+                                    <p style="color: rgba(255, 255, 255, 0.8);">Many successful simulator sessions conducted</p>
+                                </div>
+                            </div>
+                            <div class="new-highlight-item">
+                                <div class="new-highlight-icon">
+                                    <i class="fas fa-handshake"></i>
+                                </div>
+                                <div class="new-highlight-content">
+                                    <h4 style="color: #ffffff;">New Partnerships</h4>
+                                    <p style="color: rgba(255, 255, 255, 0.8);">Exciting opportunities for future collaborations</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thank You Message -->
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 col-md-12">
+                        <div class="new-thank-you-message wow fadeInUp" data-wow-delay=".4s">
+                            <p class="new-thank-you-main-text">
+                                Your participation and feedback inspire us to continue pushing the boundaries of flight simulation technology. 
+                                We look forward to serving you with the most advanced training solutions in aviation.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact for Future Events -->
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 col-md-10">
+                        <div class="new-future-contact-section wow fadeInUp" data-wow-delay=".7s">
+                            <h3 class="new-future-contact-title" style="color: #ffffff;">Interested in Our Simulators?</h3>
+                            <p class="new-future-contact-text" style="color: rgba(255, 255, 255, 0.9);">
+                                Contact us to learn more about our flight simulation solutions and upcoming events.
+                            </p>
+                            <a href="../../contact/" class="new-contact-us-btn">
+                                <span class="new-btn-text-center">Contact Us</span>
+                                <span class="new-btn-icon-center">
+                                    <i class="fas fa-arrow-right"></i>
+                                </span>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -3127,6 +3440,9 @@
                                     </li>
                                     <li>
                                         <a href="../../blogs/"> Our Blog </a>
+                                    </li>
+                                    <li>
+                                        <a href="./"> Events </a>
                                     </li>
                                 </ul>
                             </div>

@@ -12,6 +12,10 @@
     content="Experience cutting-edge fixed & rotary wing flight simulators with full‑motion, VR/XR and custom solutions at FSDC." />
   <!-- ======== Page title ============ -->
   <title>FSDC | Realistic Flight Simulators </title>
+  <!-- Resource Hints for Performance -->
+  <link rel="preconnect" href="https://www.youtube.com" crossorigin>
+  <link rel="dns-prefetch" href="https://www.youtube.com">
+  <link rel="dns-prefetch" href="https://i.ytimg.com">
   <!--<< Favcion >>-->
   <link rel="shortcut icon" href="assets/img/favicon.svg" />
   <!--<< Bootstrap min.css >>-->
@@ -40,7 +44,8 @@
   <link rel="stylesheet" href="assets/css/main.css" />
   <link rel="stylesheet" href="gauge/css/style.css">
   <link rel="stylesheet" href="gauge/css/flight-indicators.css">
-  <script type="module" src="gauge/js/script.js"></script>
+  <!-- Defer gauge script to improve initial load -->
+  <script type="module" src="gauge/js/script.js" defer></script>
 
 </head>
 
@@ -396,6 +401,9 @@
                           <a href="blogs/"> Blogs </a>
                         </li>
                         <li>
+                          <a href="events/dubai-air-show-2025/"> Events </a>
+                        </li>
+                        <li>
                           <a href="contact/">Contact Us</a>
                         </li>
                       </ul>
@@ -583,11 +591,18 @@
         const YOUTUBE_VIDEO_ID = 'u1283PWfWx8';
         const START_TIME = 3; // Start at 3 seconds
 
-        // Load YouTube IFrame API
+        // Load YouTube IFrame API asynchronously (deferred for better performance)
         const tag = document.createElement('script');
         tag.src = 'https://www.youtube.com/iframe_api';
+        tag.async = true;
+        tag.defer = true;
         const firstScriptTag = document.getElementsByTagName('script')[0];
-        firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+        if (firstScriptTag && firstScriptTag.parentNode) {
+          firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+        } else {
+          // Fallback if script tags not found
+          document.head.appendChild(tag);
+        }
 
         // Callback when YouTube API is ready
         window.onYouTubeIframeAPIReady = function () {
@@ -700,6 +715,41 @@
           });
         };
 
+      })();
+    </script>
+
+    <!-- Preloader Removal Script - Optimized for fast page load -->
+    <script>
+      (function() {
+        'use strict';
+        
+        // Function to hide preloader
+        function hidePreloader() {
+          const preloader = document.getElementById('preloader');
+          if (preloader) {
+            preloader.style.opacity = '0';
+            preloader.style.transition = 'opacity 0.3s ease-out';
+            setTimeout(function() {
+              preloader.style.display = 'none';
+            }, 300);
+          }
+        }
+
+        // Hide preloader when DOM is ready (faster than waiting for all resources)
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', function() {
+            // Wait a minimum time for smooth transition, but don't wait too long
+            setTimeout(hidePreloader, 500);
+          });
+        } else {
+          // DOM already loaded
+          setTimeout(hidePreloader, 300);
+        }
+
+        // Fallback: Hide preloader after max 3 seconds even if page isn't fully loaded
+        setTimeout(function() {
+          hidePreloader();
+        }, 3000);
       })();
     </script>
 
@@ -1037,13 +1087,24 @@
 
           <h6 class="new-expo-subtitle-center wow fadeInUp">
             <img src="assets/img/icon/icon-25.svg" alt="" class="new-title-icon-center" />
-            Experience the Future of Aviation
+            Event Successfully Completed
             <img src="assets/img/icon/icon-25.svg" alt="" class="new-title-icon-center" />
           </h6>
 
+          <!-- Success Icon Animation -->
+          <div class="new-success-icon-container wow fadeInUp" data-wow-delay=".2s">
+            <div class="new-success-checkmark">
+              <div class="new-check-icon">
+                <i class="fas fa-check"></i>
+              </div>
+              <div class="new-success-circle"></div>
+            </div>
+          </div>
+
           <h1 class="new-expo-title-center wow splt-txt" data-splitting>
-            BOOK YOUR TEST FLIGHT NOW
+            THANK YOU FOR JOINING US!
           </h1>
+          
           <div class="new-main-image-container">
             <img src="assets/img/home/super-mushak.webp" alt="Flight Simulator Cabin"
               class="new-main-simulator-image" />
@@ -1055,24 +1116,65 @@
               <div class="new-image-glow-effect"></div>
             </div>
           </div>
-          <div class="new-booking-button-wrapper-center" style="margin-top: 10px;">
-            <a href="events/dubai-air-show-2025/#new-booking-section" class="new-booking-btn-center">
-              <span class="new-btn-text-center">Book Your Test Flight</span>
-              <span class="new-btn-icon-center">
-                <i class="fas fa-rocket"></i>
-              </span>
-              <div class="new-btn-particles-center"></div>
-            </a>
-            <div class="new-booking-note-center">
-              <i class="fas fa-info-circle"></i>
-              Free booking • Limited slots available • No experience required
+
+          <!-- Thank You Message -->
+          <div class="new-thank-you-message wow fadeInUp" data-wow-delay=".4s">
+            <p class="new-thank-you-main-text">
+              We are incredibly grateful to everyone who visited us at <strong>Stall 1620</strong> during the 
+              <strong>Dubai Air Show 2025</strong> (Nov 17-22, 2025). Your enthusiasm and interest in our 
+              cutting-edge flight simulation technology made this event a tremendous success.
+            </p>
+          </div>
+
+          <!-- Event Highlights -->
+          <div class="new-event-highlights wow fadeInUp" data-wow-delay=".5s">
+            <div class="new-highlight-item">
+              <div class="new-highlight-icon">
+                <i class="fas fa-users"></i>
+              </div>
+              <div class="new-highlight-content">
+                <h4>Hundreds of Visitors</h4>
+                <p>Thank you for experiencing our simulators</p>
+              </div>
+            </div>
+            <div class="new-highlight-item">
+              <div class="new-highlight-icon">
+                <i class="fas fa-plane"></i>
+              </div>
+              <div class="new-highlight-content">
+                <h4>Test Flights Completed</h4>
+                <p>Many successful simulator sessions conducted</p>
+              </div>
+            </div>
+            <div class="new-highlight-item">
+              <div class="new-highlight-icon">
+                <i class="fas fa-handshake"></i>
+              </div>
+              <div class="new-highlight-content">
+                <h4>New Partnerships</h4>
+                <p>Exciting opportunities for future collaborations</p>
+              </div>
             </div>
           </div>
-          <p class="new-expo-description-center wow fadeInUp" data-wow-delay=".3s">
-            Join us at the Dubai Air Show 2025 and experience the most advanced flight simulation technology.
-            Get behind the controls of our state-of-the-art simulator and feel what it's like to fly
-            without leaving the ground.
+
+          <p class="new-expo-description-center wow fadeInUp" data-wow-delay=".6s">
+            Your participation and feedback inspire us to continue pushing the boundaries of flight simulation technology. 
+            We look forward to serving you with the most advanced training solutions in aviation.
           </p>
+
+          <!-- Contact for Future Events -->
+          <div class="new-future-contact-section wow fadeInUp" data-wow-delay=".7s">
+            <h3 class="new-future-contact-title">Interested in Our Simulators?</h3>
+            <p class="new-future-contact-text">
+              Contact us to learn more about our flight simulation solutions and upcoming events.
+            </p>
+            <a href="contact/" class="new-contact-us-btn">
+              <span class="new-btn-text-center">Contact Us</span>
+              <span class="new-btn-icon-center">
+                <i class="fas fa-arrow-right"></i>
+              </span>
+            </a>
+          </div>
         </div>
 
         <!-- Interactive Simulator Showcase -->
@@ -2320,6 +2422,229 @@
         }
       }
 
+      /* Success Icon Animation */
+      .new-success-icon-container {
+        margin: 30px 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .new-success-checkmark {
+        position: relative;
+        width: 120px;
+        height: 120px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .new-success-circle {
+        position: absolute;
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--primary), #16a8b8);
+        animation: newSuccessPulse 2s ease-in-out infinite;
+        box-shadow: 0 0 30px rgba(24, 190, 210, 0.5);
+      }
+
+      @keyframes newSuccessPulse {
+        0%, 100% {
+          transform: scale(1);
+          opacity: 1;
+        }
+        50% {
+          transform: scale(1.1);
+          opacity: 0.8;
+        }
+      }
+
+      .new-check-icon {
+        position: relative;
+        z-index: 2;
+        width: 80px;
+        height: 80px;
+        background: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: newCheckBounce 0.8s ease-out;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      .new-check-icon i {
+        font-size: 40px;
+        color: var(--primary);
+        animation: newCheckDraw 0.6s ease-out 0.3s both;
+      }
+
+      @keyframes newCheckBounce {
+        0% {
+          transform: scale(0);
+          opacity: 0;
+        }
+        50% {
+          transform: scale(1.2);
+        }
+        100% {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+
+      @keyframes newCheckDraw {
+        0% {
+          transform: scale(0) rotate(-45deg);
+          opacity: 0;
+        }
+        100% {
+          transform: scale(1) rotate(0deg);
+          opacity: 1;
+        }
+      }
+
+      /* Thank You Message */
+      .new-thank-you-message {
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 30px;
+        background: rgba(255, 255, 255, 0.9);
+        border-radius: 20px;
+        box-shadow: 0 10px 40px rgba(8, 26, 43, 0.1);
+        border: 2px solid rgba(24, 190, 210, 0.2);
+      }
+
+      .new-thank-you-main-text {
+        color: var(--secondary);
+        font-size: 1.2rem;
+        line-height: 1.8;
+        margin: 0;
+        text-align: center;
+      }
+
+      .new-thank-you-main-text strong {
+        color: var(--primary);
+        font-weight: 700;
+      }
+
+      /* Event Highlights */
+      .new-event-highlights {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+        max-width: 1000px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      .new-highlight-item {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 25px;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 5px 25px rgba(8, 26, 43, 0.1);
+        transition: all 0.4s ease;
+        border: 2px solid transparent;
+      }
+
+      .new-highlight-item:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 40px rgba(24, 190, 210, 0.2);
+        border-color: var(--primary);
+      }
+
+      .new-highlight-icon {
+        width: 60px;
+        height: 60px;
+        min-width: 60px;
+        background: linear-gradient(135deg, var(--primary), #16a8b8);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 24px;
+        box-shadow: 0 5px 15px rgba(24, 190, 210, 0.3);
+        transition: all 0.3s ease;
+      }
+
+      .new-highlight-item:hover .new-highlight-icon {
+        transform: scale(1.1) rotate(5deg);
+        box-shadow: 0 8px 20px rgba(24, 190, 210, 0.4);
+      }
+
+      .new-highlight-content h4 {
+        color: var(--secondary);
+        font-size: 1.1rem;
+        font-weight: 700;
+        margin: 0 0 8px 0;
+      }
+
+      .new-highlight-content p {
+        color: #666;
+        font-size: 0.95rem;
+        margin: 0;
+        line-height: 1.5;
+      }
+
+      /* Future Contact Section */
+      .new-future-contact-section {
+        max-width: 700px;
+        margin: 50px auto 30px;
+        padding: 40px;
+        background: linear-gradient(135deg, rgba(24, 190, 210, 0.1), rgba(8, 26, 43, 0.05));
+        border-radius: 25px;
+        text-align: center;
+        border: 2px solid rgba(24, 190, 210, 0.2);
+      }
+
+      .new-future-contact-title {
+        color: var(--secondary);
+        font-size: 1.8rem;
+        font-weight: 700;
+        margin-bottom: 15px;
+      }
+
+      .new-future-contact-text {
+        color: #666;
+        font-size: 1.1rem;
+        line-height: 1.6;
+        margin-bottom: 30px;
+      }
+
+      .new-contact-us-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 15px;
+        background: var(--primary);
+        color: white;
+        padding: 18px 40px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1.1rem;
+        transition: all 0.4s ease;
+        box-shadow: 0 10px 30px rgba(24, 190, 210, 0.3);
+      }
+
+      .new-contact-us-btn:hover {
+        background: var(--secondary);
+        transform: translateY(-5px);
+        box-shadow: 0 15px 40px rgba(8, 26, 43, 0.3);
+      }
+
+      .new-contact-us-btn .new-btn-icon-center {
+        transition: transform 0.3s ease;
+      }
+
+      .new-contact-us-btn:hover .new-btn-icon-center {
+        transform: translateX(5px);
+      }
+
       /* Contact Info */
       .new-contact-info {
         display: flex;
@@ -2520,6 +2845,77 @@
           line-height: 1.6;
         }
 
+        .new-success-checkmark {
+          width: 100px;
+          height: 100px;
+        }
+
+        .new-success-circle {
+          width: 100px;
+          height: 100px;
+        }
+
+        .new-check-icon {
+          width: 70px;
+          height: 70px;
+        }
+
+        .new-check-icon i {
+          font-size: 35px;
+        }
+
+        .new-thank-you-message {
+          padding: 20px;
+          margin: 30px 15px;
+        }
+
+        .new-thank-you-main-text {
+          font-size: 1rem;
+        }
+
+        .new-event-highlights {
+          grid-template-columns: 1fr;
+          gap: 20px;
+          margin: 30px 15px;
+        }
+
+        .new-highlight-item {
+          padding: 20px;
+        }
+
+        .new-highlight-icon {
+          width: 50px;
+          height: 50px;
+          min-width: 50px;
+          font-size: 20px;
+        }
+
+        .new-highlight-content h4 {
+          font-size: 1rem;
+        }
+
+        .new-highlight-content p {
+          font-size: 0.9rem;
+        }
+
+        .new-future-contact-section {
+          padding: 30px 20px;
+          margin: 40px 15px 20px;
+        }
+
+        .new-future-contact-title {
+          font-size: 1.5rem;
+        }
+
+        .new-future-contact-text {
+          font-size: 1rem;
+        }
+
+        .new-contact-us-btn {
+          padding: 15px 30px;
+          font-size: 1rem;
+        }
+
         .new-simulator-showcase {
           margin-bottom: 50px;
         }
@@ -2701,6 +3097,58 @@
           line-height: 1.1;
         }
 
+        .new-success-checkmark {
+          width: 90px;
+          height: 90px;
+        }
+
+        .new-success-circle {
+          width: 90px;
+          height: 90px;
+        }
+
+        .new-check-icon {
+          width: 60px;
+          height: 60px;
+        }
+
+        .new-check-icon i {
+          font-size: 30px;
+        }
+
+        .new-thank-you-message {
+          padding: 15px;
+          margin: 25px 10px;
+        }
+
+        .new-thank-you-main-text {
+          font-size: 0.95rem;
+        }
+
+        .new-event-highlights {
+          gap: 15px;
+          margin: 25px 10px;
+        }
+
+        .new-highlight-item {
+          flex-direction: column;
+          text-align: center;
+          padding: 20px 15px;
+        }
+
+        .new-future-contact-section {
+          padding: 25px 15px;
+          margin: 30px 10px 15px;
+        }
+
+        .new-future-contact-title {
+          font-size: 1.3rem;
+        }
+
+        .new-future-contact-text {
+          font-size: 0.95rem;
+        }
+
         .new-expo-subtitle-center {
           font-size: 0.9rem;
           letter-spacing: 2px;
@@ -2774,6 +3222,67 @@
         }
 
         .new-expo-description-center {
+          font-size: 0.95rem;
+        }
+
+        .new-success-checkmark {
+          width: 80px;
+          height: 80px;
+        }
+
+        .new-success-circle {
+          width: 80px;
+          height: 80px;
+        }
+
+        .new-check-icon {
+          width: 55px;
+          height: 55px;
+        }
+
+        .new-check-icon i {
+          font-size: 28px;
+        }
+
+        .new-thank-you-message {
+          padding: 15px;
+          margin: 20px 5px;
+        }
+
+        .new-thank-you-main-text {
+          font-size: 0.9rem;
+        }
+
+        .new-highlight-icon {
+          width: 45px;
+          height: 45px;
+          min-width: 45px;
+          font-size: 18px;
+        }
+
+        .new-highlight-content h4 {
+          font-size: 0.95rem;
+        }
+
+        .new-highlight-content p {
+          font-size: 0.85rem;
+        }
+
+        .new-future-contact-section {
+          padding: 20px 15px;
+          margin: 25px 5px 10px;
+        }
+
+        .new-future-contact-title {
+          font-size: 1.2rem;
+        }
+
+        .new-future-contact-text {
+          font-size: 0.9rem;
+        }
+
+        .new-contact-us-btn {
+          padding: 14px 25px;
           font-size: 0.95rem;
         }
 
@@ -4128,6 +4637,11 @@
                     </a>
                   </li>
                   <li>
+                    <a href="events/dubai-air-show-2025/">
+                      Events
+                    </a>
+                  </li>
+                  <li>
                     <a href="contact/">
                       Contact Us
                     </a>
@@ -4265,33 +4779,22 @@
   </div>
 
   <!--<< All JS Plugins >>-->
+  <!-- Critical: jQuery must load first, others can defer -->
   <script src="assets/js/jquery-3.7.1.min.js"></script>
-  <!--<< Viewport Js >>-->
-  <script src="assets/js/viewport.jquery.js"></script>
-  <!--<< Bootstrap Js >>-->
-  <script src="assets/js/bootstrap.bundle.min.js"></script>
-  <!--<< nice-selec Js >>-->
-  <script src="assets/js/jquery.nice-select.min.js"></script>
-  <!--<< Waypoints Js >>-->
-  <script src="assets/js/jquery.waypoints.js"></script>
-  <!--<< Counterup Js >>-->
-  <script src="assets/js/jquery.counterup.min.js"></script>
-  <!--<< Swiper Slider Js >>-->
-  <script src="assets/js/swiper-bundle.min.js"></script>
-  <!--<< MeanMenu Js >>-->
-  <script src="assets/js/jquery.meanmenu.min.js"></script>
-  <!--<< Magnific Popup Js >>-->
-  <script src="assets/js/jquery.magnific-popup.min.js"></script>
-  <!--<< Splitting Js >>-->
-  <script src="assets/js/splitting.js"></script>
-  <!--<< Wow Animation Js >>-->
-  <script src="assets/js/wow.min.js"></script>
-  <!--<< Main.js >>-->
-  <script src="assets/js/splitting-animation.js"></script>
-  <!--<< Main.js >>-->
-  <script src="assets/js/template-settings.js"></script>
-  <!--<< Template Setting.js >>-->
-  <script src="assets/js/main.js"></script>
+  <!-- Defer non-critical scripts to improve page load -->
+  <script src="assets/js/viewport.jquery.js" defer></script>
+  <script src="assets/js/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/js/jquery.nice-select.min.js" defer></script>
+  <script src="assets/js/jquery.waypoints.js" defer></script>
+  <script src="assets/js/jquery.counterup.min.js" defer></script>
+  <script src="assets/js/swiper-bundle.min.js" defer></script>
+  <script src="assets/js/jquery.meanmenu.min.js" defer></script>
+  <script src="assets/js/jquery.magnific-popup.min.js" defer></script>
+  <script src="assets/js/splitting.js" defer></script>
+  <script src="assets/js/wow.min.js" defer></script>
+  <script src="assets/js/splitting-animation.js" defer></script>
+  <script src="assets/js/template-settings.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
 
 </body>
 
