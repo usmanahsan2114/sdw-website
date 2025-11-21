@@ -1,0 +1,4298 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--<< Header Area >>-->
+
+<head>
+  <!-- ========== Meta Tags ========== -->
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="author" content="Gramentheme" />
+  <meta name="description"
+    content="Experience cutting-edge fixed & rotary wing flight simulators with full‑motion, VR/XR and custom solutions at FSDC." />
+  <!-- ======== Page title ============ -->
+  <title>FSDC | Realistic Flight Simulators </title>
+  <!--<< Favcion >>-->
+  <link rel="shortcut icon" href="assets/img/favicon.svg" />
+  <!--<< Bootstrap min.css >>-->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+  <!--<< All Min Css >>-->
+  <link rel="stylesheet" href="assets/css/all.min.css" />
+  <!--<< Animate.css >>-->
+  <link rel="stylesheet" href="assets/css/animate.css" />
+  <!--<< Magnific Popup.css >>-->
+  <link rel="stylesheet" href="assets/css/magnific-popup.css" />
+  <!--<< MeanMenu.css >>-->
+  <link rel="stylesheet" href="assets/css/meanmenu.css" />
+  <!--<< Swiper Bundle.css >>-->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css" />
+  <!--<< Splitting.css >>-->
+  <link rel="stylesheet" href="assets/css/splitting.css" />
+  <!--<< Nice Select.css >>-->
+  <link rel="stylesheet" href="assets/css/nice-select.css" />
+  <!-- box layout css -->
+  <link rel="stylesheet" href="assets/css/rtl.css" />
+  <!-- box layout css -->
+  <link rel="stylesheet" href="assets/css/box-layout.css" />
+  <!--<< Icomon.css >>-->
+  <link rel="stylesheet" href="assets/css/icomon.css" />
+  <!--<< Main.css >>-->
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="gauge/css/style.css">
+  <link rel="stylesheet" href="gauge/css/flight-indicators.css">
+  <script type="module" src="gauge/js/script.js"></script>
+
+</head>
+
+<body>
+  <div class="page-wrapper">
+    <!-- Preloader Start -->
+
+    <div id="preloader">
+      <svg class="svg-helicopterLoader" viewBox="0 0 200 200" width="200" height="200"
+        xmlns="http://www.w3.org/2000/svg">
+        <!-- Helicopter Body -->
+        <g class="helicopter-body">
+          <!-- Main Fuselage -->
+          <ellipse cx="100" cy="120" rx="45" ry="25" fill="#081a2b" stroke="#18bed2" stroke-width="2" />
+          
+          <!-- Cockpit -->
+          <ellipse cx="85" cy="115" rx="20" ry="15" fill="#18bed2" opacity="0.3" stroke="#18bed2" stroke-width="1" />
+          
+          <!-- Tail Boom -->
+          <rect x="140" y="115" width="35" height="10" fill="#081a2b" stroke="#18bed2" stroke-width="1" />
+          
+          <!-- Vertical Stabilizer -->
+          <polygon points="175,110 185,105 185,125 175,120" fill="#081a2b" stroke="#18bed2" stroke-width="1" />
+          
+          <!-- Landing Skids -->
+          <rect x="70" y="140" width="60" height="4" rx="2" fill="#18bed2" />
+          <rect x="75" y="138" width="8" height="8" rx="1" fill="#081a2b" />
+          <rect x="117" y="138" width="8" height="8" rx="1" fill="#081a2b" />
+        </g>
+
+        <!-- Main Rotor Hub -->
+        <circle cx="100" cy="100" r="8" fill="#081a2b" stroke="#18bed2" stroke-width="2" class="rotor-hub" />
+        
+        <!-- Main Rotor Blades -->
+        <g class="main-rotor" transform-origin="100 100">
+          <!-- Blade 1 -->
+          <rect x="20" y="98" width="160" height="4" rx="2" fill="#18bed2" opacity="0.9" />
+          <rect x="25" y="99" width="150" height="2" rx="1" fill="#ffffff" opacity="0.6" />
+          
+          <!-- Blade 2 -->
+          <rect x="98" y="20" width="4" height="160" rx="2" fill="#18bed2" opacity="0.9" />
+          <rect x="99" y="25" width="2" height="150" rx="1" fill="#ffffff" opacity="0.6" />
+        </g>
+
+        <!-- Tail Rotor Hub -->
+        <circle cx="180" cy="117" r="4" fill="#081a2b" stroke="#18bed2" stroke-width="1" class="tail-rotor-hub" />
+        
+        <!-- Tail Rotor Blades -->
+        <g class="tail-rotor" transform-origin="180 117">
+          <!-- Tail Blade 1 -->
+          <rect x="165" y="116" width="30" height="2" rx="1" fill="#18bed2" opacity="0.8" />
+          
+          <!-- Tail Blade 2 -->
+          <rect x="179" y="102" width="2" height="30" rx="1" fill="#18bed2" opacity="0.8" />
+          
+          <!-- Tail Blade 3 -->
+          <rect x="172" y="109" width="16" height="1.5" rx="0.5" fill="#ffffff" opacity="0.5"
+            transform="rotate(45 180 117)" />
+          
+          <!-- Tail Blade 4 -->
+          <rect x="172" y="125" width="16" height="1.5" rx="0.5" fill="#ffffff" opacity="0.5"
+            transform="rotate(-45 180 117)" />
+        </g>
+
+        <!-- Loading Text -->
+        <text x="100" y="170" text-anchor="middle" fill="#18bed2" font-family="Arial, sans-serif" font-size="12"
+          font-weight="bold">
+          FSDC AeroSolution
+        </text>
+        
+        <!-- Progress Dots -->
+        <g class="loading-dots">
+          <circle cx="85" cy="185" r="2" fill="#18bed2" opacity="0.4">
+            <animate attributeName="opacity" values="0.4;1;0.4" dur="1.5s" repeatCount="indefinite" begin="0s" />
+          </circle>
+          <circle cx="100" cy="185" r="2" fill="#18bed2" opacity="0.4">
+            <animate attributeName="opacity" values="0.4;1;0.4" dur="1.5s" repeatCount="indefinite" begin="0.5s" />
+          </circle>
+          <circle cx="115" cy="185" r="2" fill="#18bed2" opacity="0.4">
+            <animate attributeName="opacity" values="0.4;1;0.4" dur="1.5s" repeatCount="indefinite" begin="1s" />
+          </circle>
+        </g>
+      </svg>
+    </div>
+
+    <style>
+      /* Container centering and optional full-screen overlay */
+      #preloader {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #081a2b;
+        z-index: 9999;
+      }
+
+      /* Helicopter SVG Container */
+      .svg-helicopterLoader {
+        width: 200px;
+        height: 200px;
+        filter: drop-shadow(0 4px 8px rgba(24, 190, 210, 0.3));
+      }
+
+      /* Helicopter Body - Static */
+      .helicopter-body {
+        animation: helicopter-hover 3s ease-in-out infinite;
+      }
+
+      /* Main Rotor Animation - Fast Spin */
+      .main-rotor {
+        animation: rotor-spin 0.1s linear infinite;
+        transform-origin: 100px 100px;
+      }
+
+      /* Tail Rotor Animation - Fast Spin */
+      .tail-rotor {
+        animation: rotor-spin 0.08s linear infinite;
+        transform-origin: 180px 117px;
+      }
+
+      /* Rotor Hub Pulse */
+      .rotor-hub {
+        animation: hub-pulse 2s ease-in-out infinite;
+      }
+
+      .tail-rotor-hub {
+        animation: hub-pulse 1.5s ease-in-out infinite;
+      }
+
+      /* Loading Dots Animation */
+      .loading-dots circle {
+        animation: dot-bounce 1.5s ease-in-out infinite;
+      }
+
+      /* Keyframes for rotor blade spinning */
+      @keyframes rotor-spin {
+        from {
+          transform: rotate(0deg);
+        }
+
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      /* Keyframes for helicopter hovering effect */
+      @keyframes helicopter-hover {
+
+        0%,
+        100% {
+          transform: translateY(0px);
+        }
+
+        50% {
+          transform: translateY(-3px);
+        }
+      }
+
+      /* Keyframes for rotor hub pulsing */
+      @keyframes hub-pulse {
+
+        0%,
+        100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+
+        50% {
+          opacity: 0.8;
+          transform: scale(1.1);
+        }
+      }
+
+      /* Keyframes for loading dots bouncing */
+      @keyframes dot-bounce {
+
+        0%,
+        100% {
+          transform: translateY(0px);
+          opacity: 0.4;
+        }
+
+        50% {
+          transform: translateY(-2px);
+          opacity: 1;
+        }
+      }
+
+      /* Responsive design for smaller screens */
+      @media (max-width: 768px) {
+        .svg-helicopterLoader {
+          width: 150px;
+          height: 150px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .svg-helicopterLoader {
+          width: 120px;
+          height: 120px;
+        }
+      }
+    </style>
+    <!-- GT Back To Top Start -->
+    <button id="gt-back-top" class="gt-back-to-top show">
+      <img src="assets/img/icon/up-arrow.svg" alt="" />
+    </button>
+
+    <!-- GT MouseCursor Start -->
+    <div class="mouseCursor cursor-outer"></div>
+    <div class="mouseCursor cursor-inner"></div>
+
+    <!-- Offcanvas Area Start -->
+    <div class="fix-area">
+      <div class="offcanvas__info">
+        <div class="offcanvas__wrapper">
+          <div class="offcanvas__content">
+            <div class="offcanvas__top mb-5 d-flex justify-content-between align-items-center">
+              <div class="offcanvas__logo">
+                <a href="./">
+                  <img src="assets/img/logo/black-logo.svg" alt="logo-img" />
+                </a>
+              </div>
+              <div class="offcanvas__close">
+                <button>
+                  <i class="fas fa-times"></i>
+                </button>
+              </div>
+            </div>
+            <p class="text d-none d-xl-block">
+            </p>
+            <div class="mobile-menu fix mb-3"></div>
+            <div class="offcanvas__contact">
+              <h4>Contact Info</h4>
+              <ul>
+                <li class="d-flex align-items-center">
+                  <div class="offcanvas__contact-icon">
+                    <i class="fal fa-map-marker-alt"></i>
+                  </div>
+                  <div class="offcanvas__contact-text">
+                    <a target="_blank" href="#">Rawalpindi, Pakistan</a>
+                  </div>
+                </li>
+                <li class="d-flex align-items-center">
+                  <div class="offcanvas__contact-icon mr-15">
+                    <i class="fal fa-envelope"></i>
+                  </div>
+                  <div class="offcanvas__contact-text">
+                    <a href="mailto:info@fsdcpak.com"><span class="mailto:info@fsdcpak.com">info@fsdcpak.com</span></a>
+                  </div>
+                </li>
+                <li class="d-flex align-items-center">
+                  <div class="offcanvas__contact-icon mr-15">
+                    <i class="fal fa-clock"></i>
+                  </div>
+                  <div class="offcanvas__contact-text">
+                    <a target="_blank" href="#">Mon-friday, 09am - 04pm</a>
+                  </div>
+                </li>
+                <li class="d-flex align-items-center">
+                  <div class="offcanvas__contact-icon mr-15">
+                    <i class="far fa-phone"></i>
+                  </div>
+                  <div class="offcanvas__contact-text">
+                    <a href="tel:+92515177639">+92515177639</a>
+                  </div>
+                </li>
+              </ul>
+              <div class="header-button mt-4"></div>
+              <a href="contact/" class="gt-theme-btn">
+                <span class="gt-icon-btn"><i class="icon-icon-1"></i></span>
+                <span class="gt-text-btn">
+                  <span class="gt-text-2">Contact Us</span>
+                </span>
+              </a>
+              <div class="social-icon d-flex align-items-center">
+                <a href="https://www.linkedin.com/company/simulator-division-aerosolutions/" target="_blank"><i
+                    class="fab fa-linkedin"></i></a>
+                <a href="https://www.youtube.com/@FSDCPak" target="_blank"><i class="fab fa-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="offcanvas__overlay"></div>
+
+    <!-- Header Section Start -->
+    <header class="header-section-2">
+      <div class="header-top-section-2">
+        <div class="container-fluid">
+          <div class="header-top-wrapper-2">
+            <ul class="top-left">
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <span>
+                  <a href="mailto:info@fsdcpak.com">info@fsdcpak.com</a>
+                </span>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone"></i>
+                <span>
+                  <a href="tel:+92515177639">+92515177639</a>
+                </span>
+              </li>
+            </ul>
+            <div class="gt-social-icon d-flex align-items-center">
+              <span>Follow Us:</span>
+              <a href="https://www.linkedin.com/company/simulator-division-aerosolutions/" target="_blank"><i
+                  class="fab fa-linkedin"></i></a>
+              <a href="https://www.youtube.com/@FSDCPak" target="_blank"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="header-sticky" class="header-1 header-2">
+        <div class="container-fluid">
+          <div class="mega-menu-wrapper">
+            <div class="header-main">
+              <div class="header-left">
+                <div class="logo">
+                  <a href="./" class="header-logo">
+                    <img src="assets/img/logo/white-logo.svg" alt="logo-img" />
+                  </a>
+                  <a href="./" class="header-logo-2">
+                    <img src="assets/img/logo/black-logo.svg" alt="logo-img" />
+                  </a>
+                </div>
+                <div class="mean__menu-wrapper">
+                  <div class="main-menu">
+                    <nav id="mobile-menu">
+                      <ul>
+                        <li>
+                          <a href="./">Home</a>
+                        </li>
+                        <li>
+                          <a href="about/">About</a>
+                        </li>
+                        <li>
+                          <a href="services/"> Services </a>
+                          <ul class="submenu">
+                            <li><a href="services/full‑motion‑simulators/">full‑motion‑simulators</a></li>
+                            <li><a href="services/mixed‑reality‑vr‑xr‑simulators/">mixed‑reality‑vr‑xr‑simulators</a>
+                            </li>
+                            <li><a href="services/custom‑solutions/">custom‑solutions</a></li>
+                          </ul>
+                        </li>
+                        <li>
+                          <a href="blogs/"> Blogs </a>
+                        </li>
+                        <li>
+                          <a href="contact/">Contact Us</a>
+                        </li>
+                      </ul>
+                    </nav>
+                  </div>
+                </div>
+              </div>
+              <div class="header-right d-flex justify-content-end align-items-center">
+                <div class="header-right-icon">
+                  <a href="contact/" class="gt-theme-btn">
+                    <span class="gt-icon-btn"><i class="icon-icon-1"></i></span>
+                    <span class="gt-text-btn">
+                      <span class="gt-text-2">Get a Quote</span>
+                    </span>
+                  </a>
+                  <div class="header__hamburger d-xl-none my-auto">
+                    <div class="sidebar__toggle">
+                      <div class="header-bar">
+                        <span></span>
+                        <span></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+    </header>
+
+    <!-- GT Search Start -->
+
+    <!-- GT Join Club Form Start -->
+
+    <!-- GT Shop Details Popup Start -->
+
+    <!-- GT Search Start -->
+    <section class="gt-hero-section gt-hero-2 fix bg-cover">
+      <div class="hero-video-container">
+        <div id="hero-youtube-player"></div>
+      </div>
+      <div class="gt-line-shape">
+        <img src="assets/img/home-2/hero/line-shape.webp" alt="img" />
+      </div>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-6 order-2 order-xxl-1 wow fadeInUp" data-wow-delay=".3s">
+            <div class="gt-hero-image">
+            </div>
+          </div>
+          <div class="col-lg-6 order-1 order-xxl-2">
+            <div class="gt-hero-content">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="section-animation-shape1-1 animation-infinite-test gt-line-shape-animation animation-infinite" style="
+         background-image: url('assets/img/home/line-shape-2.webp');
+    "></div>
+    </section>
+    <style>
+      /* Responsive hero video: preserve full video without cropping and scale height with width */
+      .gt-hero-section.gt-hero-2 {
+        position: relative;
+        aspect-ratio: 16 / 9;
+      }
+
+      .gt-hero-section.gt-hero-2 .hero-video-container {
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        background: #000;
+        overflow: hidden;
+      }
+
+      /* YouTube player container */
+      #hero-youtube-player {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 100%;
+        height: 100%;
+        transform: translate(-50%, -50%);
+        min-width: 100%;
+        min-height: 100%;
+      }
+
+      /* YouTube iframe styling - responsive and centered */
+      #hero-youtube-player iframe {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        pointer-events: none;
+        /* Responsive sizing based on container */
+        width: 100%;
+        height: 100%;
+        /* Maintain 16:9 aspect ratio with minimum sizes to prevent cropping */
+        min-width: 100%;
+        min-height: 100%;
+      }
+
+      /* Ensure iframe covers full container without cropping */
+      @supports (aspect-ratio: 16 / 9) {
+        #hero-youtube-player iframe {
+          width: max(100%, (100vh * 16 / 9));
+          height: max(100%, (100vw * 9 / 16));
+        }
+      }
+
+      /* Ensure decorative line shape appears above the video */
+      .gt-hero-section.gt-hero-2 .gt-line-shape {
+        position: relative;
+        z-index: 1;
+      }
+
+      /* Always pin this shape to the bottom of the hero video area */
+      .gt-hero-section.gt-hero-2 .section-animation-shape1-1 {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        width: 100%;
+        z-index: 1;
+        pointer-events: none;
+        }
+
+      /* Responsive adjustments */
+      @media (max-width: 768px) {
+        .gt-hero-section.gt-hero-2 {
+          aspect-ratio: 16 / 9;
+        }
+
+        #hero-youtube-player iframe {
+          width: 100%;
+          height: 100%;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .gt-hero-section.gt-hero-2 {
+          aspect-ratio: 16 / 9;
+        }
+
+        #hero-youtube-player iframe {
+          width: 100%;
+          height: 100%;
+        }
+      }
+
+      /* Ensure hero stays flexible on very small screens */
+      @media (max-width: 480px) {
+        #hero-youtube-player iframe {
+          width: 100%;
+          height: 100%;
+        }
+      }
+
+      /* Reduce motion for users who prefer it */
+      @media (prefers-reduced-motion: reduce) {
+        #hero-youtube-player iframe {
+          display: none;
+        }
+      }
+    </style>
+    <script>
+      // YouTube IFrame API - Optimized for responsive hero video background
+      (function () {
+        'use strict';
+
+        // Check if user prefers reduced motion
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (prefersReducedMotion) {
+          return; // Don't load YouTube video for reduced motion preference
+        }
+
+        let ytPlayer = null;
+        const playerContainer = document.getElementById('hero-youtube-player');
+        
+        if (!playerContainer) return;
+
+        // YouTube video ID and start time
+        const YOUTUBE_VIDEO_ID = 'u1283PWfWx8';
+        const START_TIME = 3; // Start at 3 seconds
+
+        // Load YouTube IFrame API
+        const tag = document.createElement('script');
+        tag.src = 'https://www.youtube.com/iframe_api';
+        const firstScriptTag = document.getElementsByTagName('script')[0];
+        firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+
+        // Callback when YouTube API is ready
+        window.onYouTubeIframeAPIReady = function () {
+          if (!playerContainer) return;
+
+          // Get initial container dimensions for player initialization
+          const container = playerContainer.parentElement;
+          const containerWidth = container.offsetWidth || window.innerWidth;
+          const containerHeight = container.offsetHeight || window.innerHeight;
+          
+          // Calculate initial player size (will be overridden by CSS for responsiveness)
+          const initialWidth = Math.max(containerWidth, (containerHeight * 16) / 9);
+          const initialHeight = Math.max(containerHeight, (containerWidth * 9) / 16);
+
+          // Create YouTube player with optimized settings
+          ytPlayer = new YT.Player('hero-youtube-player', {
+            width: initialWidth,
+            height: initialHeight,
+            videoId: YOUTUBE_VIDEO_ID,
+            playerVars: {
+              autoplay: 1,
+              mute: 1,
+              loop: 1,
+              start: START_TIME,
+              controls: 0,
+              showinfo: 0,
+              rel: 0,
+              modestbranding: 1,
+              playsinline: 1,
+              enablejsapi: 1,
+              playlist: YOUTUBE_VIDEO_ID, // Required for looping
+              iv_load_policy: 3,
+              fs: 0,
+              cc_load_policy: 0,
+              disablekb: 1,
+              origin: window.location.origin
+            },
+            events: {
+              onReady: function (event) {
+                event.target.playVideo();
+                event.target.setPlaybackQuality('highres');
+              },
+              onStateChange: function (event) {
+                // Ensure video loops continuously
+                if (event.data === YT.PlayerState.ENDED) {
+                  event.target.seekTo(START_TIME, true);
+                  event.target.playVideo();
+                }
+              },
+              onError: function (event) {
+                console.warn('YouTube player error:', event.data);
+              }
+            }
+          });
+
+          // Handle orientation change for better mobile experience
+          window.addEventListener('orientationchange', function () {
+            // Small delay to allow orientation change to complete
+            setTimeout(() => {
+              if (ytPlayer && ytPlayer.getIframe) {
+                // Force a refresh on orientation change
+                if (ytPlayer.playVideo) {
+                  ytPlayer.playVideo();
+                }
+              }
+            }, 500);
+          }, { passive: true });
+
+          // Intersection Observer for viewport optimization
+          const videoObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                if (ytPlayer && ytPlayer.playVideo) {
+                  ytPlayer.playVideo();
+                }
+              } else {
+                if (ytPlayer && ytPlayer.pauseVideo) {
+                  ytPlayer.pauseVideo();
+        }
+      }
+            });
+          }, {
+            rootMargin: '50px',
+            threshold: 0.1
+          });
+
+          videoObserver.observe(playerContainer);
+
+          // Pause video when page is hidden (tab switch, minimize, etc.)
+          document.addEventListener('visibilitychange', function () {
+            if (document.hidden) {
+              if (ytPlayer && ytPlayer.pauseVideo) {
+                ytPlayer.pauseVideo();
+              }
+            } else {
+              if (ytPlayer && ytPlayer.playVideo) {
+                ytPlayer.playVideo();
+              }
+            }
+          });
+
+          // Clean up on page unload
+          window.addEventListener('beforeunload', () => {
+            if (ytPlayer && ytPlayer.destroy) {
+              ytPlayer.destroy();
+            }
+            if (videoObserver) {
+              videoObserver.disconnect();
+        }
+          });
+        };
+
+      })();
+    </script>
+
+    <!-- GT Event Section Start 
+    <section class="gt-event-section-2 section-padding">
+        <div class="container">
+            <h2 class="gt-sub-title">EVENT AND SCHEDULE</h2>
+            <div class="event-ride-time-wrapper">
+                <div class="gt-left-shape">
+                    <img src="assets/img/home-2/left-shape.png" alt="img">
+                </div>
+                <h3 class="gt-title wow splt-txt" data-splitting>
+                    NEXT RIDE START AT JUNE 06, 2022 - 10:30 AM
+                </h3>
+                <div class="gt-coming-soon-timer">
+                    <div class="gt-timer-content">
+                        <h3 id="day">00</h3>
+                        <p>Days</p>
+                    </div>
+                    <span class="timer-dot">:</span>
+                    <div class="gt-timer-content">
+                        <h3 id="hour">00</h3>
+                        <p>hrs</p>
+                    </div>
+                    <span class="timer-dot">:</span>
+                    <div class="gt-timer-content">
+                        <h3 id="min">00</h3>
+                        <p>mins</p>
+                    </div>
+                    <span class="timer-dot">:</span>
+                    <div class="gt-timer-content">
+                        <h3 id="sec">00</h3>
+                        <p>secs</p>
+                    </div>
+                </div>
+                <button data-bs-toggle="modal" data-bs-target="#exampleModal1" class="gt-theme-btn">
+                    <span class="gt-text-btn">
+                        <span class="gt-text-2">Register Now Next Ride <i class="icon-icon-3 ps-2"></i> </span>
+                    </span>
+                </button>
+            </div>
+            <div class="gt-event-wrapper-21 section-padding pb-0">
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="gt-event-left-content">
+                            <div class="gt-section-title mb-0">
+                                <h6 class="wow fadeInUp">E V E N T</h6>
+                                <h2 class="wow splt-txt" data-splitting>
+                                    EVENT AND SCHEDULE
+                                </h2>
+                            </div> 
+                            <p class="gt-event-text wow fadeInUp" data-wow-delay=".5s">
+                                Experience the freedom of the ride like never before! Whether you're cruising through scenic highways.
+                            </p>
+                            <a href="event.html" class="gt-theme-btn style-2 wow fadeInUp" data-wow-delay=".3s">
+                                <span class="gt-icon-btn"><i class="icon-icon-1"></i></span>
+                                <span class="gt-text-btn">
+                                    <span class="gt-text-2">VIEW MORE EVENT</span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="gt-event-box-items wow fadeInUp mb-0" data-wow-delay=".3s">
+                            <div class="gt-event-image">
+                                <img src="assets/img/home-2/event/event-01.jpg" alt="img">
+                            </div>
+                            <div class="gt-event-content">
+                                <ul class="gt-date-list">
+                                    <li>
+                                        <i class="fa-solid fa-calendar-days"></i>
+                                        11 March 2025
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-comments"></i>
+                                        19 Comments
+                                    </li>
+                                </ul>
+                                <div class="gt-title-item">
+                                    <div class="gt-content">
+                                        <h3><a href="event-details.html">Annual Bike Club Race</a></h3>
+                                        <p>Host by : <span>Racer club</span></p>
+                                    </div>
+                                    <a href="event.html" class="gt-theme-btn style-2">
+                                        <span class="gt-icon-btn"><i class="icon-icon-1"></i></span>
+                                        <span class="gt-text-btn">
+                                            <span class="gt-text-2">VIEW MORE EVENT</span>
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="gt-event-box-items wow fadeInUp" data-wow-delay=".3s">
+                            <div class="gt-event-image">
+                                <img src="assets/img/home-2/event/event-02.jpg" alt="img">
+                            </div>
+                            <div class="gt-event-content">
+                                <ul class="gt-date-list">
+                                    <li>
+                                        <i class="fa-solid fa-calendar-days"></i>
+                                        11 March 2025
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-comments"></i>
+                                        19 Comments
+                                    </li>
+                                </ul>
+                                <div class="gt-title-item">
+                                    <div class="gt-content">
+                                        <h3><a href="event-details.html">Mountain Adventure Ride</a></h3>
+                                        <p>Host by : <span>Racer club</span></p>
+                                    </div>
+                                    <a href="event.html" class="gt-theme-btn style-2">
+                                        <span class="gt-icon-btn"><i class="icon-icon-1"></i></span>
+                                        <span class="gt-text-btn">
+                                            <span class="gt-text-2">VIEW MORE EVENT</span>
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row g-4">
+                            <div class="col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+                                <div class="gt-counter-box-items">
+                                    <h2><span class="gt-count">1</span>k</h2>
+                                    <h4>
+                                        Company Take This Great Service
+                                    </h4>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+                                <div class="gt-counter-box-items">
+                                    <h2><span class="gt-count">2</span>k+</h2>
+                                    <h4>
+                                        Company Take This Great Service
+                                    </h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>-->
+    <!-- GT About Section Start -->
+    <section class="gt-about-section fix section-padding pt-0 home-about-padding" style="margin-top: 20px;">
+      <div class="gt-flag-shape">
+        <img src="assets/img/home-1/about/flag.png" alt="img" />
+      </div>
+      <div class="container">
+        <div class="gt-about-wrapper">
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <div class="gt-about-content">
+                <div class="gt-section-title mb-0">
+                  <h6 class="wow fadeInUp">About Us</h6>
+                  <h2 class="wow splt-txt" data-splitting>
+                    GREETINGS FROM FSDC AEROSOLUTIONS
+                  </h2>
+                </div>
+                <p class="gt-about-text wow fadeInUp" data-wow-delay=".5s">
+                  At FSDC AeroSolutions, we revolutionize flight training with precision and realism. Our simulators are
+                  trusted by aviation professionals for their unmatched realism, comprehensive training scenarios, and
+                  seamless integration of advanced technology. We don't just simulate flight we redefine what's possible
+                  in flight training.
+                </p>
+                <ul class="gt-about-list wow fadeInUp" data-wow-delay=".3s">
+                  <li>
+                    <i class="icon-icon-3"></i>
+                    Real Training
+                  </li>
+                  <li>
+                    <i class="icon-icon-3"></i>
+                    Total Immersion
+                  </li>
+                </ul>
+                <div class="gt-skill-feature-items">
+                  <div class="gt-skill-feature wow fadeInUp" data-wow-delay=".3s">
+                    <h3 class="gt-box-title"> Simulator Accuracy</h3>
+                    <div class="gt-progress">
+                      <div class="gt-progress-bar" style="
+                            width: 98%;
+                            animation: 2.6s ease 0s 1 normal none running
+                              animate-positive;
+                            opacity: 1;
+                          ">
+                        <div class="gt-progress-value">
+                          <span class="counter-number2">98</span>%
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="gt-skill-feature wow fadeInUp" data-wow-delay=".4s">
+                    <h3 class="gt-box-title"> Pilot Satisfaction</h3>
+                    <div class="gt-progress">
+                      <div class="gt-progress-bar" style="
+                            width: 94%;
+                            animation: 2.6s ease 0s 1 normal none running
+                              animate-positive;
+                            opacity: 1;
+                          ">
+                        <div class="gt-progress-value">
+                          <span class="counter-number2">94</span>%
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="gt-about-button wow fadeInUp" data-wow-delay=".3s">
+                  <a href="about/" class="gt-theme-btn style-2">
+                    <span class="gt-icon-btn"><i class="icon-icon-1"></i></span>
+                    <span class="gt-text-btn">
+                      <span class="gt-text-2">ABOUT US</span>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="gt-about-image-items">
+                <div class="gt-about-image wow img-custom-anim-right">
+                  <img src="assets/img/home/about1.webp" alt="img" class="gt-about-img-1" />
+                  <div class="gt-dot-shape">
+                    <img src="assets/img/home-1/about/dot-shape.png" alt="img" />
+                  </div>
+                </div>
+                <!--
+                <div class="speed gt-gear-shape" style="margin-top: -110px;">
+                  <div class="speed__wheel">
+                    <div class="speed__tick">
+                      <div class="tick" value="0"></div>
+                      <div class="tick" value="10"></div>
+                      <div class="tick" value="20"></div>
+                      <div class="tick" value="30"></div>
+                      <div class="tick" value="40"></div>
+                      <div class="tick" value="50"></div>
+                      <div class="tick" value="60"></div>
+                      <div class="tick" value="70"></div>
+                      <div class="tick" value="80"></div>
+                      <div class="tick" value="90"></div>
+                      <div class="tick" value="100"></div>
+                      <div class="tick" value="110"></div>
+                      <div class="tick" value="120"></div>
+                      <div class="tick" value="130"></div>
+                      <div class="tick" value="140"></div>
+                      <div class="tick" value="150"></div>
+                      <div class="tick" value="160"></div>
+                      <div class="tick" value="170"></div>
+                      <div class="tick" value="180"></div>
+                      <div class="tick" value="190"></div>
+                    </div>
+                    <div class="pointer"></div>
+                    <div class="endpoint"></div>
+                  </div>
+                </div>-->
+                <div class="gt-about-image-2 wow img-custom-anim-left home-about-small-picture-margin
+                    data-wow-duration=" 1.5s" data-wow-delay="0.3s">
+                  <img src="assets/img/home/about2.webp" alt="img" />
+                </div>
+                <div class="gt-dot-shape-2">
+                  <img src="assets/img/home-1/about/dot-shape-2.png" alt="img" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <style>
+      @media (max-width: 768px) {
+        .home-about-padding {
+          padding-top: 20px !important;
+        }
+
+        .home-about-small-picture-margin {
+          margin-left: 45px;
+        }
+      }
+
+      /* 1) ensure the section is the positioning context & hide overflow */
+      /* CSS */
+      .gt-about-section {
+        position: relative;
+        overflow: hidden;
+      }
+
+      .gt-flag-shape {
+        position: absolute;
+        /* start at top-right offscreen */
+        top: 0;
+        left: 100%;
+        transition:
+          left 8s ease-in-out,
+          top 6s ease-in-out;
+        will-change: left, top;
+      }
+    </style>
+    <!-- JS: put this after your markup, or in a DOM-ready script -->
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const section = document.querySelector('.gt-about-section');
+        const wrapper = document.querySelector('.gt-flag-shape');
+        const flagImg = wrapper.querySelector('img');
+        if (!section || !wrapper || !flagImg) return;
+
+        const sectionW = section.offsetWidth;
+        const sectionH = section.offsetHeight;
+        const flagW = flagImg.offsetWidth;
+        const flagH = flagImg.offsetHeight;
+
+        // place it off right & at top
+        wrapper.style.left = sectionW + 'px';
+        wrapper.style.top = '0px';
+
+        // next frame, animate to bottom-left
+        requestAnimationFrame(() => {
+          wrapper.style.left = -flagW + 'px';             // offscreen left
+          wrapper.style.top = (sectionH - flagH) + 'px'; // flush to bottom
+        });
+      });
+    </script>
+
+
+    <!-- New Dubai Air Show 2025 Booking Section Start -->
+    <section class="new-expo-booking-section">
+      <div class="container">
+        <!-- Center-aligned Header -->
+        <div class="new-expo-header text-center">
+          <div class="new-expo-badge-center">
+            <span class="new-badge-text-center">
+              <i class="fas fa-calendar-alt new-badge-icon-center"></i>
+              Dubai Air Show 2025
+            </span>
+          </div>
+
+          <h6 class="new-expo-subtitle-center wow fadeInUp">
+            <img src="assets/img/icon/icon-25.svg" alt="" class="new-title-icon-center" />
+            Experience the Future of Aviation
+            <img src="assets/img/icon/icon-25.svg" alt="" class="new-title-icon-center" />
+          </h6>
+
+          <h1 class="new-expo-title-center wow splt-txt" data-splitting>
+            BOOK YOUR TEST FLIGHT NOW
+          </h1>
+          <div class="new-main-image-container">
+            <img src="assets/img/home/super-mushak.webp" alt="Flight Simulator Cabin"
+              class="new-main-simulator-image" />
+            <div class="new-image-overlay-effects">
+              <div class="new-floating-particle new-particle-1"></div>
+              <div class="new-floating-particle new-particle-2"></div>
+              <div class="new-floating-particle new-particle-3"></div>
+              <div class="new-floating-particle new-particle-4"></div>
+              <div class="new-image-glow-effect"></div>
+            </div>
+          </div>
+          <div class="new-booking-button-wrapper-center" style="margin-top: 10px;">
+            <a href="events/dubai-air-show-2025/#new-booking-section" class="new-booking-btn-center">
+              <span class="new-btn-text-center">Book Your Test Flight</span>
+              <span class="new-btn-icon-center">
+                <i class="fas fa-rocket"></i>
+              </span>
+              <div class="new-btn-particles-center"></div>
+            </a>
+            <div class="new-booking-note-center">
+              <i class="fas fa-info-circle"></i>
+              Free booking • Limited slots available • No experience required
+            </div>
+          </div>
+          <p class="new-expo-description-center wow fadeInUp" data-wow-delay=".3s">
+            Join us at the Dubai Air Show 2025 and experience the most advanced flight simulation technology.
+            Get behind the controls of our state-of-the-art simulator and feel what it's like to fly
+            without leaving the ground.
+          </p>
+        </div>
+
+        <!-- Interactive Simulator Showcase -->
+
+
+        <!-- Features Grid 
+        <div class="new-features-grid">
+          <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+              <div class="new-feature-card">
+                <div class="new-feature-icon-card">
+                  <i class="fas fa-plane"></i>
+                </div>
+                <h4>Real Flight Experience</h4>
+                <p>Full motion simulator with 6DOF platform for authentic flight sensations</p>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+              <div class="new-feature-card">
+                <div class="new-feature-icon-card">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <h4>30-Minute Sessions</h4>
+                <p>Complete flight experience from takeoff to landing with professional guidance</p>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+              <div class="new-feature-card">
+                <div class="new-feature-icon-card">
+                  <i class="fas fa-certificate"></i>
+                </div>
+                <h4>Professional Guidance</h4>
+                <p>Expert pilots will guide you through every step of your flight experience</p>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+              <div class="new-feature-card">
+                <div class="new-feature-icon-card">
+                  <i class="fas fa-vr-cardboard"></i>
+                </div>
+                <h4>VR Integration</h4>
+                <p>Optional VR headset for even more immersive flight training experience</p>
+              </div>
+            </div>
+          </div>
+        </div> -->
+
+
+        <!-- Call to Action -->
+        <div class="new-cta-section text-center">
+
+          <div class="new-contact-info">
+            <div class="new-contact-item">
+              <i class="fas fa-phone"></i>
+              <span><a href="tel:+92515177639">+92515177639</a></span>
+            </div>
+            <div class="new-contact-item">
+              <i class="fas fa-envelope"></i>
+              <span><a href="mailto:info@fsdcpak.com">info@fsdcpak.com</a></span>
+            </div>
+            <div class="new-contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Dubai Air Show 2025, Stall 1620</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Background Elements -->
+      <div class="new-bg-elements-center">
+        <div class="new-bg-circle-center new-circle-center-1"></div>
+        <div class="new-bg-circle-center new-circle-center-2"></div>
+        <div class="new-bg-circle-center new-circle-center-3"></div>
+        <div class="new-bg-grid-center"></div>
+        <div class="new-bg-particles"></div>
+      </div>
+    </section>
+
+    <!-- CSS Styles for Dubai Air Show 2025 Booking Section -->
+    <style>
+      :root {
+        --primary: #18bed2;
+        --secondary: #081a2b;
+        --light-bg: #ffffff;
+        --dark-text: #081a2b;
+      }
+
+      .new-expo-booking-section {
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        position: relative;
+        overflow: hidden;
+        min-height: 100vh;
+        padding: 100px 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 5px !important;
+      }
+
+      .new-expo-booking-section .container {
+        width: 100%;
+        max-width: 1400px;
+        margin: 0 auto;
+        position: relative;
+        z-index: 2;
+      }
+
+      /* Background Elements */
+      .new-bg-elements-center {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      .new-bg-circle-center {
+        position: absolute;
+        border-radius: 50%;
+        background: rgba(24, 190, 210, 0.05);
+        animation: newFloatCircleCenter 20s ease-in-out infinite;
+      }
+
+      .new-circle-center-1 {
+        width: 400px;
+        height: 400px;
+        top: -200px;
+        right: -200px;
+        animation-delay: 0s;
+      }
+
+      .new-circle-center-2 {
+        width: 300px;
+        height: 300px;
+        bottom: -150px;
+        left: -150px;
+        animation-delay: 10s;
+      }
+
+      .new-circle-center-3 {
+        width: 200px;
+        height: 200px;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        animation-delay: 5s;
+      }
+
+      @keyframes newFloatCircleCenter {
+
+        0%,
+        100% {
+          transform: translateY(0px) rotate(0deg) scale(1);
+        }
+
+        50% {
+          transform: translateY(-30px) rotate(180deg) scale(1.1);
+        }
+      }
+
+      .new-bg-grid-center {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: url('assets/img/grid.png') repeat;
+        opacity: 0.02;
+        animation: newGridMoveCenter 30s linear infinite;
+      }
+
+      @keyframes newGridMoveCenter {
+        0% {
+          transform: translateX(0) translateY(0);
+        }
+
+        100% {
+          transform: translateX(50px) translateY(50px);
+        }
+      }
+
+      .new-bg-particles {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(circle at 20% 80%, rgba(24, 190, 210, 0.1) 0%, transparent 50%),
+          radial-gradient(circle at 80% 20%, rgba(8, 26, 43, 0.1) 0%, transparent 50%);
+        animation: newParticleMove 25s ease-in-out infinite;
+      }
+
+      @keyframes newParticleMove {
+
+        0%,
+        100% {
+          opacity: 0.3;
+          transform: scale(1);
+        }
+
+        50% {
+          opacity: 0.6;
+          transform: scale(1.2);
+        }
+      }
+
+      /* Header Section */
+      .new-expo-header {
+        position: relative;
+        z-index: 2;
+        margin-bottom: 0px;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+
+      }
+
+      .new-expo-badge-center {
+        display: inline-block;
+        margin-bottom: 30px;
+        animation: newBadgeSpectacular 4s ease-in-out infinite;
+        cursor: pointer;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+
+      .new-expo-badge-center:hover {
+        transform: scale(1.1) translateY(-5px);
+        animation-play-state: paused;
+      }
+
+      .new-badge-text-center {
+        background: linear-gradient(135deg, var(--primary), #16a8b8);
+        color: white;
+        padding: 12px 30px;
+        border-radius: 50px;
+        font-size: 1rem;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        box-shadow: 0 10px 30px rgba(24, 190, 210, 0.3);
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .new-badge-text-center::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+        transition: left 0.6s ease;
+      }
+
+      .new-expo-badge-center:hover .new-badge-text-center::before {
+        left: 100%;
+      }
+
+      .new-expo-badge-center:hover .new-badge-text-center {
+        box-shadow: 0 15px 40px rgba(24, 190, 210, 0.5);
+        transform: scale(1.05);
+      }
+
+      .new-badge-icon-center {
+        animation: newBadgeIconSpectacular 4s ease-in-out infinite;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+      }
+
+      .new-expo-badge-center:hover .new-badge-icon-center {
+        animation-play-state: paused;
+        transform: scale(1.2) rotate(180deg);
+        filter: drop-shadow(0 0 10px rgba(255, 255, 255, 1));
+      }
+
+      @keyframes newBadgeSpectacular {
+
+        0%,
+        100% {
+          transform: translateY(0px) scale(1) rotateX(0deg);
+          box-shadow: 0 10px 30px rgba(24, 190, 210, 0.3);
+        }
+
+        25% {
+          transform: translateY(-5px) scale(1.03) rotateX(2deg);
+          box-shadow: 0 15px 40px rgba(24, 190, 210, 0.4);
+        }
+
+        50% {
+          transform: translateY(-3px) scale(1.01) rotateX(0deg);
+          box-shadow: 0 20px 50px rgba(24, 190, 210, 0.5);
+        }
+
+        75% {
+          transform: translateY(-7px) scale(1.05) rotateX(-2deg);
+          box-shadow: 0 12px 35px rgba(24, 190, 210, 0.35);
+        }
+      }
+
+      @keyframes newBadgeIconSpectacular {
+
+        0%,
+        100% {
+          transform: rotate(0deg) scale(1);
+          filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+        }
+
+        25% {
+          transform: rotate(90deg) scale(1.1);
+          filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.7));
+        }
+
+        50% {
+          transform: rotate(180deg) scale(1.05);
+          filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.9));
+        }
+
+        75% {
+          transform: rotate(270deg) scale(1.15);
+          filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.6));
+        }
+      }
+
+      .new-expo-subtitle-center {
+        color: var(--primary);
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        animation: newSubtitleSpectacular 4s ease-in-out infinite;
+        font-size: 1rem;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        cursor: pointer;
+        position: relative;
+      }
+
+      .new-expo-subtitle-center:hover {
+        transform: scale(1.1) translateY(-5px);
+        letter-spacing: 5px;
+        animation-play-state: paused;
+      }
+
+      @keyframes newSubtitleSpectacular {
+
+        0%,
+        100% {
+          text-shadow: 0 0 15px rgba(24, 190, 210, 0.4);
+          transform: translateY(0px) scale(1);
+        }
+
+        25% {
+          text-shadow: 0 0 25px rgba(24, 190, 210, 0.7);
+          transform: translateY(-3px) scale(1.02);
+        }
+
+        50% {
+          text-shadow: 0 0 25px rgba(24, 190, 210, 0.6), 0 0 35px rgba(24, 190, 210, 0.4);
+        }
+      }
+
+      .new-title-icon-center {
+        width: 25px;
+        height: 25px;
+        animation: newIconSpectacular 5s ease-in-out infinite;
+        filter: drop-shadow(0 0 10px rgba(24, 190, 210, 0.6));
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        cursor: pointer;
+      }
+
+      .new-title-icon-center:hover {
+        animation-play-state: paused;
+        transform: scale(1.3) rotate(180deg);
+        filter: drop-shadow(0 0 20px rgba(24, 190, 210, 1));
+      }
+
+      @keyframes newIconSpectacular {
+        0% {
+          transform: rotate(0deg) scale(1) translateY(0px);
+          filter: drop-shadow(0 0 10px rgba(24, 190, 210, 0.6));
+        }
+
+        25% {
+          transform: rotate(90deg) scale(1.1) translateY(-5px);
+          filter: drop-shadow(0 0 15px rgba(24, 190, 210, 0.8));
+        }
+
+        50% {
+          transform: rotate(180deg) scale(1.05) translateY(-3px);
+          filter: drop-shadow(0 0 20px rgba(24, 190, 210, 1));
+        }
+
+        75% {
+          transform: rotate(270deg) scale(1.15) translateY(-7px);
+          filter: drop-shadow(0 0 12px rgba(24, 190, 210, 0.7));
+        }
+
+        100% {
+          transform: rotate(360deg) scale(1) translateY(0px);
+          filter: drop-shadow(0 0 10px rgba(24, 190, 210, 0.6));
+        }
+      }
+
+      .new-expo-title-center {
+        background: linear-gradient(135deg, #000000, var(--primary), #000000);
+        background-size: 200% 200%;
+        -webkit-background-clip: text;
+        background-clip: text;
+        font-size: 4rem;
+        font-weight: 800;
+        margin-bottom: 30px;
+        line-height: 1.1;
+        animation: newTitleSpectacular 6s ease-in-out infinite;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        text-shadow: 0 0 30px rgba(24, 190, 210, 0.5);
+        transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        position: relative;
+        cursor: pointer;
+        font-size: 44px !important;
+      }
+
+      .new-expo-title-center::before {
+        content: '';
+        position: absolute;
+        top: -10px;
+        left: -10px;
+        right: -10px;
+        bottom: -10px;
+        background: linear-gradient(45deg, rgba(24, 190, 210, 0.2), rgba(22, 168, 184, 0.2));
+        border-radius: 15px;
+        filter: blur(20px);
+        opacity: 0;
+        transition: opacity 0.6s ease;
+        z-index: -1;
+      }
+
+      .new-expo-title-center:hover::before {
+        opacity: 1;
+      }
+
+      @keyframes newTitleSpectacular {
+        0% {
+          transform: scale(1) rotateX(0deg);
+          background-position: 0% 50%;
+          text-shadow: 0 0 30px rgba(24, 190, 210, 0.5);
+        }
+
+        25% {
+          transform: scale(1.03) rotateX(2deg);
+          background-position: 50% 50%;
+          text-shadow: 0 0 40px rgba(24, 190, 210, 0.7);
+        }
+
+        50% {
+          transform: scale(1.01) rotateX(0deg);
+          background-position: 100% 50%;
+          text-shadow: 0 0 50px rgba(24, 190, 210, 0.9);
+        }
+
+        75% {
+          transform: scale(1.04) rotateX(-2deg);
+          background-position: 150% 50%;
+          text-shadow: 0 0 35px rgba(24, 190, 210, 0.6);
+        }
+
+        100% {
+          transform: scale(1) rotateX(0deg);
+          background-position: 200% 50%;
+          text-shadow: 0 0 30px rgba(24, 190, 210, 0.5);
+        }
+      }
+
+      .new-expo-description-center {
+        color: #6c757d;
+        font-size: 1.3rem;
+        line-height: 1.8;
+        margin-bottom: 50px;
+        animation: newDescriptionSpectacular 5s ease-in-out infinite;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        cursor: pointer;
+        position: relative;
+        text-shadow: 0 0 10px rgba(108, 117, 125, 0.2);
+      }
+
+      .new-expo-description-center:hover {
+        color: var(--primary);
+        transform: scale(1.05) translateY(-5px);
+        text-shadow: 0 0 20px rgba(24, 190, 210, 0.5);
+        animation-play-state: paused;
+      }
+
+      @keyframes newDescriptionSpectacular {
+
+        0%,
+        100% {
+          opacity: 0.9;
+          transform: translateY(0px);
+          text-shadow: 0 0 10px rgba(108, 117, 125, 0.2);
+        }
+
+        25% {
+          opacity: 1;
+          transform: translateY(-2px);
+          text-shadow: 0 0 15px rgba(108, 117, 125, 0.3);
+        }
+
+        50% {
+          opacity: 0.95;
+          transform: translateY(-1px);
+          text-shadow: 0 0 20px rgba(108, 117, 125, 0.4);
+        }
+
+        75% {
+          opacity: 1;
+          transform: translateY(-3px);
+          text-shadow: 0 0 12px rgba(108, 117, 125, 0.25);
+        }
+      }
+
+      /* Interactive Simulator Showcase */
+      .new-simulator-showcase {
+        position: relative;
+        z-index: 2;
+        margin-bottom: 60px;
+      }
+
+      .new-simulator-main-container {
+        max-width: 600px;
+        margin: 0 auto;
+        position: relative;
+      }
+
+      .new-simulator-image-interactive {
+        position: relative;
+        display: inline-block;
+        border-radius: 25px;
+        overflow: hidden;
+        box-shadow: 0 25px 60px rgba(8, 26, 43, 0.2);
+        transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        background: linear-gradient(45deg, rgba(24, 190, 210, 0.1), rgba(8, 26, 43, 0.1));
+        padding: 10px;
+      }
+
+      .new-simulator-image-interactive:hover {
+        transform: translateY(-10px) scale(1.01);
+        box-shadow: 0 40px 90px rgba(24, 190, 210, 0.3);
+      }
+
+      .new-main-simulator-img-center {
+        width: 100%;
+        height: auto;
+        max-height: 350px;
+        object-fit: cover;
+        display: block;
+        border-radius: 15px;
+        transition: transform 0.5s ease;
+      }
+
+      .new-simulator-image-interactive:hover .new-main-simulator-img-center {
+        transform: scale(1.03);
+      }
+
+      /* Interactive Hotspots */
+      .new-hotspot {
+        position: absolute;
+        width: 50px;
+        height: 50px;
+        cursor: pointer;
+        z-index: 10;
+        transition: all 0.3s ease;
+      }
+
+      .new-hotspot-1 {
+        top: 25%;
+        left: 15%;
+      }
+
+      .new-hotspot-2 {
+        top: 20%;
+        right: 20%;
+      }
+
+      .new-hotspot-3 {
+        bottom: 30%;
+        left: 25%;
+      }
+
+      .new-hotspot-4 {
+        bottom: 25%;
+        right: 15%;
+      }
+
+      .new-hotspot-pulse {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 30px;
+        height: 30px;
+        background: rgba(24, 190, 210, 0.3);
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        animation: newHotspotPulse 2s ease-in-out infinite;
+      }
+
+      @keyframes newHotspotPulse {
+        0% {
+          transform: translate(-50%, -50%) scale(1);
+          opacity: 1;
+        }
+
+        100% {
+          transform: translate(-50%, -50%) scale(2.5);
+          opacity: 0;
+        }
+      }
+
+      .new-hotspot-icon {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 40px;
+        height: 40px;
+        background: var(--primary);
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1.2rem;
+        box-shadow: 0 5px 20px rgba(24, 190, 210, 0.4);
+        transition: all 0.3s ease;
+        animation: newHotspotFloat 3s ease-in-out infinite;
+      }
+
+      @keyframes newHotspotFloat {
+
+        0%,
+        100% {
+          transform: translate(-50%, -50%) translateY(0px);
+        }
+
+        50% {
+          transform: translate(-50%, -50%) translateY(-5px);
+        }
+      }
+
+      .new-hotspot:hover .new-hotspot-icon {
+        transform: translate(-50%, -50%) scale(1.2);
+        background: var(--secondary);
+        box-shadow: 0 10px 30px rgba(8, 26, 43, 0.4);
+      }
+
+      /* Feature Popups */
+      .new-feature-popup {
+        position: absolute;
+        background: white;
+        border-radius: 20px;
+        padding: 20px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(20px) scale(0.9);
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        z-index: 20;
+        width: 280px;
+        border: 2px solid rgba(24, 190, 210, 0.1);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+      }
+
+      .new-popup-controls {
+        top: -20px;
+        left: 60px;
+      }
+
+      .new-popup-display {
+        top: -20px;
+        right: 60px;
+      }
+
+      .new-popup-motion {
+        bottom: -20px;
+        left: 60px;
+      }
+
+      .new-popup-cockpit {
+        bottom: -20px;
+        right: 60px;
+      }
+
+      /* Responsive popup positioning */
+      @media (max-width: 1024px) {
+        .new-feature-popup {
+          width: 250px;
+          padding: 18px;
+        }
+
+        .new-popup-controls {
+          top: -15px;
+          left: 40px;
+        }
+
+        .new-popup-display {
+          top: -15px;
+          right: 40px;
+        }
+
+        .new-popup-motion {
+          bottom: -15px;
+          left: 40px;
+        }
+
+        .new-popup-cockpit {
+          bottom: -15px;
+          right: 40px;
+        }
+      }
+
+      .new-hotspot:hover .new-feature-popup {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0) scale(1);
+      }
+
+      .new-popup-header {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 15px;
+        color: var(--primary);
+      }
+
+      .new-popup-header i {
+        font-size: 1.5rem;
+      }
+
+      .new-popup-header h4 {
+        margin: 0;
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: var(--secondary);
+      }
+
+      .new-popup-content p {
+        color: #6c757d;
+        margin-bottom: 15px;
+        line-height: 1.6;
+      }
+
+      .new-popup-content ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .new-popup-content li {
+        color: #6c757d;
+        margin-bottom: 8px;
+        padding-left: 20px;
+        position: relative;
+      }
+
+      .new-popup-content li::before {
+        content: '✓';
+        position: absolute;
+        left: 0;
+        color: var(--primary);
+        font-weight: bold;
+      }
+
+      /* Floating Elements */
+      .new-floating-elements-center {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+      }
+
+      .new-float-element-center {
+        position: absolute;
+        width: 60px;
+        height: 60px;
+        background: rgba(24, 190, 210, 0.1);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--primary);
+        font-size: 1.5rem;
+        animation: newElementFloatCenter 8s ease-in-out infinite;
+        border: 2px solid rgba(24, 190, 210, 0.2);
+      }
+
+      .new-element-center-1 {
+        top: -30px;
+        right: -30px;
+        animation-delay: 0s;
+      }
+
+      .new-element-center-2 {
+        top: 50%;
+        left: -30px;
+        animation-delay: 2s;
+      }
+
+      .new-element-center-3 {
+        bottom: -30px;
+        right: 50%;
+        animation-delay: 4s;
+      }
+
+      .new-element-center-4 {
+        bottom: 50%;
+        right: -30px;
+        animation-delay: 6s;
+      }
+
+      @keyframes newElementFloatCenter {
+
+        0%,
+        100% {
+          transform: translateY(0px) rotate(0deg);
+          opacity: 0.6;
+        }
+
+        50% {
+          transform: translateY(-30px) rotate(180deg);
+          opacity: 1;
+        }
+      }
+
+      /* Main Image Container with Mind-Blowing Animations */
+      .new-main-image-container {
+        position: relative;
+        display: inline-block;
+        margin: 30px 0;
+        perspective: 1000px;
+      }
+
+      .new-main-simulator-image {
+        width: 100%;
+        max-width: 600px;
+        height: auto;
+        border-radius: 25px;
+        transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        animation: newImageFloat 6s ease-in-out infinite;
+        position: relative;
+        z-index: 2;
+      }
+
+      @keyframes newImageFloat {
+
+        0%,
+        100% {
+          transform: translateY(0px) rotateX(0deg);
+        }
+
+        25% {
+          transform: translateY(-15px) rotateX(2deg);
+        }
+
+        50% {
+          transform: translateY(-10px) rotateX(0deg);
+        }
+
+        75% {
+          transform: translateY(-20px) rotateX(-2deg);
+        }
+      }
+
+      .new-main-simulator-image:hover {
+        transform: scale(1.05) rotateY(5deg) rotateX(5deg);
+        filter: brightness(1.1) contrast(1.1);
+      }
+
+      .new-image-overlay-effects {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      .new-floating-particle {
+        position: absolute;
+        width: 8px;
+        height: 8px;
+        background: linear-gradient(45deg, var(--primary), #16a8b8);
+        border-radius: 50%;
+        opacity: 0.7;
+        animation: newParticleFloat 4s ease-in-out infinite;
+      }
+
+      .new-particle-1 {
+        top: 20%;
+        left: 10%;
+        animation-delay: 0s;
+        animation-duration: 3s;
+      }
+
+      .new-particle-2 {
+        top: 60%;
+        right: 15%;
+        animation-delay: 1s;
+        animation-duration: 4s;
+      }
+
+      .new-particle-3 {
+        bottom: 30%;
+        left: 20%;
+        animation-delay: 2s;
+        animation-duration: 3.5s;
+      }
+
+      .new-particle-4 {
+        top: 40%;
+        right: 25%;
+        animation-delay: 1.5s;
+        animation-duration: 4.5s;
+      }
+
+      @keyframes newParticleFloat {
+
+        0%,
+        100% {
+          transform: translateY(0px) scale(1);
+          opacity: 0.7;
+        }
+
+        25% {
+          transform: translateY(-20px) scale(1.2);
+          opacity: 1;
+        }
+
+        50% {
+          transform: translateY(-15px) scale(0.8);
+          opacity: 0.5;
+        }
+
+        75% {
+          transform: translateY(-25px) scale(1.1);
+          opacity: 0.9;
+        }
+      }
+
+      .new-image-glow-effect {
+        position: absolute;
+        top: -10px;
+        left: -10px;
+        right: -10px;
+        bottom: -10px;
+        border-radius: 35px;
+        filter: blur(20px);
+        opacity: 0;
+        transition: opacity 0.6s ease;
+        animation: newGlowPulse 3s ease-in-out infinite;
+      }
+
+      @keyframes newGlowPulse {
+
+        0%,
+        100% {
+          opacity: 0.3;
+          transform: scale(1);
+        }
+
+        50% {
+          opacity: 0.6;
+          transform: scale(1.05);
+        }
+      }
+
+      .new-main-image-container:hover .new-image-glow-effect {
+        opacity: 0.8;
+      }
+
+      /* Stats Section */
+      .new-stats-section {
+        position: relative;
+        z-index: 2;
+        margin-bottom: 80px;
+      }
+
+      .new-stat-card {
+        background: white;
+        padding: 25px 20px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 10px 35px rgba(8, 26, 43, 0.1);
+        transition: all 0.4s ease;
+        animation: newStatFloatCenter 5s ease-in-out infinite;
+        border: 2px solid transparent;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .new-stat-card:nth-child(2) {
+        animation-delay: 1.25s;
+      }
+
+      .new-stat-card:nth-child(3) {
+        animation-delay: 2.5s;
+      }
+
+      .new-stat-card:nth-child(4) {
+        animation-delay: 3.75s;
+      }
+
+      @keyframes newStatFloatCenter {
+
+        0%,
+        100% {
+          transform: translateY(0px);
+        }
+
+        50% {
+          transform: translateY(-15px);
+        }
+      }
+
+      .new-stat-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 4px;
+        background: linear-gradient(90deg, var(--primary), #16a8b8);
+        transform: scaleX(0);
+        transition: transform 0.3s ease;
+      }
+
+      .new-stat-card:hover::before {
+        transform: scaleX(1);
+      }
+
+      .new-stat-card:hover {
+        transform: translateY(-20px) scale(1.05);
+        box-shadow: 0 25px 70px rgba(24, 190, 210, 0.2);
+        border-color: var(--primary);
+      }
+
+      .new-stat-number-center {
+        font-size: 3rem;
+        font-weight: 800;
+        color: var(--primary);
+        margin-bottom: 10px;
+        animation: newCounterPulseCenter 4s ease-in-out infinite;
+        line-height: 1;
+      }
+
+      @keyframes newCounterPulseCenter {
+
+        0%,
+        100% {
+          transform: scale(1);
+        }
+
+        50% {
+          transform: scale(1.05);
+        }
+      }
+
+      .new-stat-label-center {
+        color: var(--secondary);
+        font-size: 1rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      /* Call to Action Section */
+      .new-cta-section {
+        position: relative;
+        z-index: 2;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+
+      .new-booking-button-wrapper-center {
+        margin-bottom: 40px;
+      }
+
+      .new-booking-btn-center {
+        display: inline-flex;
+        align-items: center;
+        gap: 20px;
+        background: linear-gradient(135deg, var(--primary), #16a8b8);
+        color: white;
+        padding: 25px 50px;
+        border-radius: 60px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 1.3rem;
+        position: relative;
+        overflow: hidden;
+        transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        box-shadow: 0 15px 40px rgba(24, 190, 210, 0.3);
+        border: 3px solid transparent;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        animation: newButtonPulse 4s ease-in-out infinite;
+        cursor: pointer;
+      }
+
+      @keyframes newButtonPulse {
+
+        0%,
+        100% {
+          box-shadow: 0 15px 40px rgba(24, 190, 210, 0.3);
+          transform: scale(1);
+        }
+
+        25% {
+          box-shadow: 0 20px 50px rgba(24, 190, 210, 0.4);
+          transform: scale(1.02);
+        }
+
+        50% {
+          box-shadow: 0 25px 60px rgba(24, 190, 210, 0.5);
+          transform: scale(1.01);
+        }
+
+        75% {
+          box-shadow: 0 18px 45px rgba(24, 190, 210, 0.35);
+          transform: scale(1.03);
+        }
+      }
+
+      .new-booking-btn-center::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+        transition: left 0.6s ease;
+      }
+
+      .new-booking-btn-center:hover::before {
+        left: 100%;
+      }
+
+      .new-booking-btn-center:hover {
+        background: linear-gradient(135deg, var(--secondary), #0a1e35);
+        transform: translateY(-12px) scale(1.08) rotateX(5deg);
+        box-shadow: 0 30px 80px rgba(8, 26, 43, 0.6);
+        border-color: var(--primary);
+        animation-play-state: paused;
+        filter: brightness(1.2) saturate(1.3);
+      }
+
+      .new-booking-btn-center:active {
+        transform: translateY(-5px) scale(1.02);
+        box-shadow: 0 15px 40px rgba(8, 26, 43, 0.3);
+      }
+
+      .new-btn-text-center {
+        position: relative;
+        z-index: 2;
+      }
+
+      .new-btn-icon-center {
+        position: relative;
+        z-index: 2;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        animation: newRocketSpectacular 3s ease-in-out infinite;
+        font-size: 1.5rem;
+        filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.5));
+      }
+
+      @keyframes newRocketSpectacular {
+
+        0%,
+        100% {
+          transform: translateY(0px) rotate(0deg) scale(1);
+          filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.5));
+        }
+
+        25% {
+          transform: translateY(-8px) rotate(5deg) scale(1.1);
+          filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.7));
+        }
+
+        50% {
+          transform: translateY(-5px) rotate(-3deg) scale(1.05);
+          filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.9));
+        }
+
+        75% {
+          transform: translateY(-10px) rotate(8deg) scale(1.15);
+          filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.6));
+        }
+      }
+
+      .new-booking-btn-center:hover .new-btn-icon-center {
+        transform: translateX(15px) rotate(25deg) scale(1.3);
+        animation-play-state: paused;
+        filter: drop-shadow(0 0 20px rgba(255, 255, 255, 1));
+      }
+
+      .new-booking-note-center {
+        margin-top: 20px;
+        color: #6c757d;
+        font-size: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        animation: newNoteBlinkCenter 3s ease-in-out infinite;
+      }
+
+      @keyframes newNoteBlinkCenter {
+
+        0%,
+        100% {
+          opacity: 1;
+        }
+
+        50% {
+          opacity: 0.7;
+        }
+      }
+
+      /* Contact Info */
+      .new-contact-info {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+        margin-top: 40px;
+      }
+
+      .new-contact-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--secondary);
+        font-weight: 600;
+        transition: all 0.3s ease;
+        padding: 15px 25px;
+        background: rgba(255, 255, 255, 0.8);
+        border-radius: 50px;
+        box-shadow: 0 5px 20px rgba(8, 26, 43, 0.1);
+      }
+
+      .new-contact-item:hover {
+        color: var(--primary);
+        transform: translateY(-3px);
+        box-shadow: 0 10px 30px rgba(24, 190, 210, 0.2);
+      }
+
+      .new-contact-item i {
+        font-size: 1.2rem;
+        color: var(--primary);
+      }
+
+      /* Enhanced Mobile Responsiveness */
+      /* Ultra-wide screens */
+      @media (min-width: 1920px) {
+        .new-expo-booking-section {
+          padding: 120px 0;
+        }
+
+        .new-expo-title-center {
+          font-size: 3rem;
+        }
+
+        .new-expo-description-center {
+          font-size: 1.4rem;
+          max-width: 800px;
+        }
+
+        .new-main-simulator-img-center {
+          max-height: 500px;
+        }
+
+        .new-feature-card {
+          padding: 35px 25px;
+        }
+
+        .new-feature-icon-card {
+          width: 80px;
+          height: 80px;
+          font-size: 2rem;
+        }
+      }
+
+      /* Large desktop */
+      @media (max-width: 1400px) {
+        .new-expo-title-center {
+          font-size: 3rem;
+        }
+
+        .new-main-simulator-img-center {
+          max-height: 400px;
+        }
+      }
+
+      @media (max-width: 1200px) {
+        .new-expo-booking-section {
+          padding: 80px 0;
+        }
+
+        .new-expo-title-center {
+          font-size: 3.5rem;
+        }
+
+        .new-popup-controls,
+        .new-popup-display {
+          top: -120px;
+        }
+
+        .new-popup-motion,
+        .new-popup-cockpit {
+          bottom: -120px;
+        }
+
+        .new-feature-popup {
+          width: 260px;
+          padding: 18px;
+        }
+
+        .new-hotspot {
+          width: 35px;
+          height: 35px;
+        }
+
+        .new-hotspot-icon {
+          font-size: 1rem;
+        }
+
+        .new-main-simulator-img-center {
+          max-height: 350px;
+        }
+      }
+
+      /* Tablet landscape */
+      @media (max-width: 1024px) and (orientation: landscape) {
+        .new-expo-booking-section {
+          padding: 60px 0;
+          min-height: 100vh;
+        }
+
+        .new-expo-title-center {
+          font-size: 3.2rem;
+        }
+
+        .new-main-simulator-img-center {
+          max-height: 300px;
+        }
+
+        .new-features-grid .col-lg-3 {
+          flex: 0 0 50%;
+          max-width: 50%;
+        }
+
+        .new-stats-section .col-lg-3 {
+          flex: 0 0 25%;
+          max-width: 25%;
+        }
+      }
+
+      @media (max-width: 992px) {
+        .new-expo-booking-section {
+          padding: 80px 0;
+        }
+
+        .new-expo-title-center {
+          font-size: 3rem;
+        }
+
+        .new-expo-description-center {
+          font-size: 1.2rem;
+        }
+
+        .new-feature-popup {
+          width: 250px;
+        }
+
+        .new-contact-info {
+          gap: 20px;
+        }
+
+        .new-main-simulator-img-center {
+          max-height: 320px;
+        }
+
+        /* Tablet portrait optimizations */
+        .new-features-grid .col-lg-3 {
+          flex: 0 0 50%;
+          max-width: 50%;
+          margin-bottom: 25px;
+        }
+
+        .new-stats-section .col-lg-3 {
+          flex: 0 0 50%;
+          max-width: 50%;
+          margin-bottom: 25px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .new-expo-booking-section {
+          padding: 60px 0;
+          min-height: auto;
+        }
+
+        .new-expo-header {
+          margin-bottom: 50px;
+        }
+
+        .new-expo-title-center {
+          font-size: 2.5rem;
+          line-height: 1.2;
+          margin-bottom: 20px;
+        }
+
+        .new-expo-description-center {
+          font-size: 1.1rem;
+          margin-bottom: 30px;
+          line-height: 1.6;
+        }
+
+        .new-simulator-showcase {
+          margin-bottom: 50px;
+        }
+
+        .new-simulator-main-container {
+          max-width: 100%;
+          padding: 0 10px;
+        }
+
+        .new-main-simulator-img-center {
+          max-height: 250px;
+        }
+
+        .new-features-grid {
+          margin-bottom: 40px;
+        }
+
+        .new-features-grid .row {
+          margin: 0 -10px;
+        }
+
+        .new-features-grid .col-lg-3 {
+          padding: 0 10px;
+          margin-bottom: 20px;
+        }
+
+        .new-stats-section {
+          margin-bottom: 40px;
+        }
+
+        .new-stats-section .row {
+          margin: 0 -10px;
+        }
+
+        .new-stats-section .col-lg-3 {
+          padding: 0 10px;
+          margin-bottom: 20px;
+        }
+
+        .new-feature-card {
+          padding: 20px 15px;
+          margin-bottom: 15px;
+        }
+
+        .new-feature-icon-card {
+          width: 50px;
+          height: 50px;
+          font-size: 1.3rem;
+          margin-bottom: 15px;
+        }
+
+        .new-feature-card h4 {
+          font-size: 1.1rem;
+          margin-bottom: 10px;
+        }
+
+        .new-feature-card p {
+          font-size: 0.9rem;
+        }
+
+        .new-stat-card {
+          padding: 20px 15px;
+          margin-bottom: 15px;
+        }
+
+        .new-stat-number-center {
+          font-size: 2rem;
+        }
+
+        .new-stat-label-center {
+          font-size: 0.9rem;
+        }
+
+        .new-booking-btn-center {
+          padding: 15px 30px;
+          font-size: 1rem;
+        }
+
+        .new-contact-info {
+          flex-direction: column;
+          align-items: center;
+          gap: 12px;
+        }
+
+        .new-contact-item {
+          font-size: 0.9rem;
+        }
+
+        /* Enhanced hotspots for mobile touch interaction */
+        .new-hotspot {
+          width: 50px;
+          height: 50px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          cursor: pointer;
+          touch-action: manipulation;
+          border: 3px solid rgba(255, 255, 255, 0.9);
+          background: rgba(0, 123, 255, 0.9);
+          backdrop-filter: blur(5px);
+        }
+
+        .new-hotspot-icon {
+          font-size: 1.2rem;
+          width: 100%;
+          height: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: white;
+        }
+
+        /* Mobile-optimized popup positioning */
+        .new-feature-popup {
+          position: fixed !important;
+          top: 50% !important;
+          left: 50% !important;
+          transform: translate(-50%, -50%) scale(0.9) !important;
+          width: 90% !important;
+          max-width: 320px !important;
+          padding: 25px !important;
+          z-index: 9999 !important;
+          box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3) !important;
+          border-radius: 15px !important;
+        }
+
+        .new-feature-popup.new-popup-visible {
+          transform: translate(-50%, -50%) scale(1) !important;
+        }
+
+        .new-float-element-center {
+          width: 30px;
+          height: 30px;
+          font-size: 1rem;
+        }
+
+        /* Mobile scroll optimization */
+        .new-features-grid .row,
+        .new-stats-section .row {
+          flex-wrap: nowrap;
+          overflow-x: auto;
+          scroll-snap-type: x mandatory;
+          -webkit-overflow-scrolling: touch;
+          scrollbar-width: none;
+          -ms-overflow-style: none;
+        }
+
+        .new-features-grid .row::-webkit-scrollbar,
+        .new-stats-section .row::-webkit-scrollbar {
+          display: none;
+        }
+
+        .new-features-grid .col-lg-3,
+        .new-stats-section .col-lg-3 {
+          flex: 0 0 280px;
+          scroll-snap-align: start;
+        }
+
+        /* Add scroll indicators */
+        .new-features-grid::after,
+        .new-stats-section::after {
+          display: block;
+          text-align: center;
+          color: var(--primary);
+          font-size: 0.8rem;
+          margin-top: 10px;
+          opacity: 0.7;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .new-expo-booking-section {
+          padding: 40px 0;
+        }
+
+        .new-expo-title-center {
+          font-size: 2rem;
+          letter-spacing: 1px;
+          line-height: 1.1;
+        }
+
+        .new-expo-subtitle-center {
+          font-size: 0.9rem;
+          letter-spacing: 2px;
+        }
+
+        .new-expo-description-center {
+          font-size: 1rem;
+          padding: 0 10px;
+        }
+
+        .new-booking-btn-center {
+          width: 100%;
+          justify-content: center;
+          padding: 18px 30px;
+          font-size: 1rem;
+          margin: 0 10px;
+        }
+
+        .new-feature-card {
+          margin: 0 5px 15px 5px;
+          padding: 18px 12px;
+        }
+
+        .new-feature-card h4 {
+          font-size: 1.1rem;
+        }
+
+        .new-stat-card {
+          margin: 0 5px 15px 5px;
+          padding: 18px 12px;
+        }
+
+        .new-stat-number-center {
+          font-size: 2rem;
+        }
+
+        .new-contact-item {
+          padding: 12px 20px;
+          font-size: 0.9rem;
+        }
+
+        .new-main-simulator-img-center {
+          max-height: 200px;
+        }
+
+        /* Improve touch targets */
+        .new-hotspot {
+          width: 55px;
+          height: 55px;
+          border-width: 4px;
+        }
+
+        .new-hotspot-icon {
+          font-size: 1.4rem;
+        }
+
+        /* Optimize floating particles for mobile performance */
+        .new-floating-particle {
+          display: none;
+        }
+
+        .new-image-glow-effect {
+          opacity: 0.3;
+        }
+      }
+
+      /* Extra small devices */
+      @media (max-width: 480px) {
+        .new-expo-title-center {
+          font-size: 1.8rem;
+        }
+
+        .new-expo-description-center {
+          font-size: 0.95rem;
+        }
+
+        .new-booking-btn-center {
+          padding: 16px 25px;
+          font-size: 0.95rem;
+        }
+
+        .new-main-simulator-img-center {
+          max-height: 180px;
+        }
+
+        .new-feature-card,
+        .new-stat-card {
+          padding: 15px 10px;
+        }
+
+        .new-feature-icon-card {
+          width: 45px;
+          height: 45px;
+          font-size: 1.2rem;
+        }
+      }
+
+      /* Very small devices */
+      @media (max-width: 360px) {
+        .new-expo-booking-section {
+          padding: 30px 0;
+        }
+
+        .new-expo-title-center {
+          font-size: 1.6rem;
+          margin-bottom: 15px;
+        }
+
+        .new-expo-description-center {
+          font-size: 0.9rem;
+          margin-bottom: 25px;
+        }
+
+        .new-booking-btn-center {
+          padding: 14px 20px;
+          font-size: 0.9rem;
+        }
+
+        .new-main-simulator-img-center {
+          max-height: 160px;
+        }
+
+        .new-features-grid .col-lg-3,
+        .new-stats-section .col-lg-3 {
+          flex: 0 0 100%;
+          max-width: 100%;
+        }
+
+        .new-contact-info {
+          padding: 0 10px;
+        }
+      }
+
+      /* High DPI and Retina Display Support */
+      @media (-webkit-min-device-pixel-ratio: 2),
+      (min-resolution: 192dpi) {
+        .new-main-simulator-img-center {
+          image-rendering: -webkit-optimize-contrast;
+          image-rendering: crisp-edges;
+        }
+
+        .new-feature-icon-card,
+        .new-hotspot-icon {
+          -webkit-font-smoothing: antialiased;
+          -moz-osx-font-smoothing: grayscale;
+        }
+      }
+
+      /* Accessibility and Performance Optimizations */
+      @media (prefers-reduced-motion: reduce) {
+
+        .new-expo-title-center,
+        .new-expo-subtitle-center,
+        .new-expo-description-center,
+        .new-booking-btn-center,
+        .new-feature-card,
+        .new-stat-card,
+        .new-floating-particle,
+        .new-image-glow-effect {
+          animation: none !important;
+          transition: none !important;
+        }
+
+        .new-hotspot {
+          animation: none !important;
+        }
+      }
+
+      /* Dark mode support */
+      @media (prefers-color-scheme: dark) {
+        .new-expo-booking-section {
+          background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+        }
+
+        .new-feature-card,
+        .new-stat-card {
+          background: rgba(255, 255, 255, 0.05);
+          border-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .new-expo-description-center {
+          color: rgba(255, 255, 255, 0.9);
+        }
+      }
+
+      /* Print styles */
+      @media print {
+        .new-expo-booking-section {
+          background: white !important;
+          color: black !important;
+          padding: 20px 0 !important;
+        }
+
+        .new-floating-particle,
+        .new-image-glow-effect,
+        .new-booking-btn-center {
+          display: none !important;
+        }
+
+        .new-expo-title-center,
+        .new-expo-description-center {
+          color: black !important;
+          text-shadow: none !important;
+        }
+      }
+
+      /* Scroll-triggered animations */
+      .new-expo-header.new-in-view .new-expo-badge-center {
+        animation: newSlideInDown 0.8s ease-out;
+      }
+
+      .new-expo-header.new-in-view .new-expo-title-center {
+        animation: newSlideInUp 0.8s ease-out 0.2s both;
+      }
+
+      .new-feature-card.new-in-view {
+        animation: newSlideInUp 0.8s ease-out both;
+      }
+
+      .new-stat-card.new-in-view {
+        animation: newSlideInUp 0.8s ease-out both;
+      }
+
+      @keyframes newSlideInDown {
+        from {
+          opacity: 0;
+          transform: translateY(-50px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes newSlideInUp {
+        from {
+          opacity: 0;
+          transform: translateY(50px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes newIconRipple {
+        0% {
+          transform: translate(-50%, -50%) scale(0);
+          opacity: 1;
+        }
+
+        100% {
+          transform: translate(-50%, -50%) scale(2);
+          opacity: 0;
+        }
+      }
+    </style>
+
+    <!-- JavaScript for Dubai Air Show 2025 Booking Section -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        // Intersection Observer for scroll-triggered animations
+        const observerOptions = {
+          threshold: 0.1,
+          rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('new-in-view');
+            }
+          });
+        }, observerOptions);
+
+        // Observe elements for animation
+        const animatedElements = document.querySelectorAll('.new-expo-header, .new-feature-card, .new-stat-card');
+        animatedElements.forEach(el => observer.observe(el));
+
+        // Enhanced booking button interaction (simplified - no popup)
+        const bookingBtn = document.querySelector('.new-booking-btn-center');
+        if (bookingBtn) {
+          bookingBtn.addEventListener('mouseenter', function () {
+            this.style.transform = 'translateY(-10px) scale(1.05)';
+          });
+
+          bookingBtn.addEventListener('mouseleave', function () {
+            this.style.transform = 'translateY(0) scale(1)';
+          });
+
+          // Simple click animation without popup
+          bookingBtn.addEventListener('click', function (e) {
+            // Create simple ripple effect
+            const ripple = document.createElement('span');
+            const rect = this.getBoundingClientRect();
+            const size = Math.max(rect.width, rect.height);
+            const x = e.clientX - rect.left - size / 2;
+            const y = e.clientY - rect.top - size / 2;
+
+            ripple.style.width = ripple.style.height = size + 'px';
+            ripple.style.left = x + 'px';
+            ripple.style.top = y + 'px';
+            ripple.style.position = 'absolute';
+            ripple.style.borderRadius = '50%';
+            ripple.style.background = 'rgba(255, 255, 255, 0.4)';
+            ripple.style.transform = 'scale(0)';
+            ripple.style.animation = 'ripple 0.6s ease-out';
+            ripple.style.pointerEvents = 'none';
+            ripple.style.zIndex = '1';
+
+            this.appendChild(ripple);
+
+            setTimeout(() => {
+              ripple.remove();
+            }, 600);
+
+            // Simple click animation
+            this.style.transform = 'translateY(-5px) scale(0.95)';
+            setTimeout(() => {
+              this.style.transform = 'translateY(-10px) scale(1.05)';
+            }, 150);
+          });
+        }
+
+        // Enhanced Interactive hotspots functionality
+        const hotspots = document.querySelectorAll('.new-hotspot');
+        let activePopup = null;
+        let hoverTimeout = null;
+
+        hotspots.forEach((hotspot, index) => {
+          const popup = hotspot.querySelector('.new-feature-popup');
+          const icon = hotspot.querySelector('.new-hotspot-icon');
+
+          // Ensure popup is properly initialized
+          if (popup) {
+            popup.style.opacity = '0';
+            popup.style.visibility = 'hidden';
+            popup.style.transform = 'translateY(20px) scale(0.9)';
+            popup.style.transition = 'all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+          }
+
+          // Enhanced hover effects for desktop
+          hotspot.addEventListener('mouseenter', function () {
+            if (window.innerWidth > 768) {
+              if (icon) {
+                icon.style.transition = 'all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+                icon.style.transform = 'translate(-50%, -50%) scale(1.3) rotate(360deg)';
+                icon.style.background = 'linear-gradient(135deg, #081a2b, #0a1e35)';
+                icon.style.boxShadow = '0 15px 40px rgba(8, 26, 43, 0.4), 0 0 30px rgba(24, 190, 210, 0.3)';
+                icon.style.borderColor = '#18bed2';
+              }
+
+              // Clear any existing timeout
+              if (hoverTimeout) clearTimeout(hoverTimeout);
+
+              // Show popup with delay for better UX
+              hoverTimeout = setTimeout(() => {
+                if (popup && this.matches(':hover')) {
+                  popup.style.opacity = '1';
+                  popup.style.visibility = 'visible';
+                  popup.style.transform = 'translateY(0) scale(1)';
+                  popup.style.zIndex = '1000';
+                }
+              }, 200);
+            }
+          });
+
+          hotspot.addEventListener('mouseleave', function () {
+            if (window.innerWidth > 768) {
+              if (icon) {
+                icon.style.transform = 'translate(-50%, -50%) scale(1) rotate(0deg)';
+                icon.style.background = 'linear-gradient(135deg, #18bed2, #16a8b8)';
+                icon.style.boxShadow = '0 5px 20px rgba(24, 190, 210, 0.4)';
+                icon.style.borderColor = 'rgba(255, 255, 255, 0.3)';
+              }
+
+              // Clear timeout
+              if (hoverTimeout) clearTimeout(hoverTimeout);
+
+              if (popup && activePopup !== popup) {
+                popup.style.opacity = '0';
+                popup.style.visibility = 'hidden';
+                popup.style.transform = 'translateY(20px) scale(0.9)';
+              }
+            }
+          });
+
+          // Enhanced click interaction for all devices
+          hotspot.addEventListener('click', function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+
+            console.log('Hotspot clicked:', index); // Debug log
+
+            // Enhanced visual feedback for click
+            if (icon) {
+              icon.style.transition = 'all 0.2s ease';
+              icon.style.transform = 'translate(-50%, -50%) scale(0.8)';
+
+              // Create ripple effect on icon
+              const ripple = document.createElement('div');
+              ripple.style.cssText = `
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                width: 100px;
+                height: 100px;
+                background: rgba(24, 190, 210, 0.3);
+                border-radius: 50%;
+                transform: translate(-50%, -50%) scale(0);
+                animation: newIconRipple 0.6s ease-out;
+                pointer-events: none;
+                z-index: 5;
+              `;
+
+              this.appendChild(ripple);
+              setTimeout(() => ripple.remove(), 600);
+
+              setTimeout(() => {
+                icon.style.transform = 'translate(-50%, -50%) scale(1.2)';
+                icon.style.background = 'linear-gradient(135deg, #081a2b, #0a1e35)';
+                icon.style.boxShadow = '0 10px 30px rgba(8, 26, 43, 0.5)';
+              }, 100);
+
+              setTimeout(() => {
+                icon.style.transform = 'translate(-50%, -50%) scale(1)';
+                icon.style.background = 'linear-gradient(135deg, #18bed2, #16a8b8)';
+                icon.style.boxShadow = '0 5px 20px rgba(24, 190, 210, 0.4)';
+              }, 300);
+            }
+
+            // Close other popups with animation
+            const allPopups = document.querySelectorAll('.new-feature-popup');
+            allPopups.forEach(p => {
+              if (p !== popup) {
+                p.style.opacity = '0';
+                p.style.visibility = 'hidden';
+                p.style.transform = 'translateY(20px) scale(0.9)';
+              }
+            });
+
+            // Toggle current popup with enhanced animation
+            if (popup) {
+              const isVisible = popup.style.opacity === '1' || popup.style.visibility === 'visible';
+
+              if (isVisible) {
+                popup.style.opacity = '0';
+                popup.style.visibility = 'hidden';
+                popup.style.transform = 'translateY(20px) scale(0.9)';
+                activePopup = null;
+                console.log('Popup hidden'); // Debug log
+              } else {
+                popup.style.opacity = '1';
+                popup.style.visibility = 'visible';
+                popup.style.transform = 'translateY(0) scale(1)';
+                popup.style.zIndex = '1000';
+                activePopup = popup;
+                console.log('Popup shown'); // Debug log
+
+                // Auto-hide after 8 seconds on mobile for better UX
+                if (window.innerWidth <= 768) {
+                  setTimeout(() => {
+                    if (activePopup === popup) {
+                      popup.style.opacity = '0';
+                      popup.style.visibility = 'hidden';
+                      popup.style.transform = 'translateY(20px) scale(0.9)';
+                      activePopup = null;
+                    }
+                  }, 8000);
+                }
+              }
+            }
+          });
+
+          // Touch events for better mobile experience
+          hotspot.addEventListener('touchstart', function (e) {
+            e.preventDefault();
+            const icon = this.querySelector('.new-hotspot-icon');
+            if (icon) {
+              icon.style.transform = 'translate(-50%, -50%) scale(1.1)';
+            }
+          });
+
+          hotspot.addEventListener('touchend', function (e) {
+            e.preventDefault();
+            const icon = this.querySelector('.new-hotspot-icon');
+            if (icon) {
+              icon.style.transform = 'translate(-50%, -50%) scale(1)';
+            }
+          });
+        });
+
+        // Close popups when clicking outside
+        document.addEventListener('click', function (e) {
+          if (!e.target.closest('.new-hotspot') && !e.target.closest('.new-feature-popup')) {
+            const allPopups = document.querySelectorAll('.new-feature-popup');
+            allPopups.forEach(popup => {
+              popup.style.opacity = '0';
+              popup.style.visibility = 'hidden';
+              popup.style.transform = 'translateY(20px) scale(0.9)';
+            });
+            activePopup = null;
+          }
+        });
+
+        // Handle window resize
+        window.addEventListener('resize', function () {
+          if (window.innerWidth > 768 && activePopup) {
+            activePopup.style.opacity = '0';
+            activePopup.style.visibility = 'hidden';
+            activePopup.style.transform = 'translateY(20px) scale(0.9)';
+            activePopup = null;
+          }
+        });
+
+        // Feature cards hover effects
+        const featureCards = document.querySelectorAll('.new-feature-card');
+        featureCards.forEach(card => {
+          card.addEventListener('mouseenter', function () {
+            this.style.transform = 'translateY(-20px) scale(1.03)';
+            this.style.boxShadow = '0 30px 80px rgba(24, 190, 210, 0.25)';
+          });
+
+          card.addEventListener('mouseleave', function () {
+            this.style.transform = 'translateY(0) scale(1)';
+            this.style.boxShadow = '0 15px 50px rgba(8, 26, 43, 0.1)';
+          });
+        });
+
+        // Stats cards hover effects
+        const statCards = document.querySelectorAll('.new-stat-card');
+        statCards.forEach(card => {
+          card.addEventListener('mouseenter', function () {
+            this.style.transform = 'translateY(-25px) scale(1.05)';
+            this.style.boxShadow = '0 30px 80px rgba(24, 190, 210, 0.25)';
+          });
+
+          card.addEventListener('mouseleave', function () {
+            this.style.transform = 'translateY(0) scale(1)';
+            this.style.boxShadow = '0 15px 50px rgba(8, 26, 43, 0.1)';
+          });
+        });
+
+        // Simulator image interaction
+        const simulatorImage = document.querySelector('.new-simulator-image-interactive');
+        if (simulatorImage) {
+          simulatorImage.addEventListener('mouseenter', function () {
+            this.style.transform = 'translateY(-20px) scale(1.03) rotateY(5deg) rotateX(5deg)';
+            this.style.boxShadow = '0 60px 140px rgba(24, 190, 210, 0.35)';
+          });
+
+          simulatorImage.addEventListener('mouseleave', function () {
+            this.style.transform = 'translateY(0) scale(1) rotateY(0deg) rotateX(0deg)';
+            this.style.boxShadow = '0 30px 80px rgba(8, 26, 43, 0.2)';
+          });
+        }
+
+        // Stats counter animation with enhanced effects
+        const statNumbers = document.querySelectorAll('.new-stat-number-center');
+        const animateCounter = (element, target) => {
+          let current = 0;
+          const increment = target / 120; // Slower animation
+          const timer = setInterval(() => {
+            current += increment;
+            if (current >= target) {
+              current = target;
+              clearInterval(timer);
+              // Add completion effect
+              element.style.transform = 'scale(1.1)';
+              setTimeout(() => {
+                element.style.transform = 'scale(1)';
+              }, 200);
+            }
+            const suffix = element.textContent.includes('+') ? '+' :
+              element.textContent.includes('%') ? '%' : '';
+            element.textContent = Math.floor(current) + suffix;
+          }, 16);
+        };
+
+        // Trigger counter animation when stats come into view
+        const statsObserver = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              const number = entry.target;
+              const originalText = number.textContent;
+              const target = parseInt(originalText);
+              if (!isNaN(target)) {
+                animateCounter(number, target);
+              }
+              statsObserver.unobserve(number);
+            }
+          });
+        }, { threshold: 0.5 });
+
+        statNumbers.forEach(num => statsObserver.observe(num));
+
+        // Enhanced parallax effect for background elements
+        let ticking = false;
+        const updateParallax = () => {
+          const scrolled = window.pageYOffset;
+          const parallaxElements = document.querySelectorAll('.new-bg-circle-center, .new-float-element-center');
+
+          parallaxElements.forEach((element, index) => {
+            const speed = 0.3 + (index * 0.1);
+            const yPos = -(scrolled * speed);
+            element.style.transform = `translate3d(0, ${yPos}px, 0)`;
+          });
+
+          ticking = false;
+        };
+
+        const requestParallax = () => {
+          if (!ticking) {
+            requestAnimationFrame(updateParallax);
+            ticking = true;
+          }
+        };
+
+        window.addEventListener('scroll', requestParallax);
+
+        // Contact items hover effects
+        const contactItems = document.querySelectorAll('.new-contact-item');
+        contactItems.forEach(item => {
+          item.addEventListener('mouseenter', function () {
+            this.style.transform = 'translateY(-5px) scale(1.05)';
+            this.style.boxShadow = '0 15px 40px rgba(24, 190, 210, 0.25)';
+          });
+
+          item.addEventListener('mouseleave', function () {
+            this.style.transform = 'translateY(0) scale(1)';
+            this.style.boxShadow = '0 5px 20px rgba(8, 26, 43, 0.1)';
+          });
+        });
+
+        // Mobile responsiveness adjustments
+        const handleResize = () => {
+          const isMobile = window.innerWidth <= 768;
+
+          if (isMobile) {
+            // Disable some hover effects on mobile for better performance
+            featureCards.forEach(card => {
+              card.style.transform = 'none';
+              card.style.transition = 'none';
+            });
+
+            statCards.forEach(card => {
+              card.style.transform = 'none';
+              card.style.transition = 'none';
+            });
+          } else {
+            // Re-enable hover effects on desktop
+            featureCards.forEach(card => {
+              card.style.transition = 'all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+            });
+
+            statCards.forEach(card => {
+              card.style.transition = 'all 0.4s ease';
+            });
+          }
+        };
+
+        window.addEventListener('resize', handleResize);
+        handleResize(); // Initial call
+
+        // Add loading animation for images
+        const images = document.querySelectorAll('.new-main-simulator-img-center');
+        images.forEach(img => {
+          img.addEventListener('load', function () {
+            this.style.opacity = '0';
+            this.style.transform = 'scale(1.1)';
+            setTimeout(() => {
+              this.style.transition = 'all 0.6s ease';
+              this.style.opacity = '1';
+              this.style.transform = 'scale(1)';
+            }, 100);
+          });
+        });
+      });
+
+      // Enhanced CSS animations
+      const style = document.createElement('style');
+      style.textContent = `
+        @keyframes ripple {
+          to {
+            transform: scale(4);
+            opacity: 0;
+          }
+        }
+        
+        @keyframes fadeIn {
+          from { opacity: 0; }
+          to { opacity: 1; }
+        }
+        
+        @keyframes slideInUp {
+          from {
+            opacity: 0;
+            transform: translateY(30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+        
+        .new-feature-popup {
+          backdrop-filter: blur(10px);
+          -webkit-backdrop-filter: blur(10px);
+        }
+        
+        .new-hotspot-icon {
+          backdrop-filter: blur(5px);
+          -webkit-backdrop-filter: blur(5px);
+        }
+      `;
+      document.head.appendChild(style);
+    </script>
+
+    <!-- GT About Section Start -->
+    <section class="gt-about-section-2 section-bg-2 fix section-padding">
+      <div class="gt-about-shape">
+        <img src="assets/img/home-2/about/about-shape.png" alt="img" />
+      </div>
+      <div class="gt-bg-shape">
+        <img src="assets/img/home-2/about/bg-shape.png" alt="img" />
+      </div>
+      <section class="gt-xriders-section section-padding fix">
+        <div class="gt-line-shape">
+          <div class="section-animation-shape1-1 animation-infinite-test gt-line-shape-animation animation-infinite"
+            style="background-image: url('assets/img/home-3/event/line.png')"></div>
+        </div>
+        <div class="container">
+          <div class="gt-section-title text-center">
+            <h6 class="wow fadeInUp gt-style-3" style="color: aliceblue;">Services</h6>
+            <h2 class="wow splt-txt" style="color: aliceblue;" data-splitting>FSDC CORE OFFERINGS</h2>
+          </div>
+          <div class="row">
+            <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+              <div class="gt-xriders-item">
+                <div class="gt-xriders-image">
+                  <img src="assets/img/home/services1.webp" alt="img" />
+                  <div class="xriders-content">
+                    <div class="icon">
+                      <i class="icon-icon-17"></i>
+                    </div>
+                    <div class="content-item">
+                      <div class="content">
+                        <div class="text">
+                          <h3>
+                            <a href="services/full‑motion‑simulators/"> Full‑Motion Flight Simulators </a>
+                          </h3>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="xriders-bottom">
+                      <p>
+                        Full-Motion Flight Simulators with advance type specific training.
+                      </p>
+                      <div class="xriders-btn">
+                        <a href="services/full‑motion‑simulators/" class="link-btn">READ MORE</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+              <div class="gt-xriders-item">
+                <div class="gt-xriders-image">
+                  <img src="assets/img/home//services2.webp" alt="img" />
+                  <div class="xriders-content">
+                    <div class="icon">
+                      <i class="icon-icon-18"></i>
+                    </div>
+                    <div class="content-item">
+                      <div class="content">
+                        <div class="text">
+                          <h3>
+                            <a href="services/mixed‑reality‑vr‑xr‑simulators/"> Mixed‑Reality & VR Simulators </a>
+                          </h3>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="xriders-bottom">
+                      <p>
+                        Mixed-Reality & VR Simulators with Photoreal Visuals & Motion Dynamics
+                      </p>
+                      <div class="xriders-btn">
+                        <a href="services/mixed‑reality‑vr‑xr‑simulators/" class="link-btn">READ MORE</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".7s">
+              <div class="gt-xriders-item">
+                <div class="gt-xriders-image">
+                  <img src="assets/img/home/services3.webp" alt="img" />
+                  <div class="xriders-content">
+                    <div class="icon">
+                      <i class="icon-icon-19"></i>
+                    </div>
+                    <div class="content-item">
+                      <div class="content">
+                        <div class="text">
+                          <h3>
+                            <a href="services/custom‑solutions/"> Custom Simulator Solutions</a>
+                          </h3>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="xriders-bottom">
+                      <p>
+                        Custom-Built Simulator Solutions for Specialized Training Needs
+                      </p>
+                      <div class="xriders-btn">
+                        <a href="services/custom‑solutions/" class="link-btn">READ MORE</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- GT Team Section Start -->
+    <section class="gt-team-section-4 fix section-padding">
+      <div class="horse-shape">
+        <img src="assets/img/home-4/team/horse-shape.png" alt="img">
+      </div>
+      <div class="container">
+        <div class="gt-section-title text-center">
+          <h2 class="wow splt-txt" data-splitting>
+             Featured Services
+          </h2>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+            <div class="gt-team-image-4">
+              <img src="assets/img/home/featured1.webp" alt="img">
+              <div class="gt-team-content">
+                <div class="gt-team-title">
+                  <h3><a href="services/rotary‑wing/">Rotary-Wing </a></h3>
+                </div>
+                <a href="services/rotary‑wing/" class="arrow-icon"><i class="icon-icon-1"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+            <div class="gt-team-image-4">
+              <img src="assets/img/home/featured2.webp" alt="img">
+              <div class="gt-team-content">
+                <div class="gt-team-title">
+                  <h3><a href="services/fixed‑wing/">Fixed-Wing </a></h3>
+                </div>
+                <a href="services/fixed‑wing/" class="arrow-icon"><i class="icon-icon-1"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- GT Counter Section Start -->
+    <section class="gt-counter-section section-padding section-bg">
+      <div class="gt-counter-shape">
+        <img src="assets/img/home-1/counter-shape.png" alt="img">
+      </div>
+      <div class="container">
+        <div class="gt-counter-wrapper">
+          <div class="row g-4">
+            <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".4s">
+              <div class="gt-counter-box">
+                <div class="gt-icon">
+                  <i class="icon-icon-8"></i>
+                </div>
+                <div class="gt-content">
+                  <h2><span class="gt-count">300</span>+</h2>
+                  <p> Hours <br> Trained</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".6s">
+              <div class="gt-counter-box">
+                <div class="gt-icon">
+                  <i class="icon-icon-9"></i>
+                </div>
+                <div class="gt-content">
+                  <h2><span class="gt-count">10</span>+</h2>
+                  <p>Years of <br> Expertise</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".8s">
+              <div class="gt-counter-box">
+                <div class="gt-icon">
+                  <i class="icon-icon-10"></i>
+                </div>
+                <div class="gt-content">
+                  <h2><span class="gt-count">20</span>+</h2>
+                  <p>Expert <br> Consultants</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".2s">
+              <div class="gt-counter-box">
+                <div class="gt-icon">
+                  <i class="icon-icon-7"></i>
+                </div>
+                <div class="gt-content">
+                  <h2><span class="gt-count">3000</span>+</h2>
+                  <p>CO2 (kg) Emissions <br> Saved</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <style>
+      /* make the section the positioning context & clip overflow */
+      .gt-team-section-4 {
+        position: relative;
+        overflow: hidden;
+      }
+
+      /* prepare the horse-shape for a top-only transition */
+      .horse-shape {
+        position: absolute;
+        /* we’ll set top/left in JS */
+        /* horizontally center */
+        transition: top 10s ease-in-out;
+        will-change: top;
+      }
+    </style>
+    <!-- Place this just before </body> or in your DOM-ready bundle -->
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const section = document.querySelector('.gt-team-section-4');
+        const wrapper = document.querySelector('.horse-shape');
+        if (!section || !wrapper) return;
+        const img = wrapper.querySelector('img');
+
+        // 1) Temporarily restore its normal (static) placement so we can measure it
+        wrapper.style.position = '';
+        wrapper.style.left = '';
+        wrapper.style.top = '';
+        wrapper.style.transform = '';
+        const normalRect = wrapper.getBoundingClientRect();
+        const sectionRect = section.getBoundingClientRect();
+        const finalTop = normalRect.top - sectionRect.top;
+
+        // 2) Now switch to absolute, start above the section
+        wrapper.style.position = 'absolute';
+        wrapper.style.top = -img.offsetHeight + 'px';
+
+        // 3) Trigger the transition down to the captured finalTop
+        requestAnimationFrame(() => {
+          wrapper.style.top = finalTop + 'px';
+        });
+      });
+    </script>
+
+
+    <!-- GT Purposes Section Start -->
+    <section class="gt-purposes-section fix">
+      <div class="gt-dot-shape">
+        <img src="assets/img/home-1/purposes/dot-shape.png" alt="img" />
+      </div>
+      <div class="gt-bike-shape float-bob-x">
+        <img src="assets/img/home-1/purposes/bike-shape.png" alt="img" />
+      </div>
+      <div class="gt-dot-shape-2">
+        <img src="assets/img/home-1/purposes/dot-shape-2.png" alt="img" />
+      </div>
+      <div class="gt-bike-shape-2">
+        <img src="assets/img/home-1/purposes/bike-shape-2.png" alt="img" />
+      </div>
+      <div class="gt-bg-shape-2">
+        <img src="assets/img/home-1/purposes/bg-shape-2.png" alt="img" />
+      </div>
+      <div class="container">
+        <div class="gt-purposes-wrapper">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-6">
+              <div class="gt-purposes-image">
+                <img src="assets/img/home/why.webp" alt="img" class="wow img-custom-anim-left" />
+                <div class="gt-circle-box">
+                  <a href="contact/" class="gt-arrow">
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                  <div class="gt-text-circle">
+                    <img src="assets/img/home-1/text-circle.png" alt="img" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="gt-purposes-content">
+                <div class="gt-section-title mb-0">
+                  <h6 class="text-white wow fadeInUp">OUR PURPOSES</h6>
+                  <h2 class="text-white wow splt-txt" data-splitting>
+                    WHY FSDC?
+                  </h2>
+                </div>
+                <ul class="gt-icon-items">
+                  <li class="wow fadeInUp" data-wow-delay=".3s">
+                    <div class="gt-purposes-icon">
+                      <i class="icon-icon-11"></i>
+                    </div>
+                    <div class="gt-icon-purposes-content">
+                      <h3>Energy‑Efficient Design</h3>
+                      <p>
+                        Digital and electric motion systems cut power usage, reduce OPEX, and deliver high availability.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="wow fadeInUp" data-wow-delay=".5s">
+                    <div class="gt-purposes-icon">
+                      <i class="icon-icon-12"></i>
+                    </div>
+                    <div class="gt-icon-purposes-content">
+                      <h3> Compact, Modular Architecture</h3>
+                      <p>
+                        Fits varied training facilities; easy maintenance and upgrades.
+
+                      </p>
+                    </div>
+                  </li>
+                  <li class="wow fadeInUp" data-wow-delay=".3s">
+                    <div class="gt-purposes-icon">
+                      <i class="icon-icon-13"></i>
+                    </div>
+                    <div class="gt-icon-purposes-content">
+                      <h3>Performance‑Driven Quality</h3>
+                      <p>
+                        Trusted by aviation pros, our simulators replicate exact aircraft behavior.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="wow fadeInUp" data-wow-delay=".3s">
+                    <div class="gt-purposes-icon">
+                      <i class="icon-icon-13a"></i>
+                    </div>
+                    <div class="gt-icon-purposes-content">
+                      <h3>Emergency‑Ready Training</h3>
+                      <p>
+                        Covers full spectrum of in-flight scenarios from engine-out to severe weather.
+                      </p>
+                    </div>
+                  </li>
+                </ul>
+                <a href="about/" class="gt-theme-btn wow fadeInUp" data-wow-delay=".5s">
+                  <span class="gt-icon-btn"><i class="icon-icon-1"></i></span>
+                  <span class="gt-text-btn">
+                    <span class="gt-text-2">LEARN MORE</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- GT Pricing Section Start -->
+    <section class="gt-pricing-section-4 fix section-padding section-bg">
+      <div class="horse-shape">
+        <img src="assets/img/home-4/shape/right-shape.png" alt="img">
+      </div>
+      <div class="container">
+        <div class="gt-section-title-area">
+          <div class="gt-section-title text-center">
+            <h2 class="wow splt-txt" data-splitting>
+              BROCHURE & DOWNLOADS
+            </h2>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+            <div class="gt-pricing-box-items bg-white mt-30">
+              <div class="gt-pricing-header">
+                <h3></h3>
+                <h2>
+                  FSDC Overview
+                </h2>
+              </div>
+              <a href="assets/pdf/FSDC-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                <span class="gt-text-btn">
+                  <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
+                </span>
+              </a>
+            </div>
+          </div>
+              <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+            <div class="gt-pricing-box-items bg-white mt-30">
+              <span class="gt-price-tag">MOST POPULAR</span>
+              <div class="gt-pricing-header">
+                <h2>
+                  AeroMix Multi Crew Series
+                </h2>
+              </div>
+              <ul class="gt-pricing-list-items">
+                <li>
+                  <i class="icon-icon-3"></i>
+                  Super Mushshak 
+                  <a href="assets/pdf/Brochure-SMK.pdf" target="_blank" class="gt-theme-btn">
+                    <span class="gt-text-btn">
+                      <span class="gt-text-2"><i class="icon-icon-1"></i>DOWNLOAD NOW</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <i class="icon-icon-3"></i>
+                  Enstrom 280-FX
+                  <a href="assets/pdf/Enstrom-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                    <span class="gt-text-btn">
+                      <span class="gt-text-2"><i class="icon-icon-1"></i>DOWNLOAD NOW</span>
+                    </span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+            <div class="gt-pricing-box-items bg-white mt-30">
+              <div class="gt-pricing-header">
+                <h2>
+                  AeroSim Pro Series
+                </h2>
+              </div>
+              <ul class="gt-pricing-list-items">
+                <li>
+                  <i class="icon-icon-3"></i>
+                  Mushshak MFI‑17
+                  <a href="assets/pdf/Mushshak-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                    <span class="gt-text-btn">
+                      <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <i class="icon-icon-3"></i>
+                  Mi‑17
+                  <a href="assets/pdf/Mi-17-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                    <span class="gt-text-btn">
+                      <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <i class="icon-icon-3"></i>
+                  AS‑350 / H125
+                  <a href="assets/pdf/AS-350-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                    <span class="gt-text-btn">
+                      <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
+                    </span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+    <!-- GT News Section Start -->
+    <section class="gt-news-section-2 fix section-padding section-bg">
+      <div class="container">
+        <h2 class="gt-sub-title">READ OUR ARTICLES AND NEWS</h2>
+        <div class="gt-section-title-area">
+          <div class="gt-section-title">
+            <h6 class="wow fadeInUp">O U R BLOGS</h6>
+            <h2 class="wow splt-txt" data-splitting>
+              READ OUR ARTICLES AND NEWS
+            </h2>
+          </div>
+          <a href="blogs/" class="gt-theme-btn style-2 wow fadeInUp" data-wow-delay=".5s">
+            <span class="gt-icon-btn"><i class="icon-icon-1"></i></span>
+            <span class="gt-text-btn">
+              <span class="gt-text-2">VIEW ALL BLOGS</span>
+            </span>
+          </a>
+        </div>
+        <div class="row">
+          <div class="col-lg-6 wow fadeInUp" data-wow-delay=".3s">
+            <div class="gt-news-left-items">
+              <div class="gt-news-image">
+                <img src="assets/img/home/blog1.webp" alt="img" />
+              </div>
+              <div class="gt-news-content">
+                <ul class="gt-date-list">
+                  <li>
+                    <i class="fa-solid fa-calendar-days"></i>
+                    11 March 2025
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-comments"></i>
+                    19 Comments
+                  </li>
+                </ul>
+                <h3>
+                  <a
+                    href="blogs/how-vr-mixed-reality-flight-simulators-are-revolutionizing-pilot-training-in-pakistan/">How
+                    VR & Mixed‑Reality Flight Simulators Are Revolutionizing Pilot Training in Pakistan</a>
+                </h3>
+                <a href="blogs/how-vr-mixed-reality-flight-simulators-are-revolutionizing-pilot-training-in-pakistan/"
+                  class="gt-theme-btn style-2">
+                  <span class="gt-icon-btn"><i class="icon-icon-1"></i></span>
+                  <span class="gt-text-btn">
+                    <span class="gt-text-2">READ MORE</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="gt-news-right-items">
+              <div class="gt-news-box-items wow fadeInUp" data-wow-delay=".3s">
+                <div class="gt-news-image">
+                  <img src="assets/img/home/blog2.webp" alt="img" />
+                </div>
+                <div class="gt-news-content">
+                  <ul class="gt-date-list">
+                    <li>
+                      <i class="fa-solid fa-calendar-days"></i>
+                      11 March 2025
+                    </li>
+                    <li>
+                      <i class="fa-solid fa-comments"></i>
+                      19 Comments
+                    </li>
+                  </ul>
+                  <h3>
+                    <a href="blogs/electric-vs-hydraulic-why-full-motion-simulators-are-going-all-electric/">Electric
+                      vs. Hydraulic: Why Full‑Motion Simulators Are Going All‑Electric</a>
+                  </h3>
+                  <a href="blogs/electric-vs-hydraulic-why-full-motion-simulators-are-going-all-electric/"
+                    class="gt-theme-btn style-2">
+                    <span class="gt-icon-btn"><i class="icon-icon-1"></i></span>
+                    <span class="gt-text-btn">
+                      <span class="gt-text-2">READ MORE</span>
+                    </span>
+                  </a>
+                </div>
+              </div>
+              <div class="gt-news-box-items wow fadeInUp" data-wow-delay=".5s">
+                <div class="gt-news-image">
+                  <img src="assets/img/home/blog3.webp" alt="img" />
+                </div>
+                <div class="gt-news-content">
+                  <ul class="gt-date-list">
+                    <li>
+                      <i class="fa-solid fa-calendar-days"></i>
+                      11 March 2025
+                    </li>
+                    <li>
+                      <i class="fa-solid fa-comments"></i>
+                      19 Comments
+                    </li>
+                  </ul>
+                  <h3>
+                    <a href="blogs/top-5-safety-scenarios-you-can-train-using-full-flight-simulators/">Top 5 Safety
+                      Scenarios You Can Train Using Full‑Flight Simulators</a>
+                  </h3>
+                  <a href="blogs/top-5-safety-scenarios-you-can-train-using-full-flight-simulators/"
+                    class="gt-theme-btn style-2">
+                    <span class="gt-icon-btn"><i class="icon-icon-1"></i></span>
+                    <span class="gt-text-btn">
+                      <span class="gt-text-2">READ MORE</span>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="indicators">
+      <div id="airspeed"></div>
+      <div id="attitude"></div>
+      <div id="altimeter"></div>
+      <div id="coordinator"></div>
+      <div id="heading"></div>
+      <div id="vertical"></div>
+    </div>
+
+    <style>
+      /* Center all indicators horizontally and vertically */
+      .indicators {
+        display: flex;
+        /* enable flexbox */
+        justify-content: center;
+        /* center along main (row) axis */
+        align-items: center;
+        /* center along cross (column) axis */
+        flex-wrap: wrap;
+        /* wrap to next line if necessary */
+        background-color: transparent;
+      }
+
+      /* Optional: uniform size & styling for each indicator */
+      .indicators>div {
+        display: flex;
+        justify-content: center;
+        /* center any inner content */
+        align-items: center;
+        /* center any inner content */
+      }
+    </style>
+    <!-- GT News Newsletter Start -->
+    <section class="gt-newsletter-section fix section-bg">
+      <div class="container">
+        <div class="gt-newsletter-wrapper">
+          <a href="./" class="gt-footer-logo">
+            <img src="assets/img/logo/white-logo.svg" alt="img">
+          </a>
+          <div class="gt-cta-content-wrapper">
+            <div class="gt-content">
+              <h3>Our Newsletter</h3>
+              <p>Subscribe for More Update</p>
+            </div>
+            <div class="search-widget">
+              <input type="email" id="email" placeholder="Your Email Address">
+              <button type="submit" class="gt-theme-btn">
+                <span class="gt-icon-btn"><i class="icon-icon-1"></i></span>
+                <span class="gt-text-btn">
+                  <span class="gt-text-2">SUBSCRIBE NOW</span>
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GT Footer Section Start -->
+    <footer class="gt-footer-section footer-bg fix" style="
+          background-image: url('assets/img/home/footer-bg.webp');
+          background-repeat: no-repeat;
+          background-position: center center;
+          background-size: cover;
+        ">
+      <div class="container">
+        <div class="gt-footer-widget-wrapper gt-widget-wrapper-3">
+          <div class="row justify-content-between">
+            <div class="col-xl-4 col-lg-6 col-md-12 wow fadeInUp" data-wow-delay=".2s">
+              <div class="gt-footer-widget-items">
+                <div class="gt-widget-head">
+                  <h3>Contact Us</h3>
+                </div>
+                <div class="gt-footer-content">
+                  <p>
+                    Rawalpindi, Pakistan
+                  </p>
+                  <ul class="gt-list">
+                    <li>
+                      <a href="mailto:info@fsdcpak.com">
+                        info@fsdcpak.com
+                      </a>
+                    </li>
+                    <li>
+                      <a href="tel:+92515177639">+92515177639</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-6 col-sm-6 wow fadeInUp" data-wow-delay=".4s">
+              <div class="gt-footer-widget-items">
+                <div class="gt-widget-head">
+                  <h3>Our Services</h3>
+                </div>
+                <ul class="gt-list-area">
+                  <li>
+                    <a href="services/full‑motion‑simulators/">
+                      Full Motion Simulators
+                    </a>
+                  </li>
+                  <li>
+                    <a href="services/mixed‑reality‑vr‑xr‑simulators/">
+                      Mixed Reality Simulators
+                    </a>
+                  </li>
+                  <li>
+                    <a href="services/custom‑solutions/">
+                      Custom Solutions
+                    </a>
+                  </li>
+ 
+                </ul>
+              </div>
+            </div>
+            <div class="col-xl-2 ps-xxl-5 col-lg-3 col-md-6 col-sm-6 wow fadeInUp" data-wow-delay=".6s">
+              <div class="gt-footer-widget-items">
+                <div class="gt-widget-head">
+                  <h3>Useful Links</h3>
+                </div>
+                <ul class="gt-list-area">
+                  <li>
+                    <a href="home/">
+                      Home
+                    </a>
+                  </li>
+                  <li>
+                    <a href="about/">
+                      About Us
+                    </a>
+                  </li>
+                  <li>
+                    <a href="blogs/">
+                      Blogs
+                    </a>
+                  </li>
+                  <li>
+                    <a href="contact/">
+                      Contact Us
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <!--
+                                        <div class="col-xl-4 ps-xxl-5 col-lg-4 col-md-6 col-sm-6 wow fadeInUp" data-wow-delay=".8s">
+                        <div class="gt-footer-widget-items">
+                            <div class="gt-widget-head">
+                                <h3>Gallery</h3>
+                            </div>
+                            <div class="footer-gallery">
+                                <div class="gallery-wrap">
+                                    <div class="gallery-item">
+                                        <div class="thumb">
+                                            <a href="assets/img/home-3/footer/gallery-1.jpg" class="img-popup">
+                                                <img src="assets/img/home-3/footer/gallery-1.jpg" alt="gallery-img">
+                                                <div class="icon">
+                                                    <i class="far fa-plus"></i>
+                                                </div>
+                                            </a>
+                                        </div>
+                                        <div class="thumb">
+                                            <a href="assets/img/home-3/footer/gallery-2.jpg" class="img-popup">
+                                                <img src="assets/img/home-3/footer/gallery-2.jpg" alt="gallery-img">
+                                                <div class="icon">
+                                                    <i class="far fa-plus"></i>
+                                                </div>
+                                            </a>
+                                        </div>
+                                        <div class="thumb">
+                                            <a href="assets/img/home-3/footer/gallery-3.jpg" class="img-popup">
+                                                <img src="assets/img/home-3/footer/gallery-3.jpg" alt="gallery-img">
+                                                <div class="icon">
+                                                    <i class="far fa-plus"></i>
+                                                </div>
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="gallery-item">
+                                        <div class="thumb">
+                                            <a href="assets/img/home-3/footer/gallery-4.jpg" class="img-popup">
+                                                <img src="assets/img/home-3/footer/gallery-4.jpg" alt="gallery-img">
+                                                <div class="icon">
+                                                    <i class="far fa-plus"></i>
+                                                </div>
+                                            </a>
+                                        </div>
+                                        <div class="thumb">
+                                            <a href="assets/img/home-3/footer/gallery-5.jpg" class="img-popup">
+                                                <img src="assets/img/home-3/footer/gallery-5.jpg" alt="gallery-img">
+                                                <div class="icon">
+                                                    <i class="far fa-plus"></i>
+                                                </div>
+                                            </a>
+                                        </div>
+                                        <div class="thumb">
+                                            <a href="assets/img/home-3/footer/gallery-6.jpg" class="img-popup">
+                                                <img src="assets/img/home-3/footer/gallery-6.jpg" alt="gallery-img">
+                                                <div class="icon">
+                                                    <i class="far fa-plus"></i>
+                                                </div>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    -->
+
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom footer-bottom-3 wow fadeInUp" data-wow-delay=".3s">
+        <div class="container">
+          <div class="gt-footer-wrapper-3">
+            <p>© 2025 <b>FSDC</b>. All Rights Reserved.</p>
+            <ul class="gt-bottom-list">
+              <li>
+                <a href="contact/">Terms & Conditions</a>
+              </li>
+              <li>
+                <a href="contact/">Privacy Policy</a>
+              </li>
+              <li>
+                <a href="contact/">Contact Us</a>
+              </li>
+            </ul>
+            <div class="gt-social-icon d-flex align-items-center">
+              <a href="https://www.linkedin.com/company/simulator-division-aerosolutions/" target="_blank"><i
+                  class="fab fa-linkedin"></i></a>
+              <a href="https://www.youtube.com/@FSDCPak" target="_blank"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==== color switcher start ==== -->
+    <div class="color-palate">
+      <button class="color-trigger">
+        <i class="fa-solid fa-gear"></i>
+      </button>
+      <button class="close-color-trigger">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="color-palate-inner">
+        <a href="./" class="palate-logo">
+          <img src="assets/img/logo/black-logo.svg" alt="img" />
+        </a>
+        <div class="various-color clearfix">
+          <h6>Multiple Colors</h6>
+          <div class="color-picker-panel">
+            <label><input type="color" data-var="--gt-theme" value="#E63946" /></label>
+            <label><input type="color" data-var="--gt-theme" value="#246af4" /></label>
+            <label><input type="color" data-var="--gt-theme" value="#122f2a" /></label>
+            <label><input type="color" data-var="--gt-theme" value="#e092fd" /></label>
+          </div>
+        </div>
+        <h6>RTL Version</h6>
+        <ul class="rtl-version option-box">
+          <li class="rtl">RTL Version</li>
+          <li>LTR Version</li>
+        </ul>
+        <h6>Boxed Version</h6>
+        <ul class="box-version option-box">
+          <li class="box">Boxed</li>
+          <li>Full width</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!--<< All JS Plugins >>-->
+  <script src="assets/js/jquery-3.7.1.min.js"></script>
+  <!--<< Viewport Js >>-->
+  <script src="assets/js/viewport.jquery.js"></script>
+  <!--<< Bootstrap Js >>-->
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <!--<< nice-selec Js >>-->
+  <script src="assets/js/jquery.nice-select.min.js"></script>
+  <!--<< Waypoints Js >>-->
+  <script src="assets/js/jquery.waypoints.js"></script>
+  <!--<< Counterup Js >>-->
+  <script src="assets/js/jquery.counterup.min.js"></script>
+  <!--<< Swiper Slider Js >>-->
+  <script src="assets/js/swiper-bundle.min.js"></script>
+  <!--<< MeanMenu Js >>-->
+  <script src="assets/js/jquery.meanmenu.min.js"></script>
+  <!--<< Magnific Popup Js >>-->
+  <script src="assets/js/jquery.magnific-popup.min.js"></script>
+  <!--<< Splitting Js >>-->
+  <script src="assets/js/splitting.js"></script>
+  <!--<< Wow Animation Js >>-->
+  <script src="assets/js/wow.min.js"></script>
+  <!--<< Main.js >>-->
+  <script src="assets/js/splitting-animation.js"></script>
+  <!--<< Main.js >>-->
+  <script src="assets/js/template-settings.js"></script>
+  <!--<< Template Setting.js >>-->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

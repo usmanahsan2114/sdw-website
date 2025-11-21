@@ -1,0 +1,1061 @@
+.gt-about-wrapper {
+    .gt-about-content {
+        position: relative;
+        z-index: 9;
+        
+        .gt-about-text {
+            margin-top: 25px;
+        }
+    
+        .gt-about-list {
+            @include flex;
+            gap: 60px;
+            margin-top: 30px;
+
+            @include breakpoint (max-xl){
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+
+            li {
+                font-size: 20px;
+                font-weight: 600;
+                color: $gt-header-color;
+                font-family: $gt-heading-font;
+
+                i {
+                    color: $gt-theme-color;
+                    margin-right: 8px;
+                }
+            }
+        }
+
+        .gt-skill-feature-items {
+            margin-top: 30px;
+            max-width: 550px;
+
+            .gt-skill-feature {
+                &:not(:last-child){
+                    margin-bottom: 30px;
+                }
+
+                .gt-box-title {
+                    font-size: 18px;
+                    font-weight: 700;
+                    font-family: $gt-heading-font;
+                }
+
+                .gt-progress-value {
+                    margin-bottom: 10px;
+                    //margin-top: -0.5em;
+                    color: $gt-header-color;
+                    text-transform: capitalize;
+                }
+                .gt-progress {
+                    position: relative;
+                    height: 10px;
+                    background-color: $gt-bg-color;
+                    border-radius: 0;
+                    overflow: visible;
+                    margin-top: 15px;
+                }
+            
+                .gt-progress-bar {
+                    background-color: $gt-theme-color;
+                    height: 10px;
+                    margin: 0;
+                    border-radius: inherit;
+                    overflow: visible;
+                    position: relative;
+                    margin-top: 0;
+                }
+                .gt-progress-value {
+                    position: absolute;
+                    top: -38px;
+                    right: -8px;
+                    font-size: 18px;
+                    font-weight: 700;
+                    color: $gt-header-color;
+                    font-family: $gt-heading-font;
+                }
+            }
+        }
+
+        .gt-about-button {
+            margin-top: 50px;
+
+            @include breakpoint (max-md){
+                margin-top: 30px;
+            }
+        }
+    }
+
+    .gt-about-image-items {
+        position: relative;
+
+        .gt-about-image {
+            text-align: right;
+            position: relative;
+
+            .gt-dot-shape {
+                position: absolute;
+                right: 0;
+                top: 0;
+                bottom: 0;
+            }
+
+            @include breakpoint (max-xl){
+               img {
+                    @include imgw;
+               }
+            }
+        }
+        
+        .gt-gear-shape {
+            position: absolute;
+            top: 30%;
+            z-index: 1;
+            left: 5%;
+
+            @include breakpoint (max-xl){
+                display: none;
+            }
+
+            .speed {
+                position: absolute;
+                display: flex;
+                left: 40%;
+                top: 20%;
+                transform: translate(-50%, -50%);
+              }
+              
+              .speed__wheel {
+                position: absolute;
+                width: 170px;
+                height: 170px;
+                border-radius: 50%;
+                background-color: $gt-bg-color;
+              }
+              
+              .speed__tick {
+                display: flex;
+                gap: 1px;
+              }
+              
+              .tick {
+                transform-origin: bottom;
+                position: absolute;
+                background: linear-gradient(to top, transparent 90%, #18bed2 90%);
+                height: 80px;
+                width: 1.5px;
+                top: 6px;
+                left: 50%;
+                transform: rotate(var(--angle)) rotateZ(-127deg);
+              }
+              .tick:nth-child(odd)::before {
+                position: absolute;
+                content: attr(value) '';
+                color: $gt-header-color;
+                left: -7px;
+                top: 12px;
+                font-size: 10px;
+                z-index: 11;
+                transform: rotate(var(--position-number));
+                font-weight: 700;
+              }
+              
+              /* This loop assumes you’ll compile with SCSS */
+              @for $i from 0 to 20 {
+                .tick:nth-child(#{$i + 1}) {
+                  --angle: #{360deg / 27 * $i};
+                  --position-number: #{130deg + (-13.5deg * $i)};
+                }
+              }
+              
+              .pointer {
+                position: relative;
+                background: #18bed2;
+                height: 108px;
+                width: 12px;
+                left: 79px;
+                top: 2px;
+                clip-path: polygon(5px 5px, 7px 5px, 12px 85px, 6px 108px, 0 85px);
+                transform-origin: 6px 85px;
+                animation: animate-pointer 10s ease-in-out infinite;
+              }
+              
+              .pointer::before {
+                content: '';
+                position: absolute;
+                width: 6px;
+                height: 6px;
+                background: #fff;
+                top: 80px;
+                left: 3px;
+                border-radius: 50%;
+              }
+              
+              .endpoint {
+                position: absolute;
+                width: 4px;
+                height: 4px;
+                background: #fff;
+                top: 127px;
+                left: 134px;
+                border-radius: 50%;
+              }
+              
+              @keyframes animate-pointer {
+                0% {
+                  transform: rotate(-130deg);
+                }
+                80% {
+                  transform: rotate(120deg);
+                }
+                100% {
+                  transform: rotate(-130deg);
+                }
+              }
+
+        }
+
+        .gt-dot-shape-2 {
+            position: absolute;
+            bottom: -80px;
+            right: -40px;
+
+            @include breakpoint (max-xl){
+               display: none;
+            }
+        }
+
+        .gt-about-image-2 {
+            position: absolute;
+            left: 0;
+            bottom: -40px;
+
+            @include breakpoint (max-xl){
+                bottom: 0;
+
+                img {
+                    @include imgw;
+               }
+            }
+
+            @include breakpoint (max-sm){
+                max-width: 350px;
+            }
+
+            @include breakpoint (max-xxs){
+                max-width: 250px;
+            }
+        }
+    }
+}
+
+.gt-about-section {
+    position: relative;
+
+    .gt-flag-shape {
+        position: absolute;
+        bottom: 20%;
+        left: 90px;
+    }
+}
+
+.gt-about-wrapper-2 {
+    .gt-about-image {
+        img {
+            @include imgw;
+        }
+    }
+}
+
+.gt-about-section-2 {
+    position: relative;
+
+    .gt-about-shape {
+        position: absolute;
+        right: 0;
+        top: 0;
+
+        @include breakpoint (max-xl){
+           display: none;
+        }
+    }
+
+    .gt-bg-shape {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+
+        @include breakpoint (max-xl){
+            display: none;
+        }
+    }
+}
+
+.gt-about-wrapper-2 {
+    position: relative;
+    z-index: 9;
+
+    .gt-sub-title {
+        font-size: 140px;
+        line-height: 1;
+        letter-spacing: -1.4px;
+        opacity: 0.08;
+        position: absolute;
+        top: -32px;
+        left: -73%;
+        transform: rotate(90deg);
+        bottom: 0;
+        height: 100%;
+        z-index: -1;
+        color: #FCFCFC;
+
+        @include breakpoint (max-xl4){
+            display: none;
+        }
+    }
+
+    .gt-about-content {
+        margin-left: 50px;
+
+        @include breakpoint (max-xl){
+            margin-left: 0;
+        }
+
+        .gt-about-text {
+            opacity: .7;
+            color: #FCFCFC;
+            margin-top: 25px;
+        }
+
+        .gt-about-list {
+            margin-top: 30px;
+
+            li {
+                font-size: 20px;
+                color: $gt-white;
+                font-family: $gt-heading-font;
+                font-weight: 600;
+
+                &:not(:last-child){
+                    margin-bottom: 20px;
+                }
+
+                i {
+                    font-size: 16px;
+                    color: $gt-theme-color;
+                    margin-right: 10px;
+                }
+
+                span {
+                    opacity: .7;
+                    color: #FCFCFC;
+                    font-size: 16px;
+                    font-family: $gt-body-font;
+                    font-weight: 400;
+                    margin-left: 5px;
+                }
+            }
+        }
+
+        .gt-theme-btn {
+            margin-top: 50px;
+
+            @include breakpoint (max-md){
+                margin-top: 30px;
+            }
+
+            .gt-text-btn {
+                background-color: $gt-white;
+                color: $gt-header-color;
+                &::after {
+                    background-color: $gt-theme-color;
+                }
+            }
+        
+            .gt-icon-btn {
+                background-color: $gt-theme-color;
+
+                &::after {
+                    background-color: $gt-white;
+                }
+        
+                i {
+                    display: inline-block;
+                }
+            }
+        
+            &:hover {
+                .gt-text-btn {
+                   color: $gt-white;
+                }
+        
+                .gt-icon-btn {
+                    color: $gt-header-color;
+                }
+            }
+        }
+    }
+}
+
+.gt-about-wrapper-3 {
+
+    .gt-about-left-item {
+
+        .gt-about-image {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 30px;
+
+            .gt-image {
+                img {
+                    @include imgw;
+                }
+
+                &.gt-style-2 {
+                    margin-top: 69px;
+                }
+            }
+        }
+
+        .gt-about-image-2 {
+            margin-left: 50px;
+
+            @include breakpoint (max-xl) {
+                margin-left: 0;
+            }
+
+            img {
+                @include imgw;
+            }
+        }
+    }
+
+    .gt-about-content {
+        margin-left: 30px;
+
+        @include breakpoint (max-xl) {
+            margin-left: 0;
+        }
+
+        .gt-about-text {
+            margin-top: 25px;
+        }
+
+        .gt-about-list {
+            margin-top: 30px;
+
+            @include breakpoint (max-xl){
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+
+            li {
+                font-size: 16px;
+                font-weight: 400;
+                color: $gt-header-color;
+                font-family: $gt-heading-font;
+
+                &:not(:last-child) {
+                    margin-bottom: 14px;
+                }
+
+                i {
+                    color: $gt-theme-color;
+                    margin-right: 8px;
+                }
+            }
+        }
+
+        .gt-about-button {
+            margin-top: 50px;
+        }
+    }
+}
+
+.gt-about-section-3 {
+    position: relative;
+    z-index: 9;
+
+    .gt-left-shape {
+        position: absolute;
+        left: 0;
+        top: 0;
+        z-index: -1;
+
+        @include breakpoint (max-xl) {
+            display: none;
+        }
+    }
+
+    .gt-right-shape {
+        position: absolute;
+        right: 0;
+        top: 0;
+        z-index: -1;
+
+        @include breakpoint (max-xl) {
+            display: none;
+        }
+    }
+}
+
+
+.gt-main-box {
+    text-align: center;
+    max-width: 420px;
+    //margin-left: -85px;
+
+    &.style-2 {
+        max-width: 420px;
+        margin: -35px auto 0;
+
+        @include breakpoint (max-xl) {
+           margin-top: 0;
+        }
+
+        &:first-child {
+            margin-right: -129%;
+
+            @include breakpoint (max-xl) {
+              margin-right: 0;
+            }
+        }
+
+        &:last-child {
+            margin-right: -119%;
+
+            @include breakpoint (max-xl) {
+                margin-right: 0;
+            }
+        }
+    }
+
+    .gt-about-box-item {
+        background-color: $gt-bg-color;
+        padding: 30px;
+        margin-bottom: 55px;
+        position: relative;
+
+        @include breakpoint (max-xl) {
+            margin-bottom: 30px;
+        }
+
+        @include breakpoint (max-sm) {
+            margin-bottom: 0;
+        }
+
+        @include breakpoint (max-xxs) {
+            padding: 25px;
+        }
+
+        &::before {
+            position: absolute;
+            content: "";
+            width: 1.5px;
+            height: 56px;
+            border: 1px dashed #D9D9D9;
+            top: 100%;
+            left: 50%;
+
+            @include breakpoint (max-xl) {
+                display: none;
+            }
+        }
+
+        &.style-2 {
+
+            &::after {
+                position: absolute;
+                content: "";
+                width: 1.5px;
+                height: 56px;
+                border: 1px dashed #D9D9D9;
+                top: -25%;
+                left: 50%;
+
+                @include breakpoint (max-xl) {
+                    display: none;
+                }
+            }
+
+            &::before {
+                display: none;
+            }
+        }
+        
+       .gt-box-content {
+          text-align: center;
+    
+            h3 {
+                margin-bottom: 5px;
+
+                @include breakpoint (max-xl) {
+                    font-size: 20px;
+                }
+                
+                a {
+                    &:hover {
+                        color: $gt-theme-color;
+                    }
+                }
+            }
+    
+            .date-box {
+                border-radius: 100px;
+                border: 1px solid  #D9D9D9;
+                padding: 7px 65px;
+                display: inline-block;
+                margin-top: 24px;
+
+                @include breakpoint (max-xl) {
+                    padding: 7px 20px;
+                }
+
+                @include breakpoint (max-xxs) {
+                    padding: 4px 12px;
+                }
+            }
+       }
+    }
+
+    .number {
+        width: 40px;
+        height: 40px;
+        line-height: 40px;
+        text-align: center;
+        background-color: $gt-bg-color;
+        border-radius: 100%;
+        margin: 0 auto;
+        @include transition;
+
+        @include breakpoint (max-xl) {
+            display: none;
+        }
+
+        &:hover {
+            background-color: $gt-theme-color;
+            color: $gt-white;
+        }
+
+        &.style-2 {
+            margin-bottom: 55px;
+        }
+    }
+
+    // &.style-3 {
+    //     margin-right: -30%;
+    // }
+
+    // &.style-4 {
+    //     margin-right: -60%;
+    // }
+}
+
+.gt-about-box-section {
+    position: relative;
+
+    &::before {
+        position: absolute;
+        content: "";
+        width: 68%;
+        height: 1px;
+        border: 1px dashed #D9D9D9;
+        top: 41%;
+        left: 16%;
+        z-index: -1;
+
+        @include breakpoint (max-xl) {
+            display: none;
+        }
+    }
+
+    .box-wrapper-first {
+        @include breakpoint (max-xl) {
+            display: none;
+        }
+    }
+
+    .margin-right-style {
+        @include flex;
+        justify-content: center;
+        margin-right: -58%;
+        margin-left: 6%;
+
+        @include breakpoint (max-md) {
+           margin-right: -111%;
+        }
+       
+    }
+}
+
+.gt-about-wrapper-4 {
+    .gt-about-content {
+        max-width: 580px;
+
+        .gt-about-text {
+            margin-top: 20px;
+        }
+
+        .gt-list {
+            margin-top: 30px;
+
+            li {
+                display: flex;
+                gap: 16px;
+
+                &:not(:last-child){
+                    margin-bottom: 20px;
+                    border-bottom: 1px solid rgba(177, 178, 182,.16);
+                    padding-bottom: 20px;
+                }
+
+                span {
+                    font-size: 20px;
+                    font-weight: 600;
+                    color: $gt-theme-color;
+                    font-family: $gt-heading-font;
+                }
+
+                .gt-content {
+                    h4 {
+                        margin-bottom: 5px;
+                    }
+                }
+
+                &:not(:last-child){
+                    margin-bottom: 16px;
+                }
+            }
+        }
+
+        .gt-about-button {
+            @include flex;
+            gap: 24px;
+            margin-top: 50px;
+
+             @include breakpoint (max-xl){
+                margin-top: 30px;
+                flex-wrap: wrap;
+            }
+
+            .call-info {
+                @include flex;
+                gap: 16px;
+
+                .icon {
+                    width: 56px;
+                    height: 56px;
+                    line-height: 56px;
+                    text-align: center;
+                    background-color: $gt-theme-color;
+                    color: $gt-white;
+                }
+
+                h4 {
+                    font-size: 20px;
+
+                    a {
+                        color: $gt-theme-color;
+                    }
+                }
+            }
+        }
+    }
+
+    .gt-about-image {
+        text-align: right;
+        position: relative;
+
+         
+        @include breakpoint (max-md){
+            max-width: 900px;
+
+            img {
+                @include imgw;
+            }
+        }
+
+        .gt-about-image-2 {
+            left: 35px;
+            top: 50%;
+            transform: translateY(-50%);
+            position: absolute;
+
+            @include breakpoint (max-sm){
+                max-width: 200px;
+            }
+
+            &::before {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                content: "";
+                transform: translate(-50%,-50%);
+                width: 244px;
+                height: 314px;
+                border: 3px solid $gt-theme-color;
+
+                @include breakpoint (max-sm){
+                    display: none;
+                }
+            }
+        }
+    }
+}
+
+.gt-about-section-4 {
+    position: relative;
+
+    .left-shape {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+    }
+
+    .right-shape {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+    }
+}
+
+.gt-about-wrapper-5 {
+    .gt-about-image {
+        max-width: 470px;
+        position: relative;
+
+        @include breakpoint (max-xl){
+            max-width: 900px;
+        }
+       
+        .text {
+            font-size: 20px;
+            color: #FCFCFC;
+            font-weight: 600;
+            background-color: $gt-theme-color;
+            text-align: center;
+            padding: 8px 0;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+
+            b {
+                font-size: 24px;
+                font-weight: 800;
+            }
+        }
+
+        img {
+            @include imgw;
+        }
+
+        .gt-about-image-2 {
+            max-width: 268px;
+            position: absolute;
+            top: 20%;
+            right: -34%;
+
+            @include breakpoint (max-xxl){
+                right: -16%;
+            }
+
+            @include breakpoint (max-xl){
+              right: 0;
+              top: initial;
+              bottom: 0;
+            }
+
+            @include breakpoint (max-sm){
+                max-width: 150px;
+            }
+        }
+
+        .counter-box {
+            background-color: $gt-theme-color;
+            padding: 20px 40px;
+            text-align: center;
+            max-width: 380px;
+            position: absolute;
+            bottom: -40px;
+            right: -160px;
+
+            @include breakpoint (max-xxl){
+                right: -80px;
+            }
+
+            @include breakpoint (max-xl){
+                display: none;
+            }
+
+            h2 {
+                color: $gt-white;
+
+                .gt-text-2 {
+                    font-size: 20px;
+                    font-weight: 600;
+                }
+            }
+        }
+    }
+
+    .gt-about-content {
+        margin-left: 50px;
+
+        @include breakpoint (max-xl){
+            margin-left: 0;
+        }
+
+        .gt-about-text {
+            margin-top: 30px;                                                           
+        }
+
+        .gt-list-area {
+            margin-top: 30px;
+            @include flex;
+            gap: 30px; 
+            margin-bottom: 50px;
+
+            @include breakpoint (max-xxl){
+                flex-wrap: wrap;
+            }
+
+            ul {
+                li {
+                    display: flex;
+                    gap: 16px;
+                    position: relative;
+                    z-index: 9;
+                    padding: 16px 40px;
+                    padding-left: 0;
+                    padding-top: 0;
+
+                    @include breakpoint (max-xxl){
+                      flex-wrap: wrap;
+                      padding: 16px;
+                    }
+
+                    &:not(:last-child){
+                        margin-bottom: 24px;
+                    }
+                    
+                    &::before {
+                        @include before;
+                        background-color: #fff;
+                        z-index: -1;
+                        top: 18px;
+                        left: 18px;
+                        height: initial;
+                        width: initial;
+
+                        @include breakpoint (max-xxl){
+                           top: 0;
+                           left: 0;
+                        }
+                    }
+
+                    .gt-icon {
+                        width: 48px;
+                        height: 48px;
+                        line-height: 48px;
+                        text-align: center;
+                        background-color: $gt-theme-color;
+                        color: $gt-white;
+                        font-size: 18px;
+                    }
+
+                    .gt-content {
+                        max-width: 255px;
+                        margin-top: 30px;
+
+                        @include breakpoint (max-xxl){
+                           margin-top: 0;
+                        }
+                        
+                        h4 {
+                            font-size: 18px;
+                            font-weight: 600;
+                        }
+
+                        span {
+                            font-size: 14px;
+                            line-height: 1;
+                        }
+                    }
+                }
+            }
+
+            .gt-video-bg {
+                position: relative;
+                text-align: center;
+
+                .gt-video {
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%,-50%);
+                }
+
+                .video-btn {
+                    width: 64px;
+                    height: 64px;
+                    line-height: 64px;
+                    text-align: center;
+                    display: inline-block;
+                    background-color: $gt-theme-color;
+                    color: $gt-white;
+                    border-radius: 50%;
+                    margin-bottom: 20px;
+                }
+
+                h3 {
+                    color: $gt-white;
+                    font-size: 18px;
+                    font-weight: 600;
+                }
+            }
+        }
+    }
+}
+
+.gt-about-section-4 {
+    position: relative;
+    z-index: 9;
+
+    .gt-left-shape {
+        position: absolute;
+        left: 150px;
+        bottom: 0;
+        z-index: -1;
+
+        @include breakpoint (max-xxl){
+            display: none;
+        }
+    }
+
+    .gt-right-shape {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+
+        @include breakpoint (max-xxl){
+            display: none;
+        }
+    }
+
+    .gt-right-top-shape {
+        position: absolute;
+        top: 110px;
+        right: 110px;
+        z-index: -1;
+
+        @include breakpoint (max-xxl){
+            display: none;
+        }
+    }
+}

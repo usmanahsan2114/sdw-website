@@ -1,0 +1,966 @@
+.gt-counter-wrapper {
+    .gt-counter-box {
+        position: relative;
+        z-index: 9;
+        padding: 30px;
+        padding-top: 0;
+
+        &::before {
+            @include before;
+            background-color: $gt-white;
+            z-index: -1;
+            top: 45px;
+            height: initial;
+        }
+
+        .gt-icon {
+            width: 88px;
+            height: 88px;
+            line-height: 88px;
+            text-align: center;
+            background-color: $gt-header-color;
+            font-size: 34px;
+            color: $gt-white;
+            margin: 0 auto;
+            position: relative;
+            z-index: 9;
+
+            &::before {
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                width: 100%;
+                height: 5px;
+                content: "";
+                background-color: $gt-theme-color;
+                @include transition;
+                z-index: -1;
+            }
+
+            i {
+                @include transition;
+                display: inline-block;
+            }
+        }
+
+        .gt-content {
+            @include flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 10px;
+
+            h2 {
+                font-size: 72px;
+                font-weight: 800;
+                text-decoration: none;
+                -webkit-text-stroke: 2px $gt-header-color;
+                color: transparent;
+
+                @include breakpoint (max-xxl){
+                    font-size: 60px;
+                }
+
+                @include breakpoint (max-sm){
+                    font-size: 55px;
+                }
+
+                @include breakpoint (max-xxs){
+                    font-size: 44px;
+                }
+            }
+
+            p {
+                font-size: 18px;
+                text-transform: uppercase;
+
+                @include breakpoint (max-xxl){
+                    font-size: 16px;
+                }
+
+                @include breakpoint (max-xxs){
+                   font-size: 14px;
+                }
+            }
+        }
+
+        &:hover {
+            .gt-icon {
+                &::before {
+                    height: 100%;
+                }
+
+                i {
+                    transform: scaleX(-1) !important;
+                }
+            }
+        }
+    }
+}
+
+.gt-counter-section {
+    position: relative;
+    z-index: 9;
+
+    .gt-counter-shape {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        z-index: -1;
+    }
+}
+
+.gt-purposes-section {
+    position: relative;
+
+    @include breakpoint (max-xxl){
+        padding: 120px 0;
+    }
+
+    @include breakpoint (max-xl){
+        padding: 100px 0;
+    }
+
+    @include breakpoint (max-lg){
+        padding: 80px 0;
+    }
+
+    &::before {
+        @include before;
+        background-color: $gt-header-color;
+        z-index: -1;
+        left: 30%;
+
+        @include breakpoint (max-xxl){
+            left: 0;
+        }
+    }
+
+    &::after {
+        @include before;
+        background-color: $gt-bg-color;
+        z-index: -1;
+        width: 45%;
+        height: 47%;
+
+        @include breakpoint (max-xxl){
+          width: 100%;
+          height: 100%;
+          background-color: $gt-header-color;
+        }
+    }
+
+    .gt-dot-shape {
+        position: absolute;
+        right: 0;
+        top: 0;
+        z-index: -1;
+
+        @include breakpoint (max-xxl){
+            display: none;
+        }
+    }
+
+    .gt-bike-shape {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+
+        @include breakpoint (max-xxl){
+            display: none;
+        }
+    }
+
+    .gt-bg-shape {
+        position: absolute;
+        bottom: -2px;
+        left: 0;
+        right: 0;
+        z-index: 10;
+
+        @include breakpoint (max-xxl){
+            display: none;
+        }
+
+        img {
+            width: 100%;
+        }
+    }
+
+    .gt-dot-shape-2 {
+        position: absolute;
+        left: 65%;
+        top: 50%;
+        transform: translate(-50%,-50%);
+        z-index: -1;
+
+        @include breakpoint (max-xxl){
+            display: none;
+        }
+    }
+
+    .gt-bike-shape-2 {
+        position: absolute;
+        top: -270px;
+        left: 0;
+
+        @include breakpoint (max-xxl){
+            display: none;
+        }
+    }
+
+    .gt-bg-shape-2 {
+        position: absolute;
+        left: 0;
+        top: 40%;
+        width: 900px;
+
+        @include breakpoint (max-xxl){
+            display: none;
+        }
+        
+        img {
+            width: 100%;
+        }
+    }
+}
+
+.gt-purposes-wrapper {
+    .gt-purposes-image {
+        position: relative;
+        z-index: 9;
+
+        img {
+            @include imgw;
+        }
+
+        .gt-circle-box {
+            width: 155px;
+            height: 155px;
+            border-radius: 50%;
+            background-color: $gt-theme-color;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+            line-height: 155px;
+
+            .gt-arrow {
+                width: 48px;
+                height: 48px;
+                line-height: 48px;
+                text-align: center;
+                border-radius: 50%;
+                background-color: $gt-white;
+                display: block;
+                color: $gt-header-color;
+                margin: 0 auto;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%,-50%);
+                z-index: 99;
+
+                i {
+                    transform: rotate(-45deg);
+                }
+            }
+
+            .gt-text-circle {
+                text-align: center;
+                animation: cir36 10s linear infinite;
+
+                img {
+                    width: initial;
+                }
+            }
+        }
+    }
+    .gt-purposes-content {
+        margin-left: 60px;
+
+        @include breakpoint (max-xl){
+           margin-left: 0;
+        }
+
+        .gt-icon-items {
+            margin-top: 30px;
+            margin-bottom: 50px;
+
+            li {
+                @include flex;
+                gap: 24px;
+
+                &:not(:last-child) {
+                    margin-bottom: 24px;
+                }
+
+                .gt-purposes-icon {
+                    position: relative;
+                    width: 64px;
+                    height: 64px;
+                    line-height: 67px;
+                    background-color: $gt-white;
+                    text-align: center;
+                    font-size: 28px;
+                    color: $gt-header-color;
+                    z-index: 9;
+                    @include transition;
+
+                    &::before {
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        right: 0;
+                        width: 100%;
+                        height: 4px;
+                        content: "";
+                        background-color: $gt-theme-color;
+                        z-index: -1;
+                        @include transition;
+                    }
+
+                    i {
+                        @include transition;
+                        display: inline-block;
+                    }
+                }
+
+                .gt-icon-purposes-content {
+                    @include breakpoint (max-xxs){
+                        flex-basis: 70%;
+                    }
+                    h3 {
+                        color: $gt-white;
+                        margin-bottom: 5px;
+                    }
+        
+                    p {
+                        color: #FCFCFC;
+                        opacity: 0.7;
+                    }
+                }
+
+                &:hover {
+                    .gt-purposes-icon {
+                        color: $gt-white;
+
+                        &::before {
+                            height: 100%;
+                        }
+
+                        i {
+                            transform: scaleX(-1) !important;
+                        }
+                    }
+                }
+            }
+        }
+
+        .gt-theme-btn {
+            .gt-text-btn {
+                &::after {
+                    background-color: $gt-white;
+                }
+            }
+        
+            .gt-icon-btn {
+        
+                &::after {
+                    background-color: $gt-white;
+                }
+        
+                i {
+                    display: inline-block;
+                }
+            }
+        
+            &:hover {
+                .gt-text-btn {
+                   color: $gt-header-color;
+                }
+        
+                .gt-icon-btn {
+                    color: $gt-header-color;
+                }
+            }
+        }
+    }
+}
+
+.gt-funfact-wrapper {
+    position: relative;
+
+    .gt-funfact-box-items {
+        border: 1px solid #BFBFBF;
+        @include flex;
+        justify-content: space-between;
+        line-height: 1;
+        
+        @include breakpoint (max-lg){
+            display: inline-flex;
+        }
+
+        .gt-funfact-counter {
+            text-align: center;
+            padding: 60px 30px;
+            border-right: 1px solid #BFBFBF;
+
+            &.border-none {
+                border-right: none;
+            }
+
+            h2 {
+                font-size: 72px;
+                margin-bottom: 10px;
+                line-height: 1;
+                margin-bottom: 10px;
+
+                @include breakpoint (max-sm){
+                   font-size: 50px;
+                }
+
+                @include breakpoint (max-xxs){
+                    font-size: 40px;
+                }
+            }
+
+            p {
+                font-size: 20px;
+                font-weight: 600;
+                font-family: $gt-heading-font;
+                color: #595959;
+
+                @include breakpoint (max-lg){
+                   font-size: 16px;
+                   margin-top: 5px;
+                }
+
+                @include breakpoint (max-xxs){
+                   font-size: 14px;
+                   line-height: 1.3;
+                 }
+            }
+        }
+
+        &.style-2 {
+            margin-top: 45px;
+        }
+    }
+
+    .funfact-text {
+        font-size: 140px;
+        letter-spacing: -1.4px;
+        opacity: 0.03;
+        line-height: 1;
+        padding-top: 50px;
+
+        @include breakpoint (max-xxl){
+           font-size: 100px;
+        }
+
+        @include breakpoint (max-lg){
+            display: none;
+        }
+    }
+
+    .gt-funfact-content {
+        .gt-section-title {
+            margin-left: 30px;
+
+            @include breakpoint (max-lg){
+               margin-left: 0;
+               margin-top: 30px;
+            }
+
+            @include breakpoint (max-md){
+                text-align: center;
+            }
+        }
+    }
+}
+
+.gt-feature-item-3 {
+    background-color: $gt-bg-color;
+    padding: 40px;
+    position: relative;
+
+    @include breakpoint (max-sm) {
+        padding: 30px;
+    }
+
+    .gt-icon-item {
+        @include flex;
+        gap: 12px;
+        margin-bottom: 15px;
+
+        @include breakpoint (max-xl) {
+            flex-wrap: wrap;
+        }
+
+        .icon {
+            width: 48px;
+            height: 48px;
+            line-height: 48px;
+            text-align: center;
+            border-radius: 100%;
+            background-color: $gt-border-color;
+            color: $gt-theme-color;
+            @include transition;
+
+            i {
+                @include transition;
+                display: inline-block;
+            }
+        }
+    }
+
+    &:hover {
+        .icon {
+            background-color: $gt-theme-color;
+            color: $gt-white;
+
+            i {
+                transform: scaleX(-1) !important;
+            }
+        }
+    }
+}
+
+.gt-feature-section-3 {
+    position: relative;
+
+    .gt-left-shape {
+        position: absolute;
+        left: 0;
+        bottom: -55px;
+
+        @include breakpoint (max-xl) {
+            display: none;
+        }
+    }
+
+    .gt-right-shape {
+        position: absolute;
+        top: -170px;
+        right: 0;
+        z-index: -1;
+
+        @include breakpoint (max-xl) {
+            display: none;
+        }
+    }
+
+    &::before {
+        @include before;
+        background-color: $gt-theme-color;
+        top: 28%;
+        height: 72%;
+    }
+}
+
+.gt-pricing-card-item-3 {
+    margin-top: 30px;
+    background-color: $gt-bg-color;
+    padding: 40px;
+
+    .gt-pricing-header {
+        h3 {
+            margin-bottom: 10px;
+        }
+
+        .gt-pricing-price {
+            @include flex;
+            justify-content: space-between;
+            margin-top: 24px;
+            border-bottom: 1.5px solid #D9D9D9;
+            padding-bottom: 24px;
+            margin-bottom: 30px;
+
+            h2 {
+                font-size: 40px;
+                color: $gt-theme-color;
+
+                span {
+                    font-size: 16px;
+                    font-weight: 400;
+                    color: $gt-text-color;
+                }
+            }
+
+            .text {
+                font-size: 12px;
+                font-weight: 400;
+                transform: rotate(30.625deg);
+                padding: 8px 12px;
+                background-color: $gt-header-color;
+                border-radius: 100px;
+                color: $gt-white;
+                line-height: 1;
+            }
+
+            .icon {
+                width: 48px;
+                height: 48px;
+                line-height: 54px;
+                text-align: center;
+                background-color: $gt-white;
+                color: $gt-header-color;
+                @include transition;
+                font-size: 28px;
+
+                i {
+                    @include transition;
+                    display: inline-block;
+                }
+            }
+        }
+    }
+
+    .gt-pricing-list {
+        margin-top: 30px;
+
+        @include breakpoint (max-xl){
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        li {
+            font-size: 16px;
+            font-weight: 400;
+            color: $gt-header-color;
+            font-family: $gt-heading-font;
+
+            &:not(:last-child) {
+                margin-bottom: 14px;
+            }
+
+            i {
+                color: $gt-header-color;
+                margin-right: 8px;
+            }
+        }
+    }
+
+    .gt-pricing-button {
+
+        .gt-theme-btn {
+            background-color: transparent;
+            border: 1.5px solid $gt-theme-color;
+            justify-content: center;
+
+            .gt-text-btn {
+                border: 1.5px solid $gt-theme-color;
+                justify-content: center;
+            }
+        }
+    }
+
+    &:hover {
+        .gt-pricing-header {
+
+            .gt-pricing-price {
+
+                .icon {
+                    background-color: $gt-theme-color;
+                    color: $gt-white;
+
+                    i {
+                        transform: scaleX(-1) !important;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.gt-video-wrapper {
+    height: 530px;
+    position: relative;
+    z-index: 9;
+    background-attachment: fixed;
+
+    @include breakpoint (max-sm){
+        height: 450px;
+    }
+
+    .video-btn {
+        width: 100px;
+        height: 100px;
+        line-height: 100px;
+        text-align: center;
+        display: inline-block;
+        background-color: $gt-theme-color;
+        color: #fff;
+        font-size: 18px;
+        font-weight: 600;
+        border-radius: 50%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+    }
+}
+
+.gt-video-section {
+    position: relative;
+    z-index: 9;
+
+    .horse-shape {
+        position: absolute;
+        right: 0;
+        top: -190px;
+        z-index: -1;
+
+        @include breakpoint (max-xl){
+            display: none;
+        }
+    }
+
+    .dot-shape {
+        position: absolute;
+        left: 0;
+        top: -490px;
+        z-index: -1;
+
+        @include breakpoint (max-xl){
+            display: none;
+        }
+    }
+}
+
+.gt-feature-wrapper-5 {
+    .gt-feature-content {
+        margin-left: 50px;
+
+        @include breakpoint (max-xl){
+            margin-left: 0;
+        }
+
+        .gt-text {
+            font-size: 16px;
+            color: #FCFCFC;
+            opacity: .7;
+            margin-top: 25px;
+        }
+
+        .progress-wrap {
+            margin-top: 30px;
+            .pro-items {
+                width: 100%;
+
+                &:not(:last-child){
+                    margin-bottom: 20px;
+                }
+                .pro-head {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    margin-bottom: 10px;
+
+                    .title {
+                        font-size: 18px;
+                        color: $gt-white;
+                        font-weight: 600;
+                    }
+                    
+                    .point {
+                        font-size: 18px;
+                        color: $gt-white;
+                        font-weight: 600;
+                    }
+                }
+                .progress {
+                    background: #F2F2F2;
+                    justify-content: flex-start;
+                    border-radius: 100px;
+                    align-items: center;
+                    position: relative;
+                    display: flex;
+                    height: 10px;
+                    width: 100%;
+                }
+                
+                .progress-value {
+                    animation: load 3s normal forwards;
+                    border-radius: 0;
+                    background: $gt-theme-color;
+                    height: 10px;
+                    width: 0;
+                }
+                .style-two{
+                    animation: load2 3s normal forwards;
+                }
+                .style-three{
+                    animation: load3 3s normal forwards;
+                }
+                .style-four{
+                    animation: load4 3s normal forwards;
+                }
+                @keyframes load {
+                    0% { width: 0; }
+                    100% { width: 95; }
+                }
+                @keyframes load2 {
+                    0% { width: 0; }
+                    100% { width: 93%; }
+                }
+                @keyframes load3 {
+                    0% { width: 0; }
+                    100% { width: 94%; }
+                }
+                @keyframes load4 {
+                    0% { width: 0; }
+                    100% { width: 98%; }
+                }
+            }
+        }
+
+        .gt-theme-btn {
+            margin-top: 50px;
+
+            @include breakpoint (max-md){
+                margin-top: 30px;
+            }
+
+            .gt-text-btn {
+                background-color: $gt-white;
+                color: $gt-header-color;
+                &::after {
+                    background-color: $gt-theme-color;
+                }
+            }
+        
+            .gt-icon-btn {
+                background-color: $gt-theme-color;
+
+                &::after {
+                    background-color: $gt-white;
+                }
+        
+                i {
+                    display: inline-block;
+                }
+            }
+        
+            &:hover {
+                .gt-text-btn {
+                   color: $gt-white;
+                }
+        
+                .gt-icon-btn {
+                    color: $gt-header-color;
+                }
+            }
+        }
+    }
+}
+
+.gt-feature-section-5 {
+    position: relative;
+    z-index: 9;
+
+    @include breakpoint (max-lg){
+       position: relative;
+
+       &::before {
+            @include before;
+            background-color: $gt-black;
+            opacity: .5;
+            z-index: -1;
+       }
+    }
+
+    .gt-bg-shape {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        right: 0;
+        z-index: -1;
+        width: 1150px;
+
+        @include breakpoint (max-xxxl){
+           width: 900px;
+        }
+
+        @include breakpoint (max-xxl){
+           width: 800px;
+        }
+
+        @include breakpoint (max-lg){
+            display: none;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+        }
+    }
+}
+
+.gt-gallery-wrapper {
+    .gt-gallery-image {
+        position: relative;
+        margin-top: 24px;
+        overflow: hidden;
+        z-index: 9;
+
+        &::before {
+            background: linear-gradient(0deg, rgba(29, 29, 29, 0.48) 0%, rgba(29, 29, 29, 0.48) 100%);
+            @include before;
+            opacity: 0;
+            visibility: hidden;
+            @include transition;
+        }
+
+        .gt-icon {
+            display: inline-block;
+            position: absolute;
+            top: -100px;
+            left: 50%;
+            transform: translate(-50%,-50%);
+            width: 56px;
+            height: 56px;
+            line-height: 56px;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 22px;
+            color: $gt-white;
+            @include transition;
+            opacity: 0;
+            visibility: hidden;
+            z-index: 99;
+            background-color: $gt-theme-color;
+
+            &:hover {
+                background-color: $gt-header-color;
+            }
+        }
+
+        img {
+            @include imgw;
+            object-fit: cover;
+        }
+
+        &:hover {
+            .gt-icon {
+                top: 50%;
+                opacity: 1;
+                visibility: visible;
+            }
+
+            &::before {
+                opacity: 1;
+                visibility: visible;
+            }
+        }
+
+        &.height-1 {
+            height: 442px;
+        }
+
+        &.height-2 {
+            height: 357px;
+        }
+    }
+}
