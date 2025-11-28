@@ -42,34 +42,6 @@
                 <li><a href="<?php echo $basePath; ?>">Home</a></li>
                 <li><a href="<?php echo $basePath; ?>about/">About Us</a></li>
                 <li><a href="<?php echo $basePath; ?>blogs/">Blogs</a></li>
-                <li><a href="<?php echo $basePath; ?>contact/">Contact Us</a></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- Column 3: Services/Events -->
-        <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 wow fadeInUp" data-wow-delay=".6s">
-          <div class="gt-footer-widget-items">
-            <div class="gt-widget-head">
-              <h3 class="text-white">Our Services</h3>
-            </div>
-            <div class="gt-footer-content">
-              <ul class="gt-list">
-                <li><a href="<?php echo $basePath; ?>services/rotary-wing/">Rotary Wing</a></li>
-                <li><a href="<?php echo $basePath; ?>services/fixed-wing/">Fixed Wing</a></li>
-                <li><a href="<?php echo $basePath; ?>services/uav-simulators/">UAV Simulators</a></li>
-                <li><a href="<?php echo $basePath; ?>events/dubai-air-show-2025/">Recent Events</a></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- Column 4: Contact Info -->
-        <div class="col-xl-3 col-lg-3 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay=".8s">
-          <div class="gt-footer-widget-items">
-            <div class="gt-widget-head">
-              <h3 class="text-white">Contact Us</h3>
             </div>
             <div class="gt-footer-content">
               <ul class="gt-list">
