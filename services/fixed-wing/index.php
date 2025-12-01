@@ -130,273 +130,271 @@ EOT;
 include '../../includes/header.php';
 ?>
 
-    <!-- GT Breadcrunb Section Start -->
-    <style>
-      .header-main .main-menu ul li a {
-        color: #1d1f20;
-      }
-    </style>
+<!-- GT Breadcrunb Section Start -->
+<style>
+  .header-main .main-menu ul li a {
+    color: #1d1f20;
+  }
+</style>
 
-    <!-- GT Service-details Section Start -->
-    <section class="gt-service-details-section section-padding">
-      <div class="container">
-        <div class="gt-service-details-wrapper">
-          <div class="row g-4">
-            <div class="col-lg-8 col-12">
-              <div class="gt-service-details-item">
-                <div class="gt-service-details-image">
-                  <img src="../../assets/img/services/FW/1.jpg" alt="img" />
-                </div>
-                <div class="gt-service-details-content">
-                  <h3>Fixed-Wing</h3>
-                  <div class="gt-list-item-area">
-                    <div class="row align-items-center">
-                      <div class="col-xl-10 col-lg-12">
-                        <div class="gt-list-item">
-                          <h3>FSDC Fixed-Wing Features</h3>
-                          <ul class="gt-details-list">
-                            <li><i class="icon-icon-3"></i>Visual System</li>
-                            <li>
-                              <i class="icon-icon-3"></i>200° horizontal and
-                              70° vertical FOV for a comprehensive view.
-                            </li>
-                            <li>
-                              <i class="icon-icon-3"></i>6 Degrees of Freedom
-                              (DOF) for realistic flight dynamics.
-                            </li>
-                            <li>
-                              <i class="icon-icon-3"></i>Continuous 360° yaw
-                              rotation for enhanced immersion.
-                            </li>
-                            <li>
-                              <i class="icon-icon-3"></i>Overhead Ventilation
-                              System
-                            </li>
-                          </ul>
-                        </div>
-                        <div class="gt-list-item">
-                          <h3>Advantages</h3>
-                          <ul class="gt-details-list">
-                            <li>
-                              <i class="icon-icon-3"></i>High-Fidelity Flight
-                              Model
-                            </li>
-                            <li>
-                              <i class="icon-icon-3"></i>Full-Scale Cockpit
-                              Replica
-                            </li>
-                            <li>
-                              <i class="icon-icon-3"></i>1:1 cockpit replica
-                              with operational systems and genuine
-                              instruments.
-                            </li>
-                            <li>
-                              <i class="icon-icon-3"></i>Instructor Operating
-                              Station (IOS)
-                            </li>
-                            <li>
-                              <i class="icon-icon-3"></i>Manage training,
-                              simulate emergencies, and track performance
-                              seamlessly.
-                            </li>
-                          </ul>
-                        </div>
-                      </div>
-                      <div class="col-xl-6 col-lg-12">
-                        <!-- images retained -->
-                      </div>
+<!-- GT Service-details Section Start -->
+<section class="gt-service-details-section section-padding">
+  <div class="container">
+    <div class="gt-service-details-wrapper">
+      <div class="row g-4">
+        <div class="col-lg-8 col-12">
+          <div class="gt-service-details-item">
+            <div class="gt-service-details-image">
+              <img src="../../assets/img/services/FW/1.jpg" alt="img" />
+            </div>
+            <div class="gt-service-details-content">
+              <h3>Fixed-Wing</h3>
+              <div class="gt-list-item-area">
+                <div class="row align-items-center">
+                  <div class="col-xl-10 col-lg-12">
+                    <div class="gt-list-item">
+                      <h3>FSDC Fixed-Wing Features</h3>
+                      <ul class="gt-details-list">
+                        <li><i class="icon-icon-3"></i>Visual System</li>
+                        <li>
+                          <i class="icon-icon-3"></i>200° horizontal and
+                          70° vertical FOV for a comprehensive view.
+                        </li>
+                        <li>
+                          <i class="icon-icon-3"></i>6 Degrees of Freedom
+                          (DOF) for realistic flight dynamics.
+                        </li>
+                        <li>
+                          <i class="icon-icon-3"></i>Continuous 360° yaw
+                          rotation for enhanced immersion.
+                        </li>
+                        <li>
+                          <i class="icon-icon-3"></i>Overhead Ventilation
+                          System
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="gt-list-item">
+                      <h3>Advantages</h3>
+                      <ul class="gt-details-list">
+                        <li>
+                          <i class="icon-icon-3"></i>High-Fidelity Flight
+                          Model
+                        </li>
+                        <li>
+                          <i class="icon-icon-3"></i>Full-Scale Cockpit
+                          Replica
+                        </li>
+                        <li>
+                          <i class="icon-icon-3"></i>1:1 cockpit replica
+                          with operational systems and genuine
+                          instruments.
+                        </li>
+                        <li>
+                          <i class="icon-icon-3"></i>Instructor Operating
+                          Station (IOS)
+                        </li>
+                        <li>
+                          <i class="icon-icon-3"></i>Manage training,
+                          simulate emergencies, and track performance
+                          seamlessly.
+                        </li>
+                      </ul>
                     </div>
                   </div>
-                  <h3 class="text">ROI & Sustainability</h3>
-                  <ul class="gt-details-list">
-                    <li>
-                      <i class="icon-icon-3"></i>Lower operating costs vs live
-                      flight
-                    </li>
-                    <li>
-                      <i class="icon-icon-3"></i>Energy efficient and easy to
-                      maintain
-                    </li>
-                    <li>
-                      <i class="icon-icon-3"></i>Scalable upgrades glass
-                      cockpit, IFR modules
-                    </li>
-                  </ul>
+                  <div class="col-xl-6 col-lg-12">
+                    <!-- images retained -->
+                  </div>
                 </div>
               </div>
-              <br>
-              <section class="gt-pricing-section-4 fix section-bg">
-                <div class="horse-shape">
-                  <img src="../../assets/img/home-4/shape/right-shape.png" alt="img" />
+              <h3 class="text">ROI & Sustainability</h3>
+              <ul class="gt-details-list">
+                <li>
+                  <i class="icon-icon-3"></i>Lower operating costs vs live
+                  flight
+                </li>
+                <li>
+                  <i class="icon-icon-3"></i>Energy efficient and easy to
+                  maintain
+                </li>
+                <li>
+                  <i class="icon-icon-3"></i>Scalable upgrades glass
+                  cockpit, IFR modules
+                </li>
+              </ul>
+            </div>
+          </div>
+          <br>
+          <section class="gt-pricing-section-4 fix section-bg">
+            <div class="horse-shape">
+              <img src="../../assets/img/home-4/shape/right-shape.png" alt="img" />
+            </div>
+            <div class="container">
+              <div class="gt-section-title-area">
+                <div class="gt-section-title text-center">
+                  <h2 class="wow splt-txt" data-splitting>
+                    BROCHURE & DOWNLOADS
+                  </h2>
                 </div>
-                <div class="container">
-                  <div class="gt-section-title-area">
-                    <div class="gt-section-title text-center">
-                      <h2 class="wow splt-txt" data-splitting>
-                        BROCHURE & DOWNLOADS
+              </div>
+              <div class="row">
+                <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+                  <div class="gt-pricing-box-items bg-white mt-30">
+                    <div class="gt-pricing-header">
+                      <h3></h3>
+                      <h2>
+                        FSDC Overview
                       </h2>
                     </div>
+                    <a href="../../assets/pdf/FSDC-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                      <span class="gt-text-btn">
+                        <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
+                      </span>
+                    </a>
                   </div>
-                  <div class="row">
-                    <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".3s">
-                      <div class="gt-pricing-box-items bg-white mt-30">
-                        <div class="gt-pricing-header">
-                          <h3></h3>
-                          <h2>
-                            FSDC Overview
-                          </h2>
-                        </div>
-                        <a href="../../assets/pdf/FSDC-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                </div>
+                <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+                  <div class="gt-pricing-box-items bg-white mt-30">
+                    <span class="gt-price-tag">MOST POPULAR</span>
+                    <div class="gt-pricing-header">
+                      <h2>
+                        AeroMix Multi Crew Series
+                      </h2>
+                    </div>
+                    <ul class="gt-pricing-list-items">
+                      <li>
+                        <i class="icon-icon-3"></i>
+                        Super Mushshak
+                        <a href="../../assets/pdf/Brochure-SMK.pdf" target="_blank" class="gt-theme-btn">
+                          <span class="gt-text-btn">
+                            <span class="gt-text-2"><i class="icon-icon-1"></i>DOWNLOAD NOW</span>
+                          </span>
+                        </a>
+                      </li>
+                      <li>
+                        <i class="icon-icon-3"></i>
+                        Enstrom 280-FX
+                        <a href="../../assets/pdf/Enstrom-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                          <span class="gt-text-btn">
+                            <span class="gt-text-2"><i class="icon-icon-1"></i>DOWNLOAD NOW</span>
+                          </span>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+                  <div class="gt-pricing-box-items bg-white mt-30">
+                    <div class="gt-pricing-header">
+                      <h2>
+                        AeroSim Pro Series
+                      </h2>
+                    </div>
+                    <ul class="gt-pricing-list-items">
+                      <li>
+                        <i class="icon-icon-3"></i>
+                        Mushshak MFI‑17
+                        <a href="../../assets/pdf/Mushshak-Brochure.pdf" target="_blank" class="gt-theme-btn">
                           <span class="gt-text-btn">
                             <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
                           </span>
                         </a>
-                      </div>
-                    </div>
-                    <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
-                      <div class="gt-pricing-box-items bg-white mt-30">
-                        <span class="gt-price-tag">MOST POPULAR</span>
-                        <div class="gt-pricing-header">
-                          <h2>
-                            AeroMix Multi Crew Series
-                          </h2>
-                        </div>
-                        <ul class="gt-pricing-list-items">
-                          <li>
-                            <i class="icon-icon-3"></i>
-                            Super Mushshak
-                            <a href="../../assets/pdf/Brochure-SMK.pdf" target="_blank" class="gt-theme-btn">
-                              <span class="gt-text-btn">
-                                <span class="gt-text-2"><i class="icon-icon-1"></i>DOWNLOAD NOW</span>
-                              </span>
-                            </a>
-                          </li>
-                          <li>
-                            <i class="icon-icon-3"></i>
-                            Enstrom 280-FX
-                            <a href="../../assets/pdf/Enstrom-Brochure.pdf" target="_blank" class="gt-theme-btn">
-                              <span class="gt-text-btn">
-                                <span class="gt-text-2"><i class="icon-icon-1"></i>DOWNLOAD NOW</span>
-                              </span>
-                            </a>
-                          </li>
-                        </ul>
-                      </div>
-                    </div>
-                    <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
-                      <div class="gt-pricing-box-items bg-white mt-30">
-                        <div class="gt-pricing-header">
-                          <h2>
-                            AeroSim Pro Series
-                          </h2>
-                        </div>
-                        <ul class="gt-pricing-list-items">
-                          <li>
-                            <i class="icon-icon-3"></i>
-                            Mushshak MFI‑17
-                            <a href="../../assets/pdf/Mushshak-Brochure.pdf" target="_blank" class="gt-theme-btn">
-                              <span class="gt-text-btn">
-                                <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
-                              </span>
-                            </a>
-                          </li>
-                          <li>
-                            <i class="icon-icon-3"></i>
-                            Mi‑17
-                            <a href="../../assets/pdf/Mi-17-Brochure.pdf" target="_blank" class="gt-theme-btn">
-                              <span class="gt-text-btn">
-                                <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
-                              </span>
-                            </a>
-                          </li>
-                          <li>
-                            <i class="icon-icon-3"></i>
-                            AS‑350 / H125
-                            <a href="../../assets/pdf/AS-350-Brochure.pdf" target="_blank" class="gt-theme-btn">
-                              <span class="gt-text-btn">
-                                <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
-                              </span>
-                            </a>
-                          </li>
-                        </ul>
-                      </div>
-                    </div>
+                      </li>
+                      <li>
+                        <i class="icon-icon-3"></i>
+                        Mi‑17
+                        <a href="../../assets/pdf/Mi-17-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                          <span class="gt-text-btn">
+                            <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
+                          </span>
+                        </a>
+                      </li>
+                      <li>
+                        <i class="icon-icon-3"></i>
+                        AS‑350 / H125
+                        <a href="../../assets/pdf/AS-350-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                          <span class="gt-text-btn">
+                            <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
+                          </span>
+                        </a>
+                      </li>
+                    </ul>
                   </div>
                 </div>
-              </section>
+              </div>
             </div>
-            <div class="col-lg-4 col-12">
-              <div class="gt-main-sideber sticky-style">
-                <div class="gt-single-sideber-widget">
-                  <div class="gt-widget-title">
-                    <h3>Services</h3>
-                  </div>
-                  <ul>
-                    <ul class="service-list">
-                      <li>
-                        <a href="../../services/full-motion-simulators/">Full Motion Simulators</a>
-                        <span><i class="icon-icon-3"></i></span>
-                      </li>
-                      <li>
-                        <a href="../../services/mixed-reality-vr-xr-simulators/">Mixed Reality Simulators</a>
-                        <span><i class="icon-icon-3"></i></span>
-                      </li>
-                      <li>
-                        <a href="../../services/custom-solutions/">Custom Solutions</a>
-                        <span><i class="icon-icon-3"></i></span>
-                      </li>
+          </section>
+        </div>
+        <div class="col-lg-4 col-12">
+          <div class="gt-main-sideber sticky-style">
+            <div class="gt-single-sideber-widget">
+              <div class="gt-widget-title">
+                <h3>Services</h3>
+              </div>
+              <ul>
+                <ul class="service-list">
+                  <li>
+                    <a href="../../services/full-motion-simulators/">Full Motion Simulators</a>
+                    <span><i class="icon-icon-3"></i></span>
+                  </li>
+                  <li>
+                    <a href="../../services/mixed-reality-vr-xr-simulators/">Mixed Reality Simulators</a>
+                    <span><i class="icon-icon-3"></i></span>
+                  </li>
+                  <li>
+                    <a href="../../services/custom-solutions/">Custom Solutions</a>
+                    <span><i class="icon-icon-3"></i></span>
+                  </li>
 
-                    </ul>
+                </ul>
+              </ul>
+            </div>
+            <div class="gt-contact-bg bg-cover">
+              <div class="gt-contact-content">
+                <h3 style="color: #18bed2">Need Any Help</h3>
+                <p style="color: #1d1f20">
+                  Nees Any Help, Call Us 24/7 Full Support
+                </p>
+                <div class="gt-contact-item">
+                  <div class="gt-icon">
+                    <i class="fa-solid fa-phone"></i>
+                  </div>
+                  <ul class="gt-list">
+                    <li><span style="color: #1d1f20">Call Us:</span></li>
+                    <li>
+                      <a href="tel:++92515177639 " style="color: #1d1f20">+92515177639</a>
+                    </li>
                   </ul>
                 </div>
-                <div class="gt-contact-bg bg-cover" style="
-                      background-image: url(assets/img/inner-page/service-details/bg.jpg);
-                    ">
-                  <div class="gt-contact-content">
-                    <h3 style="color: #18bed2">Need Any Help</h3>
-                    <p style="color: #1d1f20">
-                      Nees Any Help, Call Us 24/7 Full Support
-                    </p>
-                    <div class="gt-contact-item">
-                      <div class="gt-icon">
-                        <i class="fa-solid fa-phone"></i>
-                      </div>
-                      <ul class="gt-list">
-                        <li><span style="color: #1d1f20">Call Us:</span></li>
-                        <li>
-                          <a href="tel:++92515177639 " style="color: #1d1f20">+92515177639</a>
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="gt-contact-item">
-                      <div class="gt-icon">
-                        <i class="fa-regular fa-envelope"></i>
-                      </div>
-                      <ul class="gt-list">
-                        <li><span style="color: #1d1f20">Mail Us</span></li>
-                        <li>
-                          <a href="mailto:info@fsdcpak.com" style="color: #1d1f20">
-                            info@fsdcpak.com
-                          </a>
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="gt-contact-item mb-0">
-                      <div class="gt-icon">
-                        <i class="fa-solid fa-location-dot"></i>
-                      </div>
-                      <ul class="gt-list">
-                        <li><span style="color: #1d1f20">Location:</span></li>
-                        <li style="color: #1d1f20">Rawalpindi, Pakistan</li>
-                      </ul>
-                    </div>
+                <div class="gt-contact-item">
+                  <div class="gt-icon">
+                    <i class="fa-regular fa-envelope"></i>
                   </div>
+                  <ul class="gt-list">
+                    <li><span style="color: #1d1f20">Mail Us</span></li>
+                    <li>
+                      <a href="mailto:info@fsdcpak.com" style="color: #1d1f20">
+                        info@fsdcpak.com
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="gt-contact-item mb-0">
+                  <div class="gt-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </div>
+                  <ul class="gt-list">
+                    <li><span style="color: #1d1f20">Location:</span></li>
+                    <li style="color: #1d1f20">Rawalpindi, Pakistan</li>
+                  </ul>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
 <?php include '../../includes/footer.php'; ?>

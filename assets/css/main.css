@@ -5578,7 +5578,7 @@ span {
   position: absolute;
   top: 115%;
   inset-inline-start: 0;
-  min-width: 280px;
+  min-width: 330px !important;
   background: var(--gt-white);
   padding: 20px 0;
   z-index: 99999;

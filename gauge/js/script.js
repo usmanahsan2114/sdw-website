@@ -1,4 +1,4 @@
-import FlightIndicators from '../esm/module-flight-indicators.mjs'
+import FlightIndicators from '../esm/module-flight-indicators.js'
 
 const airspeedElement = document.querySelector('#airspeed')
 const attitudeElement = document.querySelector('#attitude')

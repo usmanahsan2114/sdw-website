@@ -1,6 +1,7 @@
 ```php
 <?php
 $basePath = '../../';
+$skipGauges = true; // This page doesn't use flight indicators
 $pageTitle = 'Dubai Air Show 2025 - Book Test Flight | FSDC Stall 1620';
 $extraHead = <<<EOT
     <meta name="description"
@@ -2423,563 +2424,565 @@ EOT;
 include '../../includes/header.php';
 ?>
 
-    <!-- GT About Section Start -->
-    <section class="gt-about-section-2 section-bg-2 fix">
-      <div class="gt-about-shape">
+<!-- GT About Section Start -->
+<section class="gt-about-section-2 section-bg-2 fix">
+    <div class="gt-about-shape">
         <img src="../../assets/img/home-2/about/about-shape.png" alt="img" />
-      </div>
-      <div class="gt-bg-shape">
+    </div>
+    <div class="gt-bg-shape">
         <img src="../../assets/img/home-2/about/bg-shape.png" alt="img" />
-      </div>
-      <section class="gt-xriders-section section-padding fix">
+    </div>
+    <section class="gt-xriders-section section-padding fix">
         <div class="gt-line-shape">
-          <div class="section-animation-shape1-1 animation-infinite-test gt-line-shape-animation animation-infinite"
-            style="background-image: url('assets/img/home-3/event/line.png')"></div>
+            <div class="section-animation-shape1-1 animation-infinite-test gt-line-shape-animation animation-infinite"
+                style="background-image: url('assets/img/home-3/event/line.png')"></div>
         </div>
         <div class="container">
-          <div class="row">
-            <div class="col-xl-6 col-lg-12 wow fadeInUp" data-wow-delay=".3s">
-              <div class="gt-about-content">
-                <div class="gt-section-title mb-0">
-                                    <h6 class="wow fadeInUp new-event-subtitle" style="color: #18bed2;">Dubai Air Show
-                                        2025 | Nov 17-21</h6>
-                                    <h2 class="wow splt-txt new-event-title" style="color: aliceblue;" data-splitting>
-                                        EXPERIENCE REAL FLIGHT TRAINING</h2>
-            <br>
+            <div class="row">
+                <div class="col-xl-6 col-lg-12 wow fadeInUp" data-wow-delay=".3s">
+                    <div class="gt-about-content">
+                        <div class="gt-section-title mb-0">
+                            <h6 class="wow fadeInUp new-event-subtitle" style="color: #18bed2;">Dubai Air Show
+                                2025 | Nov 17-21</h6>
+                            <h2 class="wow splt-txt new-event-title" style="color: aliceblue;" data-splitting>
+                                EXPERIENCE REAL FLIGHT TRAINING</h2>
+                            <br>
 
-                </div>
-                                <p class="gt-about-text wow fadeInUp new-event-description" data-wow-delay=".5s"
-                                    style="color: aliceblue;">
-                                    Visit FSDC at Stall 1620 and experience our Super Mushshak MFI-17 simulator with
-                                    Mixed Reality technology. Book your test flight and discover professional flight
-                                    training solutions.
-                </p>
-<br>
-                <div class="gt-about-button wow fadeInUp new-cta-button" data-wow-delay=".3s">
-                  <a href="#new-booking-section" class="gt-theme-btn style-2 new-book-flight-btn">
-                    <span class="gt-icon-btn new-btn-icon"><i class="icon-icon-1"></i></span>
-                    <span class="gt-text-btn">
-                      <span class="gt-text-2 new-btn-text">
-                        Book your Test Flight now</span>
-                    </span>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="col-xl-6 col-lg-12 wow fadeInUp" data-wow-delay=".7s">
-              <div class="gt-xriders-item new-simulator-showcase">
-                <div class="gt-xriders-image new-showcase-image">
-                                    <img src="../../assets/img/events/smk2.webp"
-                                        alt="FSDC Flight Simulator at Dubai Expo 2025" class="new-floating-image" />
-                  <div class="new-image-overlay">
-                    <div class="new-tech-badge">
-                      <i class="fas fa-vr-cardboard new-vr-icon"></i>
-                      <span>VR/XR Technology</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </section>
-
-        <!-- GT Service-details Section Start -->
-        <section class="gt-service-details-section " style="background-color: #f2f2f2;">
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 col-md-10">
-                        <div class="new-booking-header text-center mb-5">
-                        <h2 class="new-booking-title wow splt-txt" data-splitting style="color: #000000;">AeroMix -
-                            MultiCrew Super Mushshak <br> Designed to Deliver Realism</h2>
                         </div>
-                    </div>
-                </div>
-            <div class="container">
-                <div class="gt-service-details-wrapper">
-                    <div class="row g-4">
-                        <div class="col-lg-12 col-12">
-                            <div class="gt-service-details-item">
-                                <div class="gt-service-details-image new-experience-banner">
-                                    <img src="../../assets/img/events/FEEL TRUE FLIGHT.webp"
-                                        alt="Experience True Flight at Dubai Expo 2025" class="new-banner-image" />
-                                    <div class="new-banner-overlay no-display-mobile">
-                                        <div class="new-expo-info">
-                                            <h3 class="new-expo-date">Nov 17-21, 2025</h3>
-                                            <p class="new-expo-location">Stall 1620 | Dubai Air Show</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <style>
-        .no-display-mobile {
-                display: block;
-                /* default on desktop */
-        }
-
-        @media (max-width: 768px) {
-        .no-display-mobile {
-            display: none !important;
-        }
-        }
-        </style>
-        <!-- New Booking Section Start -->
-        <section id="new-booking-section" class="new-booking-section section-padding" style="background: #081a2b;" >
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 col-md-10">
-                        <div class="new-booking-header text-center mb-5">
-                            <h6 class="new-booking-subtitle wow fadeInUp" style="color: #ffffff; opacity: 0.8;">
-                                Event Successfully Completed
-                            </h6>
-                            
-                            <!-- Success Icon Animation -->
-                            <div class="new-success-icon-container wow fadeInUp" data-wow-delay=".2s">
-                                <div class="new-success-checkmark">
-                                    <div class="new-check-icon">
-                                        <i class="fas fa-check"></i>
-                                    </div>
-                                    <div class="new-success-circle"></div>
-                                </div>
-                            </div>
-
-                            <h2 class="new-booking-title wow splt-txt" data-splitting style="color: #ffffff;">
-                                THANK YOU FOR JOINING US!
-                            </h2>
-                            <p class="new-booking-description wow fadeInUp" data-wow-delay=".3s"
-                                style="color: #ffffff; opacity: 0.9;">
-                                We are incredibly grateful to everyone who visited us at <strong>Stall 1620</strong> during the 
-                                <strong>Dubai Air Show 2025</strong> (Nov 17-22, 2025). Your enthusiasm and interest in our 
-                                cutting-edge flight simulation technology made this event a tremendous success.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Event Highlights -->
-                <div class="row justify-content-center">
-                    <div class="col-lg-10 col-md-12">
-                        <div class="new-event-highlights wow fadeInUp" data-wow-delay=".5s">
-                            <div class="new-highlight-item">
-                                <div class="new-highlight-icon">
-                                    <i class="fas fa-users"></i>
-                                </div>
-                                <div class="new-highlight-content">
-                                    <h4 style="color: #ffffff;">Hundreds of Visitors</h4>
-                                    <p style="color: rgba(255, 255, 255, 0.8);">Thank you for experiencing our simulators</p>
-                                </div>
-                            </div>
-                            <div class="new-highlight-item">
-                                <div class="new-highlight-icon">
-                                    <i class="fas fa-plane"></i>
-                                </div>
-                                <div class="new-highlight-content">
-                                    <h4 style="color: #ffffff;">Test Flights Completed</h4>
-                                    <p style="color: rgba(255, 255, 255, 0.8);">Many successful simulator sessions conducted</p>
-                                </div>
-                            </div>
-                            <div class="new-highlight-item">
-                                <div class="new-highlight-icon">
-                                    <i class="fas fa-handshake"></i>
-                                </div>
-                                <div class="new-highlight-content">
-                                    <h4 style="color: #ffffff;">New Partnerships</h4>
-                                    <p style="color: rgba(255, 255, 255, 0.8);">Exciting opportunities for future collaborations</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Thank You Message -->
-                <div class="row justify-content-center">
-                    <div class="col-lg-10 col-md-12">
-                        <div class="new-thank-you-message wow fadeInUp" data-wow-delay=".4s">
-                            <p class="new-thank-you-main-text">
-                                Your participation and feedback inspire us to continue pushing the boundaries of flight simulation technology. 
-                                We look forward to serving you with the most advanced training solutions in aviation.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Contact for Future Events -->
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 col-md-10">
-                        <div class="new-future-contact-section wow fadeInUp" data-wow-delay=".7s">
-                            <h3 class="new-future-contact-title" style="color: #ffffff;">Interested in Our Simulators?</h3>
-                            <p class="new-future-contact-text" style="color: rgba(255, 255, 255, 0.9);">
-                                Contact us to learn more about our flight simulation solutions and upcoming events.
-                            </p>
-                            <a href="../../contact/" class="new-contact-us-btn">
-                                <span class="new-btn-text-center">Contact Us</span>
-                                <span class="new-btn-icon-center">
-                                    <i class="fas fa-arrow-right"></i>
+                        <p class="gt-about-text wow fadeInUp new-event-description" data-wow-delay=".5s"
+                            style="color: aliceblue;">
+                            Visit FSDC at Stall 1620 and experience our Super Mushshak MFI-17 simulator with
+                            Mixed Reality technology. Book your test flight and discover professional flight
+                            training solutions.
+                        </p>
+                        <br>
+                        <div class="gt-about-button wow fadeInUp new-cta-button" data-wow-delay=".3s">
+                            <a href="#new-booking-section" class="gt-theme-btn style-2 new-book-flight-btn">
+                                <span class="gt-icon-btn new-btn-icon"><i class="icon-icon-1"></i></span>
+                                <span class="gt-text-btn">
+                                    <span class="gt-text-2 new-btn-text">
+                                        Book your Test Flight now</span>
                                 </span>
                             </a>
                         </div>
                     </div>
                 </div>
+                <div class="col-xl-6 col-lg-12 wow fadeInUp" data-wow-delay=".7s">
+                    <div class="gt-xriders-item new-simulator-showcase">
+                        <div class="gt-xriders-image new-showcase-image">
+                            <img src="../../assets/img/events/smk2.webp" alt="FSDC Flight Simulator at Dubai Expo 2025"
+                                class="new-floating-image" />
+                            <div class="new-image-overlay">
+                                <div class="new-tech-badge">
+                                    <i class="fas fa-vr-cardboard new-vr-icon"></i>
+                                    <span>VR/XR Technology</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </section>
+        </div>
+    </section>
+</section>
 
-        <!-- New FSDC Capabilities Section Start -->
-        <section class="new-capabilities-section section-padding" style="background: #ffffff;">
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="col-lg-8 text-center">
-                        <div class="new-section-header mb-5">
-                        <h6 class="new-section-subtitle wow fadeInUp" style="color: #18bed2;">PROFESSIONAL TRAINING
-                            SOLUTIONS</h6>
-                        <h2 class="new-section-title wow splt-txt" data-splitting style="color: #081a2b;">FLIGHT
-                            SIMULATOR AT DUBAI AIR SHOW</h2>
-                            <p class="new-section-description wow fadeInUp" data-wow-delay=".3s" style="color: #666;">
-                            FSDC delivers professional flight training equipment trusted by aviation experts worldwide.
-                            Experience our simulator at Stall 1620.
+<!-- GT Service-details Section Start -->
+<section class="gt-service-details-section " style="background-color: #f2f2f2;">
+    <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10">
+            <div class="new-booking-header text-center mb-5">
+                <h2 class="new-booking-title wow splt-txt" data-splitting style="color: #000000;">AeroMix -
+                    MultiCrew Super Mushshak <br> Designed to Deliver Realism</h2>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="gt-service-details-wrapper">
+            <div class="row g-4">
+                <div class="col-lg-12 col-12">
+                    <div class="gt-service-details-item">
+                        <div class="gt-service-details-image new-experience-banner">
+                            <img src="../../assets/img/events/FEEL TRUE FLIGHT.webp"
+                                alt="Experience True Flight at Dubai Expo 2025" class="new-banner-image" />
+                            <div class="new-banner-overlay no-display-mobile">
+                                <div class="new-expo-info">
+                                    <h3 class="new-expo-date">Nov 17-21, 2025</h3>
+                                    <p class="new-expo-location">Stall 1620 | Dubai Air Show</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<style>
+    .no-display-mobile {
+        display: block;
+        /* default on desktop */
+    }
+
+    @media (max-width: 768px) {
+        .no-display-mobile {
+            display: none !important;
+        }
+    }
+</style>
+<!-- New Booking Section Start -->
+<section id="new-booking-section" class="new-booking-section section-padding" style="background: #081a2b;">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 col-md-10">
+                <div class="new-booking-header text-center mb-5">
+                    <h6 class="new-booking-subtitle wow fadeInUp" style="color: #ffffff; opacity: 0.8;">
+                        Event Successfully Completed
+                    </h6>
+
+                    <!-- Success Icon Animation -->
+                    <div class="new-success-icon-container wow fadeInUp" data-wow-delay=".2s">
+                        <div class="new-success-checkmark">
+                            <div class="new-check-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="new-success-circle"></div>
+                        </div>
+                    </div>
+
+                    <h2 class="new-booking-title wow splt-txt" data-splitting style="color: #ffffff;">
+                        THANK YOU FOR JOINING US!
+                    </h2>
+                    <p class="new-booking-description wow fadeInUp" data-wow-delay=".3s"
+                        style="color: #ffffff; opacity: 0.9;">
+                        We are incredibly grateful to everyone who visited us at <strong>Stall 1620</strong> during the
+                        <strong>Dubai Air Show 2025</strong> (Nov 17-22, 2025). Your enthusiasm and interest in our
+                        cutting-edge flight simulation technology made this event a tremendous success.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <!-- Event Highlights -->
+        <div class="row justify-content-center">
+            <div class="col-lg-10 col-md-12">
+                <div class="new-event-highlights wow fadeInUp" data-wow-delay=".5s">
+                    <div class="new-highlight-item">
+                        <div class="new-highlight-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="new-highlight-content">
+                            <h4 style="color: #ffffff;">Hundreds of Visitors</h4>
+                            <p style="color: rgba(255, 255, 255, 0.8);">Thank you for experiencing our simulators</p>
+                        </div>
+                    </div>
+                    <div class="new-highlight-item">
+                        <div class="new-highlight-icon">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <div class="new-highlight-content">
+                            <h4 style="color: #ffffff;">Test Flights Completed</h4>
+                            <p style="color: rgba(255, 255, 255, 0.8);">Many successful simulator sessions conducted</p>
+                        </div>
+                    </div>
+                    <div class="new-highlight-item">
+                        <div class="new-highlight-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <div class="new-highlight-content">
+                            <h4 style="color: #ffffff;">New Partnerships</h4>
+                            <p style="color: rgba(255, 255, 255, 0.8);">Exciting opportunities for future collaborations
                             </p>
                         </div>
                     </div>
                 </div>
-                
-                <div class="row g-4">
-                    <div class="col-lg-6 col-md-12">
-                        <div class="new-capability-card wow fadeInLeft" data-wow-delay=".3s">
-                            <div class="new-capability-icon">
-                                <i class="fas fa-rocket new-innovation-icon"></i>
-                            </div>
-                            <div class="new-capability-content">
-                            <h3 class="new-capability-title">Super Mushshak MFI-17 Simulator</h3>
-                                <p class="new-capability-description">
-                                <strong>REAL GEAR. REAL TRAINING.</strong> Mixed Reality motion simulator with Varjo
-                                XR-4 technology for professional pilot training.
-                                </p>
-                                <ul class="new-feature-list">
-                                    <li class="new-feature-item">
-                                        <i class="fas fa-check-circle new-check-icon"></i>
-                                        <span>6 DOF Motion System with Force Feedback</span>
-                                    </li>
-                                    <li class="new-feature-item">
-                                        <i class="fas fa-check-circle new-check-icon"></i>
-                                        <span>Full-Scale Cockpit with Original Components</span>
-                                    </li>
-                                    <li class="new-feature-item">
-                                        <i class="fas fa-check-circle new-check-icon"></i>
-                                        <span>EASA CS-FSTD Standards (FNPT/FTD Qualified)</span>
-                                    </li>
-                                    <li class="new-feature-item">
-                                        <i class="fas fa-check-circle new-check-icon"></i>
-                                        <span>Multi-Screen Instructor Operating Station</span>
-                                    </li>
-                                    <li class="new-feature-item">
-                                        <i class="fas fa-check-circle new-check-icon"></i>
-                                        <span>Fine-tuned by Aircraft OEM Chief Test Pilot</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
+            </div>
+        </div>
+
+        <!-- Thank You Message -->
+        <div class="row justify-content-center">
+            <div class="col-lg-10 col-md-12">
+                <div class="new-thank-you-message wow fadeInUp" data-wow-delay=".4s">
+                    <p class="new-thank-you-main-text">
+                        Your participation and feedback inspire us to continue pushing the boundaries of flight
+                        simulation technology.
+                        We look forward to serving you with the most advanced training solutions in aviation.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact for Future Events -->
+        <div class="row justify-content-center">
+            <div class="col-lg-8 col-md-10">
+                <div class="new-future-contact-section wow fadeInUp" data-wow-delay=".7s">
+                    <h3 class="new-future-contact-title" style="color: #ffffff;">Interested in Our Simulators?</h3>
+                    <p class="new-future-contact-text" style="color: rgba(255, 255, 255, 0.9);">
+                        Contact us to learn more about our flight simulation solutions and upcoming events.
+                    </p>
+                    <a href="../../contact/" class="new-contact-us-btn">
+                        <span class="new-btn-text-center">Contact Us</span>
+                        <span class="new-btn-icon-center">
+                            <i class="fas fa-arrow-right"></i>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- New FSDC Capabilities Section Start -->
+<section class="new-capabilities-section section-padding" style="background: #ffffff;">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 text-center">
+                <div class="new-section-header mb-5">
+                    <h6 class="new-section-subtitle wow fadeInUp" style="color: #18bed2;">PROFESSIONAL TRAINING
+                        SOLUTIONS</h6>
+                    <h2 class="new-section-title wow splt-txt" data-splitting style="color: #081a2b;">FLIGHT
+                        SIMULATOR AT DUBAI AIR SHOW</h2>
+                    <p class="new-section-description wow fadeInUp" data-wow-delay=".3s" style="color: #666;">
+                        FSDC delivers professional flight training equipment trusted by aviation experts worldwide.
+                        Experience our simulator at Stall 1620.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-6 col-md-12">
+                <div class="new-capability-card wow fadeInLeft" data-wow-delay=".3s">
+                    <div class="new-capability-icon">
+                        <i class="fas fa-rocket new-innovation-icon"></i>
                     </div>
-                    
-                    <div class="col-lg-6 col-md-12">
-                        <div class="new-capability-card wow fadeInRight" data-wow-delay=".5s">
-                            <div class="new-capability-icon">
-                                <i class="fas fa-cogs new-engineering-icon"></i>
-                            </div>
-                            <div class="new-capability-content">
-                            <h3 class="new-capability-title">Professional Training Solutions</h3>
-                                <p class="new-capability-description">
-                                <strong>COMPREHENSIVE SIMULATOR RANGE.</strong> From cost-effective training systems to
-                                full-motion simulators for professional pilots.
-                                </p>
-                                <div class="new-simulator-grid">
-                                    <div class="new-simulator-type">
-                                        <div class="new-type-icon">
-                                            <i class="fas fa-plane new-fixed-wing-icon"></i>
-                                        </div>
-                                        <div class="new-type-info">
-                                            <h5>AeroSim Pro Series</h5>
-                                            <p>Cost-Effective • Compact • Immersive</p>
-                                        <small>Realistic control loading for VFR/IFR training.</small>
-                                        </div>
-                                    </div>
-                                    <div class="new-simulator-type">
-                                        <div class="new-type-icon">
-                                            <i class="fas fa-helicopter new-rotary-icon"></i>
-                                        </div>
-                                        <div class="new-type-info">
-                                            <h5>AeroMix Multi Crew</h5>
-                                            <p>Versatile • Immersive • Motion-Enabled</p>
-                                        <small>Switch between fixed and rotary-wing modes.</small>
-                                        </div>
-                                    </div>
-                                    <div class="new-simulator-type">
-                                        <div class="new-type-icon">
-                                            <i class="fas fa-vr-cardboard new-vr-tech-icon"></i>
-                                        </div>
-                                        <div class="new-type-info">
-                                            <h5>AeroXR Technology</h5>
-                                            <p>Ultra-realistic • Immersive • XR</p>
-                                        <small>Varjo XR headsets with photorealistic visuals.</small>
-                                        </div>
-                                    </div>
-                                    <div class="new-simulator-type">
-                                        <div class="new-type-icon">
-                                            <i class="fas fa-infinity new-hybrid-icon"></i>
-                                        </div>
-                                        <div class="new-type-info">
-                                            <h5>AeroFusion Hybrid</h5>
-                                            <p>Full-Motion • Type-Specific • Enclosed</p>
-                                        <small>EASA CS-FSTD qualified full-motion simulator.</small>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+                    <div class="new-capability-content">
+                        <h3 class="new-capability-title">Super Mushshak MFI-17 Simulator</h3>
+                        <p class="new-capability-description">
+                            <strong>REAL GEAR. REAL TRAINING.</strong> Mixed Reality motion simulator with Varjo
+                            XR-4 technology for professional pilot training.
+                        </p>
+                        <ul class="new-feature-list">
+                            <li class="new-feature-item">
+                                <i class="fas fa-check-circle new-check-icon"></i>
+                                <span>6 DOF Motion System with Force Feedback</span>
+                            </li>
+                            <li class="new-feature-item">
+                                <i class="fas fa-check-circle new-check-icon"></i>
+                                <span>Full-Scale Cockpit with Original Components</span>
+                            </li>
+                            <li class="new-feature-item">
+                                <i class="fas fa-check-circle new-check-icon"></i>
+                                <span>EASA CS-FSTD Standards (FNPT/FTD Qualified)</span>
+                            </li>
+                            <li class="new-feature-item">
+                                <i class="fas fa-check-circle new-check-icon"></i>
+                                <span>Multi-Screen Instructor Operating Station</span>
+                            </li>
+                            <li class="new-feature-item">
+                                <i class="fas fa-check-circle new-check-icon"></i>
+                                <span>Fine-tuned by Aircraft OEM Chief Test Pilot</span>
+                            </li>
+                        </ul>
                     </div>
                 </div>
-                
-                <div class="row mt-5">
-                    <div class="col-12">
-                        <div class="new-stats-container wow fadeInUp" data-wow-delay=".7s">
-                            <div class="row text-center">
-                                <div class="col-lg-3 col-md-6 col-sm-6">
-                                    <div class="new-stat-item">
-                                        <div class="new-stat-number">300+</div>
-                                        <div class="new-stat-label">Hours Trained</div>
-                                    </div>
+            </div>
+
+            <div class="col-lg-6 col-md-12">
+                <div class="new-capability-card wow fadeInRight" data-wow-delay=".5s">
+                    <div class="new-capability-icon">
+                        <i class="fas fa-cogs new-engineering-icon"></i>
+                    </div>
+                    <div class="new-capability-content">
+                        <h3 class="new-capability-title">Professional Training Solutions</h3>
+                        <p class="new-capability-description">
+                            <strong>COMPREHENSIVE SIMULATOR RANGE.</strong> From cost-effective training systems to
+                            full-motion simulators for professional pilots.
+                        </p>
+                        <div class="new-simulator-grid">
+                            <div class="new-simulator-type">
+                                <div class="new-type-icon">
+                                    <i class="fas fa-plane new-fixed-wing-icon"></i>
                                 </div>
-                                <div class="col-lg-3 col-md-6 col-sm-6">
-                                    <div class="new-stat-item">
-                                        <div class="new-stat-number">10+</div>
-                                        <div class="new-stat-label">Years of Expertise </div>
-                                    </div>
+                                <div class="new-type-info">
+                                    <h5>AeroSim Pro Series</h5>
+                                    <p>Cost-Effective • Compact • Immersive</p>
+                                    <small>Realistic control loading for VFR/IFR training.</small>
                                 </div>
-                                <div class="col-lg-3 col-md-6 col-sm-6">
-                                    <div class="new-stat-item">
-                                        <div class="new-stat-number">20+</div>
-                                        <div class="new-stat-label">Expert Consultants</div>
-                                    </div>
+                            </div>
+                            <div class="new-simulator-type">
+                                <div class="new-type-icon">
+                                    <i class="fas fa-helicopter new-rotary-icon"></i>
                                 </div>
-                                <div class="col-lg-3 col-md-6 col-sm-6">
-                                    <div class="new-stat-item">
-                                        <div class="new-stat-number">3000+</div>
-                                        <div class="new-stat-label">CO2 (kg) Emissions Saved</div>
-                                    </div>
+                                <div class="new-type-info">
+                                    <h5>AeroMix Multi Crew</h5>
+                                    <p>Versatile • Immersive • Motion-Enabled</p>
+                                    <small>Switch between fixed and rotary-wing modes.</small>
+                                </div>
+                            </div>
+                            <div class="new-simulator-type">
+                                <div class="new-type-icon">
+                                    <i class="fas fa-vr-cardboard new-vr-tech-icon"></i>
+                                </div>
+                                <div class="new-type-info">
+                                    <h5>AeroXR Technology</h5>
+                                    <p>Ultra-realistic • Immersive • XR</p>
+                                    <small>Varjo XR headsets with photorealistic visuals.</small>
+                                </div>
+                            </div>
+                            <div class="new-simulator-type">
+                                <div class="new-type-icon">
+                                    <i class="fas fa-infinity new-hybrid-icon"></i>
+                                </div>
+                                <div class="new-type-info">
+                                    <h5>AeroFusion Hybrid</h5>
+                                    <p>Full-Motion • Type-Specific • Enclosed</p>
+                                    <small>EASA CS-FSTD qualified full-motion simulator.</small>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
 
-        <!-- Dubai Air Show 2025 Showcase Section Start -->
-        <section class="new-dubai-showcase-section section-padding" style="background: #081a2b;">
-            <div class="container">
-                <div class="row align-items-center">
-                    <div class="col-lg-6">
-                        <div class="new-showcase-content">
-                            <h6 class="new-showcase-subtitle">
-                                <i class="fas fa-plane-departure"></i>
-                                DUBAI AIR SHOW 2025
-                            </h6>
-                        <h2 class="new-showcase-title" style="color: #f0f9ff;">
-                            VISIT US AT<br>
-                            <span class="text-primary">STALL 1620</span>
-                            </h2>
-                            <p class="new-showcase-description">
-                            Experience our flight simulator at Dubai Air Show 2025. Live demonstrations and expert
-                            consultations available.
-                            </p>
-                            <div class="new-showcase-features">
-                                <div class="new-feature-item">
-                                    <i class="fas fa-check-circle"></i>
-                                    <span style="color: #f0f9ff;">Live Simulator Demonstrations</span>
-                                </div>
-                                <div class="new-feature-item">
-                                    <i class="fas fa-check-circle"></i>
-                                    <span style="color: #f0f9ff;">Meet Our Expert Engineers</span>
-                                </div>
-                                <div class="new-feature-item">
-                                    <i class="fas fa-check-circle"></i>
-                                    <span style="color: #f0f9ff;">Exclusive Product Previews</span>
-                                </div>
-                                <div class="new-feature-item">
-                                    <i class="fas fa-check-circle"></i>
-                                    <span style="color: #f0f9ff;">Partnership Opportunities</span>
-                                </div>
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="new-stats-container wow fadeInUp" data-wow-delay=".7s">
+                    <div class="row text-center">
+                        <div class="col-lg-3 col-md-6 col-sm-6">
+                            <div class="new-stat-item">
+                                <div class="new-stat-number">300+</div>
+                                <div class="new-stat-label">Hours Trained</div>
                             </div>
                         </div>
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="new-delivered-products">
-                            <h3 class="new-products-title">DELIVERED PRODUCTS & CAPABILITIES</h3>
-                            <div class="new-products-grid">
-                                <div class="new-product-card">
-                                    <div class="new-product-icon">
-                                        <i class="fas fa-plane"></i>
-                                    </div>
-                                    <div class="new-product-info">
-                                        <h5>Mushshak MFI-17</h5>
-                                        <p>Basic Training Aircraft Simulator</p>
-                                    </div>
-                                </div>
-                                <div class="new-product-card">
-                                    <div class="new-product-icon">
-                                        <i class="fas fa-helicopter"></i>
-                                    </div>
-                                    <div class="new-product-info">
-                                        <h5>MI-17 Helicopter</h5>
-                                        <p>Multi-Purpose Helicopter Simulator</p>
-                                    </div>
-                                </div>
-                                <div class="new-product-card">
-                                    <div class="new-product-icon">
-                                        <i class="fas fa-helicopter"></i>
-                                    </div>
-                                    <div class="new-product-info">
-                                        <h5>Enstrom 280FX</h5>
-                                        <p>Light Helicopter Training Simulator</p>
-                                    </div>
-                                </div>
-                                <div class="new-product-card">
-                                    <div class="new-product-icon">
-                                        <i class="fas fa-helicopter"></i>
-                                    </div>
-                                    <div class="new-product-info">
-                                        <h5>AS350/H125</h5>
-                                        <p>Advanced Helicopter Simulator</p>
-                                    </div>
-                                </div>
-                                <div class="new-product-card">
-                                    <div class="new-product-icon">
-                                        <i class="fas fa-cogs"></i>
-                                    </div>
-                                    <div class="new-product-info">
-                                        <h5>Control Loading Systems</h5>
-                                        <p>Realistic Force Feedback Technology</p>
-                                    </div>
-                                </div>
-                                <div class="new-product-card">
-                                    <div class="new-product-icon">
-                                        <i class="fas fa-eye"></i>
-                                    </div>
-                                    <div class="new-product-info">
-                                        <h5>VARJO Visual Systems</h5>
-                                        <p>Ultra-High Fidelity XR Technology</p>
-                                    </div>
-                                </div>
+                        <div class="col-lg-3 col-md-6 col-sm-6">
+                            <div class="new-stat-item">
+                                <div class="new-stat-number">10+</div>
+                                <div class="new-stat-label">Years of Expertise </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-sm-6">
+                            <div class="new-stat-item">
+                                <div class="new-stat-number">20+</div>
+                                <div class="new-stat-label">Expert Consultants</div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-sm-6">
+                            <div class="new-stat-item">
+                                <div class="new-stat-number">3000+</div>
+                                <div class="new-stat-label">CO2 (kg) Emissions Saved</div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </div>
+</section>
 
-    <!-- GT Pricing Section Start -->
-    <section class="gt-pricing-section-4 fix section-padding section-bg">
-      <div class="horse-shape">
+<!-- Dubai Air Show 2025 Showcase Section Start -->
+<section class="new-dubai-showcase-section section-padding" style="background: #081a2b;">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <div class="new-showcase-content">
+                    <h6 class="new-showcase-subtitle">
+                        <i class="fas fa-plane-departure"></i>
+                        DUBAI AIR SHOW 2025
+                    </h6>
+                    <h2 class="new-showcase-title" style="color: #f0f9ff;">
+                        VISIT US AT<br>
+                        <span class="text-primary">STALL 1620</span>
+                    </h2>
+                    <p class="new-showcase-description">
+                        Experience our flight simulator at Dubai Air Show 2025. Live demonstrations and expert
+                        consultations available.
+                    </p>
+                    <div class="new-showcase-features">
+                        <div class="new-feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span style="color: #f0f9ff;">Live Simulator Demonstrations</span>
+                        </div>
+                        <div class="new-feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span style="color: #f0f9ff;">Meet Our Expert Engineers</span>
+                        </div>
+                        <div class="new-feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span style="color: #f0f9ff;">Exclusive Product Previews</span>
+                        </div>
+                        <div class="new-feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span style="color: #f0f9ff;">Partnership Opportunities</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="new-delivered-products">
+                    <h3 class="new-products-title">DELIVERED PRODUCTS & CAPABILITIES</h3>
+                    <div class="new-products-grid">
+                        <div class="new-product-card">
+                            <div class="new-product-icon">
+                                <i class="fas fa-plane"></i>
+                            </div>
+                            <div class="new-product-info">
+                                <h5>Mushshak MFI-17</h5>
+                                <p>Basic Training Aircraft Simulator</p>
+                            </div>
+                        </div>
+                        <div class="new-product-card">
+                            <div class="new-product-icon">
+                                <i class="fas fa-helicopter"></i>
+                            </div>
+                            <div class="new-product-info">
+                                <h5>MI-17 Helicopter</h5>
+                                <p>Multi-Purpose Helicopter Simulator</p>
+                            </div>
+                        </div>
+                        <div class="new-product-card">
+                            <div class="new-product-icon">
+                                <i class="fas fa-helicopter"></i>
+                            </div>
+                            <div class="new-product-info">
+                                <h5>Enstrom 280FX</h5>
+                                <p>Light Helicopter Training Simulator</p>
+                            </div>
+                        </div>
+                        <div class="new-product-card">
+                            <div class="new-product-icon">
+                                <i class="fas fa-helicopter"></i>
+                            </div>
+                            <div class="new-product-info">
+                                <h5>AS350/H125</h5>
+                                <p>Advanced Helicopter Simulator</p>
+                            </div>
+                        </div>
+                        <div class="new-product-card">
+                            <div class="new-product-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <div class="new-product-info">
+                                <h5>Control Loading Systems</h5>
+                                <p>Realistic Force Feedback Technology</p>
+                            </div>
+                        </div>
+                        <div class="new-product-card">
+                            <div class="new-product-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <div class="new-product-info">
+                                <h5>VARJO Visual Systems</h5>
+                                <p>Ultra-High Fidelity XR Technology</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GT Pricing Section Start -->
+<section class="gt-pricing-section-4 fix section-padding section-bg">
+    <div class="horse-shape">
         <img src="../../assets/img/home-4/shape/right-shape.png" alt="img">
-      </div>
-      <div class="container">
+    </div>
+    <div class="container">
         <div class="gt-section-title-area">
-          <div class="gt-section-title text-center">
+            <div class="gt-section-title text-center">
 
-            <h2 class="wow splt-txt new-downloads-title" data-splitting>
-              Downloads and Brochures
-            </h2>
-          </div>
+                <h2 class="wow splt-txt new-downloads-title" data-splitting>
+                    Downloads and Brochures
+                </h2>
+            </div>
         </div>
         <div class="row">
             <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".3s">
-              <div class="gt-pricing-box-items bg-white mt-30">
-                <div class="gt-pricing-header">
-                  <h3></h3>
-                  <h2>
-                    FSDC Overview
-                  </h2>
+                <div class="gt-pricing-box-items bg-white mt-30">
+                    <div class="gt-pricing-header">
+                        <h3></h3>
+                        <h2>
+                            FSDC Overview
+                        </h2>
+                    </div>
+                    <a href="assets/pdf/FSDC-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                        <span class="gt-text-btn">
+                            <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
+                        </span>
+                    </a>
                 </div>
-                <a href="assets/pdf/FSDC-Brochure.pdf" target="_blank" class="gt-theme-btn">
-                  <span class="gt-text-btn">
-                    <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
-                  </span>
-                </a>
-              </div>
             </div>
             <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
-              <div class="gt-pricing-box-items bg-white mt-30">
-                <span class="gt-price-tag">MOST POPULAR</span>
-                <div class="gt-pricing-header">
-                  <h2>
-                    AeroMix Multi Crew Series
-                  </h2>
+                <div class="gt-pricing-box-items bg-white mt-30">
+                    <span class="gt-price-tag">MOST POPULAR</span>
+                    <div class="gt-pricing-header">
+                        <h2>
+                            AeroMix Multi Crew Series
+                        </h2>
+                    </div>
+                    <ul class="gt-pricing-list-items">
+                        <li>
+                            <i class="icon-icon-3"></i>
+                            Super Mushshak
+                            <a href="assets/pdf/Brochure-SMK.pdf" target="_blank" class="gt-theme-btn">
+                                <span class="gt-text-btn">
+                                    <span class="gt-text-2"><i class="icon-icon-1"></i>DOWNLOAD NOW</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <i class="icon-icon-3"></i>
+                            Enstrom 280-FX
+                            <a href="assets/pdf/Enstrom-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                                <span class="gt-text-btn">
+                                    <span class="gt-text-2"><i class="icon-icon-1"></i>DOWNLOAD NOW</span>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
                 </div>
-                <ul class="gt-pricing-list-items">
-                  <li>
-                    <i class="icon-icon-3"></i>
-                    Super Mushshak
-                    <a href="assets/pdf/Brochure-SMK.pdf" target="_blank" class="gt-theme-btn">
-                      <span class="gt-text-btn">
-                        <span class="gt-text-2"><i class="icon-icon-1"></i>DOWNLOAD NOW</span>
-                      </span>
-                    </a>
-                  </li>
-                  <li>
-                    <i class="icon-icon-3"></i>
-                    Enstrom 280-FX
-                    <a href="assets/pdf/Enstrom-Brochure.pdf" target="_blank" class="gt-theme-btn">
-                      <span class="gt-text-btn">
-                        <span class="gt-text-2"><i class="icon-icon-1"></i>DOWNLOAD NOW</span>
-                      </span>
-                    </a>
-                  </li>
-                </ul>
-              </div>
             </div>
             <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
-              <div class="gt-pricing-box-items bg-white mt-30">
-                <div class="gt-pricing-header">
-                  <h2>
-                    AeroSim Pro Series
-                  </h2>
+                <div class="gt-pricing-box-items bg-white mt-30">
+                    <div class="gt-pricing-header">
+                        <h2>
+                            AeroSim Pro Series
+                        </h2>
+                    </div>
+                    <ul class="gt-pricing-list-items">
+                        <li>
+                            <i class="icon-icon-3"></i>
+                            Mushshak MFI‑17
+                            <a href="assets/pdf/Mushshak-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                                <span class="gt-text-btn">
+                                    <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <i class="icon-icon-3"></i>
+                            Mi‑17
+                            <a href="assets/pdf/Mi-17-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                                <span class="gt-text-btn">
+                                    <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <i class="icon-icon-3"></i>
+                            AS‑350 / H125
+                            <a href="assets/pdf/AS-350-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                                <span class="gt-text-btn">
+                                    <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
                 </div>
-                <ul class="gt-pricing-list-items">
-                  <li>
-                    <i class="icon-icon-3"></i>
-                    Mushshak MFI‑17
-                                <a href="assets/pdf/Mushshak-Brochure.pdf" target="_blank" class="gt-theme-btn">
-                      <span class="gt-text-btn">
-                        <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
-                      </span>
-                    </a>
-                  </li>
-                  <li>
-                    <i class="icon-icon-3"></i>
-                    Mi‑17
-                    <a href="assets/pdf/Mi-17-Brochure.pdf" target="_blank" class="gt-theme-btn">
-                      <span class="gt-text-btn">
-                        <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
-                      </span>
-                    </a>
-                  </li>
-                  <li>
-                    <i class="icon-icon-3"></i>
-                    AS‑350 / H125
-                                <a href="assets/pdf/AS-350-Brochure.pdf" target="_blank" class="gt-theme-btn">
-                      <span class="gt-text-btn">
-                        <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
-                      </span>
-                    </a>
-                  </li>
-                </ul>
-              </div>
             </div>
-          </div>
-      </div>
-    </section>
+        </div>
+    </div>
+</section>
 <?php
 $extraScripts = <<<EOT
     <!-- Booking Form JavaScript -->
@@ -2994,16 +2997,16 @@ $extraScripts = <<<EOT
 
             // Create toast element
             const toast = document.createElement('div');
-            toast.className = `new-toast-notification ${type}`;
+            toast.className = `new-toast-notification \${type}`;
             
             const iconClass = type === 'success' ? 'fa-check-circle' : 'fa-exclamation-circle';
             toast.innerHTML = `
                 <div class="new-toast-icon">
-                    <i class="fas ${iconClass}"></i>
+                    <i class="fas \${iconClass}"></i>
                 </div>
                 <div class="new-toast-content">
-                    <div class="new-toast-title">${title}</div>
-                    <div class="new-toast-message">${message}</div>
+                    <div class="new-toast-title">\${title}</div>
+                    <div class="new-toast-message">\${message}</div>
                 </div>
                 <button class="new-toast-close" onclick="this.parentElement.remove()">
                     <i class="fas fa-times"></i>

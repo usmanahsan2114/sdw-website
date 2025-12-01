@@ -43,6 +43,7 @@
                 <li><a href="<?php echo $basePath; ?>about/">About Us</a></li>
                 <li><a href="<?php echo $basePath; ?>blogs/">Blogs</a></li>
                 <li><a href="<?php echo $basePath; ?>contact/">Contact Us</a></li>
+                <li><a href="<?php echo $basePath; ?>events/">Events</a></li>
               </ul>
             </div>
           </div>

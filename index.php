@@ -640,7 +640,7 @@ include 'includes/header.php';
 
 
 <!-- GT About Section Start -->
-<section class="gt-about-section-2 section-bg-2 fix section-padding">
+<section class="gt-about-section-2 section-bg-2 fix">
   <div class="gt-about-shape">
     <img src="assets/img/home-2/about/about-shape.png" alt="Decorative about shape" loading="lazy" />
   </div>
@@ -1092,7 +1092,7 @@ include 'includes/header.php';
 </section>
 
 <!-- Previous Event: Dubai Air Show 2025 - Compact Section Start -->
-<section class="previous-event-compact" style="background-color: #f8f9fa;">
+<section class="previous-event-compact">
   <div class="container">
     <div class="section-header text-center mb-4">
       <h6 class="section-subtitle wow fadeInUp">

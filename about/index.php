@@ -3,332 +3,333 @@ $basePath = '../';
 $pageTitle = 'About FSDC | Aircraft Simulation Experts';
 include '../includes/header.php';
 ?>
-    <!-- GT Search Start -->
-    <section class="gt-hero-section gt-hero-2 fix bg-cover"
-      style="background-image: url('../assets/img/home/hero-bg.webp')">
-      <div class="gt-line-shape">
-        <img src="../assets/img/home-2/hero/line-shape.png" alt="Decorative line shape" />
-      </div>
-      <div class="container">
-        <div class="row g-4">
-          <div class="col-lg-6 order-2 order-xxl-1 wow fadeInUp" data-wow-delay=".3s">
-            <div class="gt-hero-image">
-              <img src="../assets/img/home/hero-01.webp" alt="FSDC Hero Image" />
-              <div class="gt-vector-shape">
-                <img src="../assets/img/home/vector-shape.webp" alt="Decorative vector shape" />
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-6 order-1 order-xxl-2">
-            <div class="gt-hero-content">
-              <h6 class="wow fadeInUp">FSDC</h6>
-              <h1 class="wow fadeInUp" data-wow-delay=".3s">
-                <span>FSDC</span> Pakistan Where Excellence <span>Takes Flight</span>
-              </h1>
-              <p class="wow fadeInUp" data-wow-delay=".5s">
-                State‑of‑the‑art full-flight simulators, mixed-reality systems & custom solutions for fixed- and
-                rotary-wing aircrafts
-              </p>
-              <div class="gt-hero-button wow fadeInUp" data-wow-delay=".7s">
-                <a href="../services/" class="gt-theme-btn">
-                  <span class="gt-icon-btn"><i class="icon-icon-1"></i></span>
-                  <span class="gt-text-btn">
-                    <span class="gt-text-2">VIEW MORE PRODUCTS</span>
-                  </span>
-                </a>
-                <span class="button-text">
-                  <a href="https://www.youtube.com/watch?v=u1283PWfWx8" class="video-btn video-popup">
-                    <i class="fa-solid fa-play"></i>
-                  </a>
-                  <span class="ms-4 d-line">Play Video</span>
-                </span>
-              </div>
-            </div>
+<!-- GT Search Start -->
+<section class="gt-hero-section gt-hero-2 fix bg-cover"
+  style="background-image: url('../assets/img/home/hero-bg.webp')">
+  <div class="gt-line-shape">
+    <img src="../assets/img/home-2/hero/line-shape.png" alt="Decorative line shape" />
+  </div>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-6 order-2 order-xxl-1 wow fadeInUp" data-wow-delay=".3s">
+        <div class="gt-hero-image">
+          <img src="../assets/img/home/hero-01.webp" alt="FSDC Hero Image" />
+          <div class="gt-vector-shape">
+            <img src="../assets/img/home/vector-shape.webp" alt="Decorative vector shape" />
           </div>
         </div>
       </div>
-      <div class="section-animation-shape1-1 animation-infinite-test gt-line-shape-animation animation-infinite" style="
+      <div class="col-lg-6 order-1 order-xxl-2">
+        <div class="gt-hero-content">
+          <h6 class="wow fadeInUp">FSDC</h6>
+          <h1 class="wow fadeInUp" data-wow-delay=".3s">
+            <span>FSDC</span> Pakistan Where Excellence <span>Takes Flight</span>
+          </h1>
+          <p class="wow fadeInUp" data-wow-delay=".5s">
+            State‑of‑the‑art full-flight simulators, mixed-reality systems & custom solutions for fixed- and
+            rotary-wing aircrafts
+          </p>
+          <div class="gt-hero-button wow fadeInUp" data-wow-delay=".7s">
+            <a href="../services/" class="gt-theme-btn">
+              <span class="gt-icon-btn"><i class="icon-icon-1"></i></span>
+              <span class="gt-text-btn">
+                <span class="gt-text-2">VIEW MORE PRODUCTS</span>
+              </span>
+            </a>
+            <span class="button-text">
+              <a href="https://www.youtube.com/watch?v=u1283PWfWx8" class="video-btn video-popup">
+                <i class="fa-solid fa-play"></i>
+              </a>
+              <span class="ms-4 d-line">Play Video</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="section-animation-shape1-1 animation-infinite-test gt-line-shape-animation animation-infinite" style="
             background-image: url('../assets/img/home/line-shape-2.webp');
           "></div>
-    </section>
+</section>
 
 
-    <!-- GT About Section Start -->
-    <section class="gt-about-section-4 section-padding section-bg fix">
-      <div class="gt-left-shape">
-        <img src="../assets/img/home-5/about/left-shape.png" alt="Decorative left shape" loading="lazy" />
-      </div>
-      <div class="gt-right-top-shape">
-        <img src="../assets/img/home-5/about/top-right-shape.png" alt="Decorative top right shape" loading="lazy" />
-      </div>
-      <div class="gt-right-shape">
-        <img src="../assets/img/home-5/about/right-shape.png" alt="Decorative right shape" loading="lazy" />
-      </div>
-      <div class="container">
-        <div class="gt-about-wrapper-5">
-          <div class="row g-4 align-items-center">
-            <div class="col-lg-6">
-              <div class="gt-about-image">
-                <img src="../assets/img/about/about1.webp" alt="About FSDC 1" class="wow img-custom-anim-left" loading="lazy" />
-                <div class="gt-about-image-2 wow img-custom-anim-right">
-                  <img src="../assets/img/about/about2.webp" alt="About FSDC 2" loading="lazy" />
-                </div>
-                <h4 class="text">
-                  Since <b>2014</b>... Delivering Services.
-                </h4>
-                <div class="counter-box">
-                  <h2>
-                    <span class="gt-count">100</span> %
-                    <span class="gt-text-2"> Satisfaction</span>
-                  </h2>
-                </div>
-              </div>
+<!-- GT About Section Start -->
+<section class="gt-about-section-4 section-padding section-bg fix">
+  <div class="gt-left-shape">
+    <img src="../assets/img/home-5/about/left-shape.png" alt="Decorative left shape" loading="lazy" />
+  </div>
+  <div class="gt-right-top-shape">
+    <img src="../assets/img/home-5/about/top-right-shape.png" alt="Decorative top right shape" loading="lazy" />
+  </div>
+  <div class="gt-right-shape">
+    <img src="../assets/img/home-5/about/right-shape.png" alt="Decorative right shape" loading="lazy" />
+  </div>
+  <div class="container">
+    <div class="gt-about-wrapper-5">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="gt-about-image">
+            <img src="../assets/img/about/about1.webp" alt="About FSDC 1" class="wow img-custom-anim-left"
+              loading="lazy" />
+            <div class="gt-about-image-2 wow img-custom-anim-right">
+              <img src="../assets/img/about/about2.webp" alt="About FSDC 2" loading="lazy" />
             </div>
-            <div class="col-lg-6">
-              <div class="gt-about-content">
-                <div class="gt-section-title mb-0">
-                  <h6 class="wow fadeInUp gt-style-4">
-                    <img src="../assets/img/icon/icon-25.svg" alt="Decorative icon" loading="lazy" />About
-                    FSDC<img src="../assets/img/icon/icon-25.svg" alt="Decorative icon" loading="lazy" />
-                  </h6>
-                  <h2 class="wow splt-txt" data-splitting>
-                    INNOVATION BEYOND HORIZON
-                  </h2>
-                </div>
-                <p class="gt-about-text wow fadeInUp" data-wow-delay=".5s">
-                  At FSDC Pakistan, we transform aviation training by bringing
-                  “the skies to your fingertips.” Our state-of-the-art Full
-                  Flight Simulators (FFS) deliver immersive, high‑fidelity
-                  pilot training experiences that mirror real-world flight
-                  conditions reliably, efficiently, and consistently.
-                </p>
-                <div class="gt-list-area wow fadeInUp" data-wow-delay=".3s">
-                  <ul>
-                    <li>
-                      <div class="gt-icon">
-                        <i class="icon-icon-1"></i>
-                      </div>
-                      <div class="gt-content">
-                        <h4>Top-tier technology</h4>
-                        <span>
-                          Cutting-edge simulators built to meet global
-                          aviation standards.</span>
-                      </div>
-                    </li>
-                    <li>
-                      <div class="gt-icon">
-                        <i class="icon-icon-4"></i>
-                      </div>
-                      <div class="gt-content">
-                        <h4>Reliable performance</h4>
-                        <span>Engineered for high availability and operational
-                          continuity.</span>
-                      </div>
-                    </li>
-                    <li>
-                      <div class="gt-icon">
-                        <i class="icon-icon-4"></i>
-                      </div>
-                      <div class="gt-content">
-                        <h4>Cost-effective</h4>
-                        <span>
-                          Designed with digital, electric motion systems for
-                          optimized energy use and lower OPEX.</span>
-                      </div>
-                    </li>
-                  </ul>
-                  <div class="gt-video-bg" style="background-color: rgba(0, 0, 0, 0.5);">
-                    <img src="../assets/img/about/about3.webp" alt="About FSDC Video Thumbnail" loading="lazy" />
-                    <div class="gt-video">
-                      <a href="https://www.youtube.com/watch?v=u1283PWfWx8" class="video-btn video-popup">
-                        PLAY
-                      </a>
-                      <h3>Watch the Video</h3>
-                    </div>
+            <h4 class="text">
+              Since <b>2014</b>... Delivering Services.
+            </h4>
+            <div class="counter-box">
+              <h2>
+                <span class="gt-count">100</span> %
+                <span class="gt-text-2"> Satisfaction</span>
+              </h2>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="gt-about-content">
+            <div class="gt-section-title mb-0">
+              <h6 class="wow fadeInUp gt-style-4">
+                <img src="../assets/img/icon/icon-25.svg" alt="Decorative icon" loading="lazy" />About
+                FSDC<img src="../assets/img/icon/icon-25.svg" alt="Decorative icon" loading="lazy" />
+              </h6>
+              <h2 class="wow splt-txt" data-splitting>
+                INNOVATION BEYOND HORIZON
+              </h2>
+            </div>
+            <p class="gt-about-text wow fadeInUp" data-wow-delay=".5s">
+              At FSDC Pakistan, we transform aviation training by bringing
+              “the skies to your fingertips.” Our state-of-the-art Full
+              Flight Simulators (FFS) deliver immersive, high‑fidelity
+              pilot training experiences that mirror real-world flight
+              conditions reliably, efficiently, and consistently.
+            </p>
+            <div class="gt-list-area wow fadeInUp" data-wow-delay=".3s">
+              <ul>
+                <li>
+                  <div class="gt-icon">
+                    <i class="icon-icon-1"></i>
                   </div>
-                </div>
-                <div class="gt-about-button wow fadeInUp" data-wow-delay=".5s">
-                  <a href="../services/" class="gt-theme-btn style-2">
-                    <span class="gt-icon-btn"><i class="icon-icon-1"></i></span>
-                    <span class="gt-text-btn">
-                      <span class="gt-text-2">EXPLORE PRODUCTS</span>
-                    </span>
+                  <div class="gt-content">
+                    <h4>Top-tier technology</h4>
+                    <span>
+                      Cutting-edge simulators built to meet global
+                      aviation standards.</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="gt-icon">
+                    <i class="icon-icon-4"></i>
+                  </div>
+                  <div class="gt-content">
+                    <h4>Reliable performance</h4>
+                    <span>Engineered for high availability and operational
+                      continuity.</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="gt-icon">
+                    <i class="icon-icon-4"></i>
+                  </div>
+                  <div class="gt-content">
+                    <h4>Cost-effective</h4>
+                    <span>
+                      Designed with digital, electric motion systems for
+                      optimized energy use and lower OPEX.</span>
+                  </div>
+                </li>
+              </ul>
+              <div class="gt-video-bg" style="background-color: rgba(0, 0, 0, 0.5);">
+                <img src="../assets/img/about/about3.webp" alt="About FSDC Video Thumbnail" loading="lazy" />
+                <div class="gt-video">
+                  <a href="https://www.youtube.com/watch?v=u1283PWfWx8" class="video-btn video-popup">
+                    PLAY
                   </a>
+                  <h3>Watch the Video</h3>
+                </div>
+              </div>
+            </div>
+            <div class="gt-about-button wow fadeInUp" data-wow-delay=".5s">
+              <a href="../services/" class="gt-theme-btn style-2">
+                <span class="gt-icon-btn"><i class="icon-icon-1"></i></span>
+                <span class="gt-text-btn">
+                  <span class="gt-text-2">EXPLORE PRODUCTS</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GT about-box Section Start -->
+<section class="gt-about-box-section section-padding pt-0 fix no-mobile-display" style="margin-top: 20px">
+  <div class="container">
+    <div class="swiper box-slider">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="box-wrapper-first">
+            <div class="row g-4 justify-content-between">
+              <div class="col-xl-4">
+                <div class="gt-main-box">
+                  <div class="gt-about-box-item">
+                    <div class="gt-box-content">
+                      <h3>
+                        <a href="../services/">Student Project Initiation</a>
+                      </h3>
+                      <p>
+                        The simulator journey began as a student project. A proof of concept was successfully
+                        developed and validated, laying the foundation for future advancements.
+                      </p>
+                      <span class="date-box">
+                        2014 - 2015
+                      </span>
+                    </div>
+                  </div>
+                  <h6 class="number">01</h6>
+                </div>
+              </div>
+              <div class="col-xl-4">
+                <div class="gt-main-box">
+                  <div class="gt-about-box-item">
+                    <div class="gt-box-content">
+                      <h3>
+                        <a href="../services/">Acceptance by Top Aviation</a>
+                      </h3>
+                      <p>
+                        The simulator system was formally reviewed and accepted by Ministry Of Defence,
+                        demonstrating
+                        its operational readiness and reliability.
+                      </p>
+                      <span class="date-box">
+                        2019
+                      </span>
+                    </div>
+                  </div>
+                  <h6 class="number">03</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="margin-right-style">
+
+            <div class="gt-main-box style-2">
+              <h6 class="number style-2">02</h6>
+              <div class="gt-about-box-item style-2 mb-0">
+                <div class="gt-box-content">
+                  <h3>
+                    <a href="../services/">MI-17 Simulator Development
+                    </a>
+                  </h3>
+                  <p>
+                    A major milestone was achieved with the creation of a full-motion MI-17 helicopter simulator,
+                    marking a transition from concept to real-world application.
+                  </p>
+                  <span class="date-box">
+                    2016
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="box-wrapper-first">
+            <div class="row g-4 justify-content-between">
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="gt-main-box">
+                  <div class="gt-about-box-item">
+                    <div class="gt-box-content">
+                      <h3>
+                        <a href="../services/">Simulator Training Institute Launched</a>
+                      </h3>
+                      <p>
+                        The Ministry Of Defence Institute of Simulator Training (PAIST) was launched to provide
+                        structured, in-house training using indigenous simulation technology.
+
+
+                      </p>
+                      <span class="date-box">
+                        2022
+                      </span>
+                    </div>
+                  </div>
+                  <h6 class="number">05</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="margin-right-style">
+            <div class="gt-main-box style-2">
+              <h6 class="number style-2">04</h6>
+              <div class="gt-about-box-item style-2 mb-0">
+                <div class="gt-box-content">
+                  <h3>
+                    <a href="../services/">Development Center Established
+                    </a>
+                  </h3>
+                  <p>
+                    A dedicated Flight Simulator Development Center was established. Ministry Of Defence placed an
+                    order for 5 simulators, validating the project's scalability.
+                  </p>
+                  <span class="date-box">
+                    2020
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="gt-main-box style-2">
+              <h6 class="number style-2">06</h6>
+              <div class="gt-about-box-item style-2 mb-0">
+                <div class="gt-box-content">
+                  <h3>
+                    <a href="../services/">Future Awaits
+                    </a>
+                  </h3>
+                  <p>
+                    With solid foundations laid in innovation, development, and training, the program is now poised
+                    for expansion into advanced simulation technologies, export potential, and broader defense
+                    applications ushering in a new era for indigenous aerospace solutions.
+                  </p>
+                  <span class="date-box">
+                    Beyond 2022
+                  </span>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
+<style>
+  .gt-about-box-item {
+    border-radius: 20px;
+    background-color: #081a2b !important;
+  }
 
-    <!-- GT about-box Section Start -->
-    <section class="gt-about-box-section section-padding pt-0 fix no-mobile-display" style="margin-top: 20px">
-      <div class="container">
-        <div class="swiper box-slider">
-          <div class="swiper-wrapper">
-            <div class="swiper-slide">
-              <div class="box-wrapper-first">
-                <div class="row g-4 justify-content-between">
-                  <div class="col-xl-4">
-                    <div class="gt-main-box">
-                      <div class="gt-about-box-item">
-                        <div class="gt-box-content">
-                          <h3>
-                            <a href="../services/">Student Project Initiation</a>
-                          </h3>
-                          <p>
-                            The simulator journey began as a student project. A proof of concept was successfully
-                            developed and validated, laying the foundation for future advancements.
-                          </p>
-                          <span class="date-box">
-                            2014 - 2015
-                          </span>
-                        </div>
-                      </div>
-                      <h6 class="number">01</h6>
-                    </div>
-                  </div>
-                  <div class="col-xl-4">
-                    <div class="gt-main-box">
-                      <div class="gt-about-box-item">
-                        <div class="gt-box-content">
-                          <h3>
-                            <a href="../services/">Acceptance by Top Aviation</a>
-                          </h3>
-                          <p>
-                            The simulator system was formally reviewed and accepted by Ministry Of Defence,
-                            demonstrating
-                            its operational readiness and reliability.
-                          </p>
-                          <span class="date-box">
-                            2019
-                          </span>
-                        </div>
-                      </div>
-                      <h6 class="number">03</h6>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="margin-right-style">
+  .gt-about-box-item a,
+  .gt-about-box-item p,
+  .gt-about-box-item span {
+    color: #ffffff !important;
+  }
 
-                <div class="gt-main-box style-2">
-                  <h6 class="number style-2">02</h6>
-                  <div class="gt-about-box-item style-2 mb-0">
-                    <div class="gt-box-content">
-                      <h3>
-                        <a href="../services/">MI-17 Simulator Development
-                        </a>
-                      </h3>
-                      <p>
-                        A major milestone was achieved with the creation of a full-motion MI-17 helicopter simulator,
-                        marking a transition from concept to real-world application.
-                      </p>
-                      <span class="date-box">
-                        2016
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="swiper-slide">
-              <div class="box-wrapper-first">
-                <div class="row g-4 justify-content-between">
-                  <div class="col-xl-4 col-lg-6 col-md-6">
-                    <div class="gt-main-box">
-                      <div class="gt-about-box-item">
-                        <div class="gt-box-content">
-                          <h3>
-                            <a href="../services/">Simulator Training Institute Launched</a>
-                          </h3>
-                          <p>
-                            The Ministry Of Defence Institute of Simulator Training (PAIST) was launched to provide
-                            structured, in-house training using indigenous simulation technology.
+  .gt-about-box-item a {
+    color: #18bed2 !important;
+  }
 
+  @media (max-width: 768px) {
+    .no-mobile-display {
+      display: none;
+    }
+  }
+</style>
+</section>
 
-                          </p>
-                          <span class="date-box">
-                            2022
-                          </span>
-                        </div>
-                      </div>
-                      <h6 class="number">05</h6>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="margin-right-style">
-                <div class="gt-main-box style-2">
-                  <h6 class="number style-2">04</h6>
-                  <div class="gt-about-box-item style-2 mb-0">
-                    <div class="gt-box-content">
-                      <h3>
-                        <a href="../services/">Development Center Established
-                        </a>
-                      </h3>
-                      <p>
-                        A dedicated Flight Simulator Development Center was established. Ministry Of Defence placed an
-                        order for 5 simulators, validating the project's scalability.
-                      </p>
-                      <span class="date-box">
-                        2020
-                      </span>
-                    </div>
-                  </div>
-                </div>
-                <div class="gt-main-box style-2">
-                  <h6 class="number style-2">06</h6>
-                  <div class="gt-about-box-item style-2 mb-0">
-                    <div class="gt-box-content">
-                      <h3>
-                        <a href="../services/">Future Awaits
-                        </a>
-                      </h3>
-                      <p>
-                        With solid foundations laid in innovation, development, and training, the program is now poised
-                        for expansion into advanced simulation technologies, export potential, and broader defense
-                        applications ushering in a new era for indigenous aerospace solutions.
-                      </p>
-                      <span class="date-box">
-                        Beyond 2022
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <style>
-      .gt-about-box-item {
-        border-radius: 20px;
-        background-color: #081a2b !important;
-      }
-
-      .gt-about-box-item a,
-      .gt-about-box-item p,
-      .gt-about-box-item span {
-        color: #ffffff !important;
-      }
-
-      .gt-about-box-item a {
-        color: #18bed2 !important;
-      }
-
-      @media (max-width: 768px) {
-        .no-mobile-display {
-          display: none;
-        }
-      }
-    </style>
-    </section>
-
-    <!-- New Our Journey Section Start (COMMENTED OUT) -->
-    <!--
+<!-- New Our Journey Section Start (COMMENTED OUT) -->
+<!--
     <section class="new-journey-section section-padding">
       <div class="container">
         <div class="new-journey-header text-center mb-5">
@@ -1310,557 +1311,620 @@ include '../includes/header.php';
      New Our Journey Section End -->
 
 
-    <section id="animated-feature" class="gt-feature-section-3 section-padding pt-0">
-      <!-- Particle overlay -->
-      <div id="particles-js" class="particles-overlay"></div>
+<section id="animated-feature" class="gt-feature-section-3 section-padding pt-0">
+  <!-- Particle overlay -->
+  <div id="particles-js" class="particles-overlay"></div>
 
-      <div class="gt-left-shape"></div>
-      <div class="gt-right-shape"></div>
+  <div class="gt-left-shape"></div>
+  <div class="gt-right-shape"></div>
 
-      <div class="container">
-        <div class="row g-4" style="perspective:1000px;">
+  <div class="container">
+    <div class="row g-4" style="perspective:1000px;">
 
-          <!-- Vision -->
-          <div class="col-xl-4 col-lg-6 col-md-6" data-aos="zoom-in-up" data-aos-delay="200">
-            <div class="gt-feature-item-3">
-              <div class="gt-icon-item">
-                <div class="icon"><i class="icon-icon-14"></i></div>
-                <h3>Vision</h3>
-              </div>
-              <p>
-                To become the global leader in flight simulation technology,
-                pushing the limits of innovation and realism for training.
-                Empowering pilots through groundbreaking, reliable simulation
-                solutions.
-              </p>
-            </div>
+      <!-- Vision -->
+      <div class="col-xl-4 col-lg-6 col-md-6" data-aos="zoom-in-up" data-aos-delay="200">
+        <div class="gt-feature-item-3">
+          <div class="gt-icon-item">
+            <div class="icon"><i class="icon-icon-14"></i></div>
+            <h3>Vision</h3>
           </div>
-
-          <!-- Mission -->
-          <div class="col-xl-4 col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="400">
-            <div class="gt-feature-item-3">
-              <div class="gt-icon-item">
-                <div class="icon"><i class="icon-icon-15"></i></div>
-                <h3>Mission</h3>
-              </div>
-              <p>
-                To provide advanced flight training solutions that elevate
-                pilot skills, enhance aviation safety, and reduce training
-                costs empowering professionals through precision and
-                innovation.
-              </p>
-            </div>
-          </div>
-
-          <!-- Legacy -->
-          <div class="col-xl-4 col-lg-6 col-md-6" data-aos="zoom-in-up" data-aos-delay="600">
-            <div class="gt-feature-item-3">
-              <div class="gt-icon-item">
-                <div class="icon"><i class="icon-icon-16"></i></div>
-                <h3>Legacy</h3>
-              </div>
-              <p>
-                Our brand is built on a legacy defined by cutting-edge
-                innovation, unwavering quality, and enduring partnerships. We
-                do more than simulate flight we redefine what's possible in
-                training.
-              </p>
-            </div>
-          </div>
-
+          <p>
+            To become the global leader in flight simulation technology,
+            pushing the limits of innovation and realism for training.
+            Empowering pilots through groundbreaking, reliable simulation
+            solutions.
+          </p>
         </div>
       </div>
-    </section>
 
-    <style>
-      :root {
-        --primary: #18bed2;
-        --secondary: #081a2b;
-        --light-bg: #ffffff;
-        --dark-text: #081a2b;
-      }
-
-      /* Section with animated gradient + particles */
-      #animated-feature.gt-feature-section-3 {
-        position: relative;
-        overflow: hidden;
-        padding: 100px 0;
-        background: linear-gradient(135deg, var(--primary), var(--secondary));
-        background-size: 400% 400%;
-        animation: gradientBG 20s ease infinite;
-      }
-
-      @keyframes gradientBG {
-        0% {
-          background-position: 0% 50%;
-        }
-
-        50% {
-          background-position: 100% 50%;
-        }
-
-        100% {
-          background-position: 0% 50%;
-        }
-      }
-
-      /* Particle overlay fills entire section */
-      .particles-overlay {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        z-index: 1;
-        pointer-events: none;
-      }
-
-      /* Floating shapes with gentle rotate */
-      .gt-left-shape,
-      .gt-right-shape {
-        position: absolute;
-        width: 300px;
-        height: 300px;
-        opacity: 0.3;
-        background-size: contain;
-        background-repeat: no-repeat;
-        animation: float 6s ease-in-out infinite alternate;
-        z-index: 2;
-      }
-
-      @keyframes float {
-        from {
-          transform: translateY(0) rotate(0deg);
-        }
-
-        to {
-          transform: translateY(30px) rotate(15deg);
-        }
-      }
-
-      /* Feature cards */
-      .gt-feature-item-3 {
-        position: relative;
-        z-index: 3;
-        background: var(--light-bg);
-        color: var(--dark-text);
-        border-radius: 12px;
-        padding: 30px;
-        text-align: center;
-        transition: box-shadow 0.3s ease;
-        transform-style: preserve-3d;
-      }
-
-      .gt-feature-item-3:hover {
-        box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
-      }
-
-      /* Icon with hover pulse */
-      .gt-icon-item .icon {
-        width: 80px;
-        height: 80px;
-        margin: 0 auto 15px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 36px;
-        color: var(--primary);
-        background: rgba(24, 190, 210, 0.1);
-        border-radius: 50%;
-        transition: transform 0.3s ease;
-      }
-
-      .gt-feature-item-3:hover .gt-icon-item .icon {
-        transform: scale(1.3) rotate(20deg);
-      }
-
-      .gt-feature-item-3 h3 {
-        font-size: 1.5rem;
-        margin-bottom: 0.75rem;
-        color: var(--secondary);
-      }
-
-      .gt-feature-item-3 p {
-        font-size: 1rem;
-        line-height: 1.6;
-        margin: 0;
-      }
-
-      @media (max-width: 768px) {
-        #animated-feature.gt-feature-section-3 {
-          padding: 60px 0;
-        }
-
-        .gt-left-shape,
-        .gt-right-shape {
-          display: none;
-        }
-      }
-    </style>
-
-    <!-- AOS, Particles.js & VanillaTilt -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.7.2/dist/vanilla-tilt.min.js"></script>
-
-    <script>
-      document.addEventListener('DOMContentLoaded', function () {
-        // AOS init
-        AOS.init({
-          offset: 120,
-          duration: 800,
-          easing: 'ease-in-out',
-          once: true
-        });
-
-        // VanillaTilt for 3D hover tilt + glare
-        VanillaTilt.init(document.querySelectorAll(".gt-feature-item-3"), {
-          max: 15,
-          speed: 400,
-          glare: true,
-          "max-glare": 0.2,
-          scale: 1.05
-        });
-
-        // Particles.js background animation
-        particlesJS('particles-js', {
-          "particles": {
-            "number": { "value": 50, "density": { "enable": true, "value_area": 800 } },
-            "color": { "value": "#ffffff" },
-            "shape": {
-              "type": "circle",
-              "stroke": { "width": 0, "color": "#000000" }
-            },
-            "opacity": {
-              "value": 0.1,
-              "random": true,
-              "anim": { "enable": false }
-            },
-            "size": {
-              "value": 3,
-              "random": true,
-              "anim": { "enable": false }
-            },
-            "move": {
-              "enable": true,
-              "speed": 1,
-              "direction": "none",
-              "random": false,
-              "straight": false,
-              "out_mode": "out",
-              "bounce": false
-            }
-          },
-          "interactivity": {
-            "detect_on": "canvas",
-            "events": {
-              "onhover": { "enable": true, "mode": "repulse" },
-              "onclick": { "enable": true, "mode": "push" },
-              "resize": true
-            },
-            "modes": {
-              "repulse": { "distance": 100 },
-              "push": { "particles_nb": 4 }
-            }
-          },
-          "retina_detect": true
-        });
-      });
-    </script>
-
-
-    <!-- GT Team Section Start -->
-    <section class="gt-team-section-2 fix section-padding fix section-bg">
-      <div class="container">
-        <h2 class="gt-sub-title"> FSDC FSDC FSDC </h2>
-        <div class="gt-section-title text-center">
-          <h2 class="wow splt-txt" data-splitting>EXTENDED REALITY PRODUCTS</h2>
+      <!-- Mission -->
+      <div class="col-xl-4 col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="400">
+        <div class="gt-feature-item-3">
+          <div class="gt-icon-item">
+            <div class="icon"><i class="icon-icon-15"></i></div>
+            <h3>Mission</h3>
+          </div>
+          <p>
+            To provide advanced flight training solutions that elevate
+            pilot skills, enhance aviation safety, and reduce training
+            costs empowering professionals through precision and
+            innovation.
+          </p>
         </div>
-        <div class="gt-team-wrapper">
+      </div>
+
+      <!-- Legacy -->
+      <div class="col-xl-4 col-lg-6 col-md-6" data-aos="zoom-in-up" data-aos-delay="600">
+        <div class="gt-feature-item-3">
+          <div class="gt-icon-item">
+            <div class="icon"><i class="icon-icon-16"></i></div>
+            <h3>Legacy</h3>
+          </div>
+          <p>
+            Our brand is built on a legacy defined by cutting-edge
+            innovation, unwavering quality, and enduring partnerships. We
+            do more than simulate flight we redefine what's possible in
+            training.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+  :root {
+    --primary: #18bed2;
+    --secondary: #081a2b;
+    --light-bg: #ffffff;
+    --dark-text: #081a2b;
+  }
+
+  /* Section with animated gradient + particles */
+  #animated-feature.gt-feature-section-3 {
+    position: relative;
+    overflow: hidden;
+    padding: 100px 0;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    background-size: 400% 400%;
+    animation: gradientBG 20s ease infinite;
+  }
+
+  @keyframes gradientBG {
+    0% {
+      background-position: 0% 50%;
+    }
+
+    50% {
+      background-position: 100% 50%;
+    }
+
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+
+  /* Particle overlay fills entire section */
+  .particles-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  /* Floating shapes with gentle rotate */
+  .gt-left-shape,
+  .gt-right-shape {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    opacity: 0.3;
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation: float 6s ease-in-out infinite alternate;
+    z-index: 2;
+  }
+
+  @keyframes float {
+    from {
+      transform: translateY(0) rotate(0deg);
+    }
+
+    to {
+      transform: translateY(30px) rotate(15deg);
+    }
+  }
+
+  /* Feature cards */
+  .gt-feature-item-3 {
+    position: relative;
+    z-index: 3;
+    background: var(--light-bg);
+    color: var(--dark-text);
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    transition: box-shadow 0.3s ease;
+    transform-style: preserve-3d;
+  }
+
+  .gt-feature-item-3:hover {
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+  }
+
+  /* Icon with hover pulse */
+  .gt-icon-item .icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    color: var(--primary);
+    background: rgba(24, 190, 210, 0.1);
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+  }
+
+  .gt-feature-item-3:hover .gt-icon-item .icon {
+    transform: scale(1.3) rotate(20deg);
+  }
+
+  .gt-feature-item-3 h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+    color: var(--secondary);
+  }
+
+  .gt-feature-item-3 p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  @media (max-width: 768px) {
+    #animated-feature.gt-feature-section-3 {
+      padding: 60px 0;
+    }
+
+    .gt-left-shape,
+    .gt-right-shape {
+      display: none;
+    }
+  }
+</style>
+
+<!-- AOS, Particles.js & VanillaTilt -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.7.2/dist/vanilla-tilt.min.js"></script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    // AOS init
+    AOS.init({
+      offset: 120,
+      duration: 800,
+      easing: 'ease-in-out',
+      once: true
+    });
+
+    // VanillaTilt for 3D hover tilt + glare
+    VanillaTilt.init(document.querySelectorAll(".gt-feature-item-3"), {
+      max: 15,
+      speed: 400,
+      glare: true,
+      "max-glare": 0.2,
+      scale: 1.05
+    });
+
+    // Particles.js background animation
+    particlesJS('particles-js', {
+      "particles": {
+        "number": { "value": 50, "density": { "enable": true, "value_area": 800 } },
+        "color": { "value": "#ffffff" },
+        "shape": {
+          "type": "circle",
+          "stroke": { "width": 0, "color": "#000000" }
+        },
+        "opacity": {
+          "value": 0.1,
+          "random": true,
+          "anim": { "enable": false }
+        },
+        "size": {
+          "value": 3,
+          "random": true,
+          "anim": { "enable": false }
+        },
+        "move": {
+          "enable": true,
+          "speed": 1,
+          "direction": "none",
+          "random": false,
+          "straight": false,
+          "out_mode": "out",
+          "bounce": false
+        }
+      },
+      "interactivity": {
+        "detect_on": "canvas",
+        "events": {
+          "onhover": { "enable": true, "mode": "repulse" },
+          "onclick": { "enable": true, "mode": "push" },
+          "resize": true
+        },
+        "modes": {
+          "repulse": { "distance": 100 },
+          "push": { "particles_nb": 4 }
+        }
+      },
+      "retina_detect": true
+    });
+  });
+</script>
+
+
+<!-- GT Team Section Start -->
+<section class="gt-team-section-2 fix section-padding fix section-bg">
+  <div class="container">
+    <h2 class="gt-sub-title"> FSDC FSDC FSDC </h2>
+    <div class="gt-section-title text-center">
+      <h2 class="wow splt-txt" data-splitting>EXTENDED REALITY PRODUCTS</h2>
+    </div>
+    <div class="gt-team-wrapper">
+      <div class="row">
+        <div class="col-xl-3 col-lg-4">
+          <div class="gt-team-left-items">
+            <div class="gt-content-box wow fadeInUp" data-wow-delay=".3s">
+              <h3><a href="../services/rotary‑wing/">Aero Fusion</a></h3>
+            </div>
+            <div class="gt-content-box wow fadeInUp" data-wow-delay=".5s">
+              <h3><a href="../services/fixed‑wing/">Aero Mixed</a></h3>
+            </div>
+            <div class="gt-content-box wow fadeInUp" data-wow-delay=".3s">
+              <h3><a href="../services/aero‑mixed/">Aero Flex VR</a></h3>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-9 col-lg-8">
           <div class="row">
-            <div class="col-xl-3 col-lg-4">
-              <div class="gt-team-left-items">
-                <div class="gt-content-box wow fadeInUp" data-wow-delay=".3s">
-                  <h3><a href="../services/rotary‑wing/">Aero Fusion</a></h3>
-                </div>
-                <div class="gt-content-box wow fadeInUp" data-wow-delay=".5s">
-                  <h3><a href="../services/fixed‑wing/">Aero Mixed</a></h3>
-                </div>
-                <div class="gt-content-box wow fadeInUp" data-wow-delay=".3s">
-                  <h3><a href="../services/aero‑mixed/">Aero Flex VR</a></h3>
+            <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+              <div class="gt-team-box-items">
+                <img src="../assets/img/about/product1.webp" alt="Aero Fusion Product" loading="lazy" />
+                <div class="gt-social-icon d-flex align-items-center">
+                  <a href="../services/mixed‑reality‑vr‑xr‑simulators/"><i class="icon-icon-1a"></i></a>
                 </div>
               </div>
             </div>
-            <div class="col-xl-9 col-lg-8">
-              <div class="row">
-                <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".3s">
-                  <div class="gt-team-box-items">
-                    <img src="../assets/img/about/product1.webp" alt="Aero Fusion Product" loading="lazy" />
-                    <div class="gt-social-icon d-flex align-items-center">
-                      <a href="../services/mixed‑reality‑vr‑xr‑simulators/"><i class="icon-icon-1a"></i></a>
-                    </div>
-                  </div>
+            <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+              <div class="gt-team-box-items">
+                <img src="../assets/img/about/product2.webp" alt="Aero Mixed Product" loading="lazy" />
+                <div class="gt-social-icon d-flex align-items-center">
+                  <a href="../services/mixed‑reality‑vr‑xr‑simulators/"><i class="icon-icon-1a"></i></a>
                 </div>
-                <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
-                  <div class="gt-team-box-items">
-                    <img src="../assets/img/about/product2.webp" alt="Aero Mixed Product" loading="lazy" />
-                    <div class="gt-social-icon d-flex align-items-center">
-                      <a href="../services/mixed‑reality‑vr‑xr‑simulators/"><i class="icon-icon-1a"></i></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
-                  <div class="gt-team-box-items">
-                    <img src="../assets/img/about/product3.webp" alt="Aero Flex VR Product" loading="lazy" />
-                    <div class="gt-social-icon d-flex align-items-center">
-                      <a href="../services/mixed‑reality‑vr‑xr‑simulators/"><i class="icon-icon-1a"></i></a>
-                    </div>
-                  </div>
+              </div>
+            </div>
+            <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+              <div class="gt-team-box-items">
+                <img src="../assets/img/about/product3.webp" alt="Aero Flex VR Product" loading="lazy" />
+                <div class="gt-social-icon d-flex align-items-center">
+                  <a href="../services/mixed‑reality‑vr‑xr‑simulators/"><i class="icon-icon-1a"></i></a>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <section id="feature-3d-section" class="gt-feature-section-5 fix section-padding bg-cover">
-      <!-- 3D background canvas -->
-      <canvas id="bg-3d-canvas"></canvas>
+<section id="feature-3d-section" class="gt-feature-section-5 fix section-padding bg-cover">
+  <!-- 3D background canvas -->
+  <canvas id="bg-3d-canvas"></canvas>
 
-      <div class="gt-bg-shape">
-      </div>
+  <div class="gt-bg-shape">
+  </div>
 
-      <div class="container">
-        <div class="gt-feature-wrapper-5">
-          <div class="row g-4">
-            <div class=""></div>
-            <div class="">
-              <div class="gt-feature-content">
-                <div class="gt-section-title mb-0">
-                  <h6 class="text-white wow fadeInUp gt-style-4">
-                    <img src="../assets/img/icon/icon-25.svg" alt="Decorative icon" loading="lazy" />Our Expertise
-                    <img src="../assets/img/icon/icon-25.svg" alt="Decorative icon" loading="lazy" />
-                  </h6>
-                  <h2 class="text-white wow splt-txt" data-splitting>
-                    FSDC SPECIALIZES IN SIMULATOR TECHNOLOGIES
-                  </h2>
+  <div class="container">
+    <div class="gt-feature-wrapper-5">
+      <div class="row g-4">
+        <div class=""></div>
+        <div class="">
+          <div class="gt-feature-content">
+            <div class="gt-section-title mb-0">
+              <h6 class="text-white wow fadeInUp gt-style-4">
+                <img src="../assets/img/icon/icon-25.svg" alt="Decorative icon" loading="lazy" />Our Expertise
+                <img src="../assets/img/icon/icon-25.svg" alt="Decorative icon" loading="lazy" />
+              </h6>
+              <h2 class="text-white wow splt-txt" data-splitting>
+                FSDC SPECIALIZES IN SIMULATOR TECHNOLOGIES
+              </h2>
+            </div>
+            <p class="gt-text wow fadeInUp" data-wow-delay=".5s">
+              Engage with immersive, customizable flight simulation training
+              tailored for all mission profiles.
+            </p>
+            <div class="progress-wrap">
+              <div class="pro-items wow fadeInUp" data-wow-delay=".3s">
+                <div class="pro-head">
+                  <h6 class="title">Customizable Training Scenarios</h6>
+                  <span class="point"> 95% </span>
                 </div>
-                <p class="gt-text wow fadeInUp" data-wow-delay=".5s">
-                  Engage with immersive, customizable flight simulation training
-                  tailored for all mission profiles.
-                </p>
-                <div class="progress-wrap">
-                  <div class="pro-items wow fadeInUp" data-wow-delay=".3s">
-                    <div class="pro-head">
-                      <h6 class="title">Customizable Training Scenarios</h6>
-                      <span class="point"> 95% </span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-value style-one"></div>
-                    </div>
-                  </div>
-                  <div class="pro-items wow fadeInUp" data-wow-delay=".5s">
-                    <div class="pro-head">
-                      <h6 class="title">Cockpit & Hardware Replication</h6>
-                      <span class="point"> 93% </span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-value style-two"></div>
-                    </div>
-                  </div>
-                  <div class="pro-items wow fadeInUp" data-wow-delay=".7s">
-                    <div class="pro-head">
-                      <h6 class="title">Instrumentation Solutions</h6>
-                      <span class="point"> 94% </span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-value style-three"></div>
-                    </div>
-                  </div>
-                  <div class="pro-items wow fadeInUp" data-wow-delay=".9s">
-                    <div class="pro-head">
-                      <h6 class="title">Intuitive Software Solutions</h6>
-                      <span class="point"> 98% </span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-value style-four"></div>
-                    </div>
-                  </div>
+                <div class="progress">
+                  <div class="progress-value style-one"></div>
+                </div>
+              </div>
+              <div class="pro-items wow fadeInUp" data-wow-delay=".5s">
+                <div class="pro-head">
+                  <h6 class="title">Cockpit & Hardware Replication</h6>
+                  <span class="point"> 93% </span>
+                </div>
+                <div class="progress">
+                  <div class="progress-value style-two"></div>
+                </div>
+              </div>
+              <div class="pro-items wow fadeInUp" data-wow-delay=".7s">
+                <div class="pro-head">
+                  <h6 class="title">Instrumentation Solutions</h6>
+                  <span class="point"> 94% </span>
+                </div>
+                <div class="progress">
+                  <div class="progress-value style-three"></div>
+                </div>
+              </div>
+              <div class="pro-items wow fadeInUp" data-wow-delay=".9s">
+                <div class="pro-head">
+                  <h6 class="title">Intuitive Software Solutions</h6>
+                  <span class="point"> 98% </span>
+                </div>
+                <div class="progress">
+                  <div class="progress-value style-four"></div>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <style>
-      /* Section and canvas positioning */
-      #feature-3d-section {
-        position: relative;
-        background-color: #081a2b;
-        overflow: hidden;
+<style>
+  /* Section and canvas positioning */
+  #feature-3d-section {
+    position: relative;
+    background-color: #081a2b;
+    overflow: hidden;
+  }
+
+  #bg-3d-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    cursor: grab;
+  }
+
+  #bg-3d-canvas:active {
+    cursor: grabbing;
+  }
+
+  .gt-feature-wrapper-5 {
+    position: relative;
+    z-index: 2;
+  }
+
+  /* Progress bars with 3D hover effect */
+  .progress {
+    perspective: 600px;
+  }
+
+  .progress-value {
+    height: 8px;
+    border-radius: 4px;
+    transform: rotateX(15deg);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .progress-value:hover {
+    transform: rotateX(0deg) translateZ(10px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+  }
+
+  .style-one {
+    background-color: #18bed2;
+    width: 95%;
+  }
+
+  .style-two {
+    background-color: #16a5b8;
+    width: 93%;
+  }
+
+  .style-three {
+    background-color: #138ca0;
+    width: 94%;
+  }
+
+  .style-four {
+    background-color: #117484;
+    width: 98%;
+  }
+
+  /* Section title glow */
+  .gt-section-title h2 {
+    text-shadow: 0 0 8px rgba(24, 190, 210, 0.8);
+  }
+</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+  // Three.js 3D background animation - Proper Aviation Theme (Wireframe Aircraft)
+  const canvas = document.getElementById("bg-3d-canvas");
+  const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(
+    60,
+    window.innerWidth / window.innerHeight,
+    0.1,
+    1000
+  );
+  renderer.setSize(window.innerWidth, window.innerHeight);
+  camera.position.z = 50;
+  camera.position.y = 10;
+
+  // Group to hold the aircraft
+  const aircraftGroup = new THREE.Group();
+  scene.add(aircraftGroup);
+
+  // Aircraft Material
+  const planeMaterial = new THREE.MeshBasicMaterial({
+    color: 0x18bed2,
+    wireframe: true,
+    transparent: true,
+    opacity: 0.8,
+    side: THREE.DoubleSide
+  });
+
+  // 1. Fuselage
+  const fuselageGeom = new THREE.CylinderGeometry(2, 2, 20, 16);
+  fuselageGeom.rotateZ(Math.PI / 2);
+  const fuselage = new THREE.Mesh(fuselageGeom, planeMaterial);
+  aircraftGroup.add(fuselage);
+
+  // 2. Nose Cone
+  const noseGeom = new THREE.ConeGeometry(2, 5, 16);
+  noseGeom.rotateZ(-Math.PI / 2);
+  noseGeom.translate(12.5, 0, 0);
+  const nose = new THREE.Mesh(noseGeom, planeMaterial);
+  aircraftGroup.add(nose);
+
+  // 3. Tail Cone (Rear Fuselage)
+  const tailConeGeom = new THREE.CylinderGeometry(2, 0.5, 5, 16);
+  tailConeGeom.rotateZ(Math.PI / 2);
+  tailConeGeom.translate(-12.5, 0, 0);
+  const tailCone = new THREE.Mesh(tailConeGeom, planeMaterial);
+  aircraftGroup.add(tailCone);
+
+  // 4. Main Wings
+  const wingShape = new THREE.Shape();
+  wingShape.moveTo(0, 0);
+  wingShape.lineTo(5, 15);
+  wingShape.lineTo(10, 15);
+  wingShape.lineTo(15, 0);
+  wingShape.lineTo(0, 0);
+
+  const wingGeom = new THREE.ExtrudeGeometry(wingShape, { depth: 0.5, bevelEnabled: false });
+  wingGeom.rotateX(Math.PI / 2);
+  wingGeom.translate(-5, 0, -7.5); // Center the wing
+  const wings = new THREE.Mesh(wingGeom, planeMaterial);
+  aircraftGroup.add(wings);
+
+  // 5. Vertical Stabilizer (Tail Fin)
+  const tailFinShape = new THREE.Shape();
+  tailFinShape.moveTo(0, 0);
+  tailFinShape.lineTo(4, 8);
+  tailFinShape.lineTo(8, 8);
+  tailFinShape.lineTo(8, 0);
+  tailFinShape.lineTo(0, 0);
+
+  const tailFinGeom = new THREE.ExtrudeGeometry(tailFinShape, { depth: 0.5, bevelEnabled: false });
+  tailFinGeom.translate(-14, 0, -0.25);
+  const tailFin = new THREE.Mesh(tailFinGeom, planeMaterial);
+  aircraftGroup.add(tailFin);
+
+  // 6. Horizontal Stabilizer
+  const hStabShape = new THREE.Shape();
+  hStabShape.moveTo(0, 0);
+  hStabShape.lineTo(3, 6);
+  hStabShape.lineTo(6, 6);
+  hStabShape.lineTo(6, 0);
+  hStabShape.lineTo(0, 0);
+
+  const hStabGeom = new THREE.ExtrudeGeometry(hStabShape, { depth: 0.5, bevelEnabled: false });
+  hStabGeom.rotateX(Math.PI / 2);
+  hStabGeom.translate(-14, 0, -3);
+  const hStab = new THREE.Mesh(hStabGeom, planeMaterial);
+  aircraftGroup.add(hStab);
+
+  // Rotate entire plane to face slightly towards camera
+  aircraftGroup.rotation.y = -Math.PI / 6;
+  aircraftGroup.rotation.z = Math.PI / 12;
+
+  // Particles (Stars/Space) - Moving backwards to simulate forward flight
+  const particlesGeom = new THREE.BufferGeometry();
+  const particleCount = 1000;
+  const pArray = new Float32Array(particleCount * 3);
+  for (let i = 0; i < particleCount * 3; i++) {
+    pArray[i] = (Math.random() - 0.5) * 400;
+  }
+  particlesGeom.setAttribute('position', new THREE.BufferAttribute(pArray, 3));
+  const particlesMat = new THREE.PointsMaterial({
+    size: 0.5,
+    color: 0xffffff,
+    transparent: true,
+    opacity: 0.6
+  });
+  const starField = new THREE.Points(particlesGeom, particlesMat);
+  scene.add(starField);
+
+
+  // Handle resize
+  window.addEventListener("resize", () => {
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    camera.aspect = window.innerWidth / window.innerHeight;
+    camera.updateProjectionMatrix();
+  });
+
+  // Mouse interaction
+  let mouseX = 0;
+  let mouseY = 0;
+  document.addEventListener("mousemove", (e) => {
+    mouseX = (e.clientX / window.innerWidth) * 2 - 1;
+    mouseY = -(e.clientY / window.innerHeight) * 2 + 1;
+  });
+
+  // Animation loop
+  function animate() {
+    requestAnimationFrame(animate);
+
+    // Gentle floating movement for the plane
+    const time = Date.now() * 0.001;
+    aircraftGroup.position.y = Math.sin(time) * 2;
+    aircraftGroup.rotation.z = Math.PI / 12 + Math.sin(time * 0.5) * 0.05;
+    aircraftGroup.rotation.x = Math.sin(time * 0.3) * 0.05;
+
+    // Move stars to simulate speed
+    const positions = starField.geometry.attributes.position.array;
+    for (let i = 0; i < particleCount; i++) {
+      // Move along X axis (backwards relative to plane facing right)
+      positions[i * 3] -= 2;
+
+      // Reset if too far back
+      if (positions[i * 3] < -200) {
+        positions[i * 3] = 200;
       }
+    }
+    starField.geometry.attributes.position.needsUpdate = true;
 
-      #bg-3d-canvas {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        z-index: 1;
-        cursor: grab;
-      }
+    // Camera slight follow on hover
+    camera.position.x += (mouseX * 5 - camera.position.x) * 0.05;
+    camera.position.y += (10 + mouseY * 5 - camera.position.y) * 0.05;
+    camera.lookAt(scene.position);
 
-      #bg-3d-canvas:active {
-        cursor: grabbing;
-      }
-
-      .gt-feature-wrapper-5 {
-        position: relative;
-        z-index: 2;
-      }
-
-      /* Progress bars with 3D hover effect */
-      .progress {
-        perspective: 600px;
-      }
-
-      .progress-value {
-        height: 8px;
-        border-radius: 4px;
-        transform: rotateX(15deg);
-        transition: transform 0.3s ease, box-shadow 0.3s ease;
-      }
-
-      .progress-value:hover {
-        transform: rotateX(0deg) translateZ(10px);
-        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
-      }
-
-      .style-one {
-        background-color: #18bed2;
-        width: 95%;
-      }
-
-      .style-two {
-        background-color: #16a5b8;
-        width: 93%;
-      }
-
-      .style-three {
-        background-color: #138ca0;
-        width: 94%;
-      }
-
-      .style-four {
-        background-color: #117484;
-        width: 98%;
-      }
-
-      /* Section title glow */
-      .gt-section-title h2 {
-        text-shadow: 0 0 8px rgba(24, 190, 210, 0.8);
-      }
-    </style>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script>
-      // Three.js 3D background animation with drag & hover
-      const canvas = document.getElementById("bg-3d-canvas");
-      const renderer = new THREE.WebGLRenderer({ canvas, alpha: true });
-      const scene = new THREE.Scene();
-      const camera = new THREE.PerspectiveCamera(
-        60,
-        window.innerWidth / window.innerHeight,
-        0.1,
-        1000
-      );
-      renderer.setSize(window.innerWidth, window.innerHeight);
-      camera.position.z = 40;
-
-      // Rotating wireframe sphere
-      const sphereGeom = new THREE.SphereGeometry(20, 32, 32);
-      const sphereMat = new THREE.MeshBasicMaterial({
-        color: 0x18bed2,
-        wireframe: true,
-        transparent: true,
-        opacity: 0.5,
-      });
-      const sphere = new THREE.Mesh(sphereGeom, sphereMat);
-      scene.add(sphere);
-
-      // Particle field
-      const particleCount = 2000;
-      const particles = new THREE.BufferGeometry();
-      const positions = new Float32Array(particleCount * 3);
-      for (let i = 0; i < particleCount * 3; i++) {
-        positions[i] = (Math.random() - 0.5) * 200;
-      }
-      particles.setAttribute("position", new THREE.BufferAttribute(positions, 3));
-      const particleMat = new THREE.PointsMaterial({
-        color: 0x081a2b,
-        size: 0.7,
-        transparent: true,
-        opacity: 0.7,
-      });
-      scene.add(new THREE.Points(particles, particleMat));
-
-      // Handle resize
-      window.addEventListener("resize", () => {
-        renderer.setSize(window.innerWidth, window.innerHeight);
-        camera.aspect = window.innerWidth / window.innerHeight;
-        camera.updateProjectionMatrix();
-      });
-
-      // Mouse interaction variables
-      let mouseX = 0, mouseY = 0;
-      let isDragging = false;
-      let previousMouse = { x: 0, y: 0 };
-
-      // Update on hover
-      document.addEventListener("mousemove", (e) => {
-        mouseX = (e.clientX / window.innerWidth) * 2 - 1;
-        mouseY = -(e.clientY / window.innerHeight) * 2 + 1;
-        if (isDragging) {
-          const deltaX = e.clientX - previousMouse.x;
-          const deltaY = e.clientY - previousMouse.y;
-          sphere.rotation.y += deltaX * 0.005;
-          sphere.rotation.x += deltaY * 0.005;
-          previousMouse = { x: e.clientX, y: e.clientY };
-        }
-      });
-
-      // Drag start
-      canvas.addEventListener("mousedown", (e) => {
-        isDragging = true;
-        previousMouse = { x: e.clientX, y: e.clientY };
-      });
-      // Drag end
-      window.addEventListener("mouseup", () => {
-        isDragging = false;
-      });
-
-      // Animation loop
-      function animate() {
-        requestAnimationFrame(animate);
-
-        // Subtle auto-rotation when not dragging
-        if (!isDragging) {
-          sphere.rotation.x += 0.002;
-          sphere.rotation.y += 0.003;
-        }
-
-        // Camera slight follow on hover
-        camera.position.x += (mouseX * 10 - camera.position.x) * 0.05;
-        camera.position.y += (mouseY * 10 - camera.position.y) * 0.05;
-        camera.lookAt(scene.position);
-
-        renderer.render(scene, camera);
-      }
-      animate();
-    </script>
+    renderer.render(scene, camera);
+  }
+  animate();
+</script>
 
 
 <?php include '../includes/footer.php'; ?>

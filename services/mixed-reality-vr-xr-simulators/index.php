@@ -130,314 +130,317 @@ EOT;
 include '../../includes/header.php';
 ?>
 
-    <!-- GT Service-details Section Start -->
-    <section class="gt-service-details-section section-padding">
-      <div class="container">
-        <div class="gt-service-details-wrapper">
-          <div class="row g-4">
-            <div class="col-lg-8 col-12">
-              <div class="gt-service-details-item">
-                <div class="gt-service-details-image">
-                  <img src="../../assets/img/services/MR/1.jpg" alt="img" />
-                </div>
-                <div class="gt-service-details-content">
-                  <h3>MIXED‑REALITY (VR/XR) SIMULATORS</h3>
-                  <p>
-                    Transform your training experience with our advanced VR/XR flight simulators. Immerse yourself in a
-                    world where virtual reality (VR) and augmented reality (AR) converge, creating unparalleled learning
-                    environments. Our technology integrates real and virtual elements, enhancing pilot performance
-                    through high-fidelity simulations and realistic scenarios.
-                  <ul>
-                    <li> <i class="icon-icon-3"></i> AeroMix - Multi Crew</li>
-                    <li> <i class="icon-icon-3"></i> AeroFision - Hybrid Infinity</li>
-                    <li> <i class="icon-icon-3"></i> AeroFlex - Dual VR</li>
-                    </p>
-                    <div class="gt-list-item-area">
-                      <div class="row align-items-center">
-                        <div class="col-xl-6 col-lg-12">
-                          <div class="gt-list-item">
-                            <h3>Immersive Visual System</h3>
-                            <ul class="gt-details-list">
-                              <li><i class="icon-icon-3"></i>Experience stunning photorealism with our state-of-the-art
-                                Mixed Reality headset, offering an wide field of view and seamless blending of
-                                realities.
+<style>
+  .header-main .main-menu ul li a {
+    color: #1d1f20;
+  }
+</style>
+<!-- GT Service-details Section Start -->
+<section class="gt-service-details-section section-padding">
+  <div class="container">
+    <div class="gt-service-details-wrapper">
+      <div class="row g-4">
+        <div class="col-lg-8 col-12">
+          <div class="gt-service-details-item">
+            <div class="gt-service-details-image">
+              <img src="../../assets/img/services/MR/1.jpg" alt="img" />
+            </div>
+            <div class="gt-service-details-content">
+              <h3>MIXED‑REALITY (VR/XR) SIMULATORS</h3>
+              <p>
+                Transform your training experience with our advanced VR/XR flight simulators. Immerse yourself in a
+                world where virtual reality (VR) and augmented reality (AR) converge, creating unparalleled learning
+                environments. Our technology integrates real and virtual elements, enhancing pilot performance
+                through high-fidelity simulations and realistic scenarios.
+              <ul>
+                <li> <i class="icon-icon-3"></i> AeroMix - Multi Crew</li>
+                <li> <i class="icon-icon-3"></i> AeroFision - Hybrid Infinity</li>
+                <li> <i class="icon-icon-3"></i> AeroFlex - Dual VR</li>
+                </p>
+                <div class="gt-list-item-area">
+                  <div class="row align-items-center">
+                    <div class="col-xl-6 col-lg-12">
+                      <div class="gt-list-item">
+                        <h3>Immersive Visual System</h3>
+                        <ul class="gt-details-list">
+                          <li><i class="icon-icon-3"></i>Experience stunning photorealism with our state-of-the-art
+                            Mixed Reality headset, offering an wide field of view and seamless blending of
+                            realities.
 
-                              </li>
-                            </ul>
-                          </div>
-                          <div class="gt-list-item">
-                            <h3>6 DOF Motion System</h3>
-                            <ul class="gt-details-list">
-                              <li><i class="icon-icon-3"></i>Fully electric motion simulation that replicates flight
-                                dynamics in a compact design.
+                          </li>
+                        </ul>
+                      </div>
+                      <div class="gt-list-item">
+                        <h3>6 DOF Motion System</h3>
+                        <ul class="gt-details-list">
+                          <li><i class="icon-icon-3"></i>Fully electric motion simulation that replicates flight
+                            dynamics in a compact design.
 
-                              </li>
-                            </ul>
-                          </div>
-                        </div>
-                        <div class="col-xl-6 col-lg-12">
-                          <div class="gt-list-item">
-                            <div class="thumb">
-                              <img src="../../assets/img/services/MR/2.jpg" alt="img" />
-                            </div>
-                          </div>
-                        </div>
-                        <div class="col-xl-6 col-lg-12">
-                          <div class="gt-list-item">
-                            <h3>Dynamic Control Loading</h3>
-                            <ul class="gt-details-list">
-                              <li><i class="icon-icon-3"></i>Advanced system mimicking real-world forces with a peak
-                                load of 2000 N for authentic feedback.
-
-                              </li>
-                            </ul>
-                          </div>
-                          <div class="gt-list-item">
-                            <h3>Custom Flight Model</h3>
-                            <ul class="gt-details-list">
-                              <li><i class="icon-icon-3"></i>High-fidelity flight model fine-tuned by expert instructors
-                                for realistic training scenarios.
-
-                              </li>
-                            </ul>
-                          </div>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="col-xl-6 col-lg-12">
+                      <div class="gt-list-item">
+                        <div class="thumb">
+                          <img src="../../assets/img/services/MR/2.jpg" alt="img" />
                         </div>
                       </div>
                     </div>
-                    <section class="gt-pricing-section-4 fix section-bg">
-                      <div class="horse-shape">
-                        <img src="../../assets/img/home-4/shape/right-shape.png" alt="img" />
+                    <div class="col-xl-6 col-lg-12">
+                      <div class="gt-list-item">
+                        <h3>Dynamic Control Loading</h3>
+                        <ul class="gt-details-list">
+                          <li><i class="icon-icon-3"></i>Advanced system mimicking real-world forces with a peak
+                            load of 2000 N for authentic feedback.
+
+                          </li>
+                        </ul>
                       </div>
-                      <div class="container">
-                        <div class="gt-section-title-area">
-                          <div class="gt-section-title text-center">
-                            <h2 class="wow splt-txt" data-splitting>
-                              BROCHURE & DOWNLOADS
+                      <div class="gt-list-item">
+                        <h3>Custom Flight Model</h3>
+                        <ul class="gt-details-list">
+                          <li><i class="icon-icon-3"></i>High-fidelity flight model fine-tuned by expert instructors
+                            for realistic training scenarios.
+
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <section class="gt-pricing-section-4 fix section-bg">
+                  <div class="horse-shape">
+                    <img src="../../assets/img/home-4/shape/right-shape.png" alt="img" />
+                  </div>
+                  <div class="container">
+                    <div class="gt-section-title-area">
+                      <div class="gt-section-title text-center">
+                        <h2 class="wow splt-txt" data-splitting>
+                          BROCHURE & DOWNLOADS
+                        </h2>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+                        <div class="gt-pricing-box-items bg-white mt-30">
+                          <div class="gt-pricing-header">
+                            <h3></h3>
+                            <h2>
+                              FSDC Overview
                             </h2>
                           </div>
+                          <a href="../../assets/pdf/FSDC-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                            <span class="gt-text-btn">
+                              <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
+                            </span>
+                          </a>
                         </div>
-                        <div class="row">
-                          <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".3s">
-                            <div class="gt-pricing-box-items bg-white mt-30">
-                              <div class="gt-pricing-header">
-                                <h3></h3>
-                                <h2>
-                                  FSDC Overview
-                                </h2>
-                              </div>
-                              <a href="../../assets/pdf/FSDC-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                      </div>
+                      <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+                        <div class="gt-pricing-box-items bg-white mt-30">
+                          <span class="gt-price-tag">MOST POPULAR</span>
+                          <div class="gt-pricing-header">
+                            <h2>
+                              AeroMix Multi Crew Series
+                            </h2>
+                          </div>
+                          <ul class="gt-pricing-list-items">
+                            <li>
+                              <i class="icon-icon-3"></i>
+                              Super Mushshak
+                              <a href="../../assets/pdf/Brochure-SMK.pdf" target="_blank" class="gt-theme-btn">
+                                <span class="gt-text-btn">
+                                  <span class="gt-text-2"><i class="icon-icon-1"></i>DOWNLOAD NOW</span>
+                                </span>
+                              </a>
+                            </li>
+                            <li>
+                              <i class="icon-icon-3"></i>
+                              Enstrom 280-FX
+                              <a href="../../assets/pdf/Enstrom-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                                <span class="gt-text-btn">
+                                  <span class="gt-text-2"><i class="icon-icon-1"></i>DOWNLOAD NOW</span>
+                                </span>
+                              </a>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                      <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+                        <div class="gt-pricing-box-items bg-white mt-30">
+                          <div class="gt-pricing-header">
+                            <h2>
+                              AeroSim Pro Series
+                            </h2>
+                          </div>
+                          <ul class="gt-pricing-list-items">
+                            <li>
+                              <i class="icon-icon-3"></i>
+                              Mushshak MFI‑17
+                              <a href="../../assets/pdf/Mushshak-Brochure.pdf" target="_blank" class="gt-theme-btn">
                                 <span class="gt-text-btn">
                                   <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
                                 </span>
                               </a>
-                            </div>
-                          </div>
-                          <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
-                            <div class="gt-pricing-box-items bg-white mt-30">
-                              <span class="gt-price-tag">MOST POPULAR</span>
-                              <div class="gt-pricing-header">
-                                <h2>
-                                  AeroMix Multi Crew Series
-                                </h2>
-                              </div>
-                              <ul class="gt-pricing-list-items">
-                                <li>
-                                  <i class="icon-icon-3"></i>
-                                  Super Mushshak
-                                  <a href="../../assets/pdf/Brochure-SMK.pdf" target="_blank" class="gt-theme-btn">
-                                    <span class="gt-text-btn">
-                                      <span class="gt-text-2"><i class="icon-icon-1"></i>DOWNLOAD NOW</span>
-                                    </span>
-                                  </a>
-                                </li>
-                                <li>
-                                  <i class="icon-icon-3"></i>
-                                  Enstrom 280-FX
-                                  <a href="../../assets/pdf/Enstrom-Brochure.pdf" target="_blank" class="gt-theme-btn">
-                                    <span class="gt-text-btn">
-                                      <span class="gt-text-2"><i class="icon-icon-1"></i>DOWNLOAD NOW</span>
-                                    </span>
-                                  </a>
-                                </li>
-                              </ul>
-                            </div>
-                          </div>
-                          <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
-                            <div class="gt-pricing-box-items bg-white mt-30">
-                              <div class="gt-pricing-header">
-                                <h2>
-                                  AeroSim Pro Series
-                                </h2>
-                              </div>
-                              <ul class="gt-pricing-list-items">
-                                <li>
-                                  <i class="icon-icon-3"></i>
-                                  Mushshak MFI‑17
-                                  <a href="../../assets/pdf/Mushshak-Brochure.pdf" target="_blank" class="gt-theme-btn">
-                                    <span class="gt-text-btn">
-                                      <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
-                                    </span>
-                                  </a>
-                                </li>
-                                <li>
-                                  <i class="icon-icon-3"></i>
-                                  Mi‑17
-                                  <a href="../../assets/pdf/Mi-17-Brochure.pdf" target="_blank" class="gt-theme-btn">
-                                    <span class="gt-text-btn">
-                                      <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
-                                    </span>
-                                  </a>
-                                </li>
-                                <li>
-                                  <i class="icon-icon-3"></i>
-                                  AS‑350 / H125
-                                  <a href="../../assets/pdf/AS-350-Brochure.pdf" target="_blank" class="gt-theme-btn">
-                                    <span class="gt-text-btn">
-                                      <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
-                                    </span>
-                                  </a>
-                                </li>
-                              </ul>
-                            </div>
+                            </li>
+                            <li>
+                              <i class="icon-icon-3"></i>
+                              Mi‑17
+                              <a href="../../assets/pdf/Mi-17-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                                <span class="gt-text-btn">
+                                  <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
+                                </span>
+                              </a>
+                            </li>
+                            <li>
+                              <i class="icon-icon-3"></i>
+                              AS‑350 / H125
+                              <a href="../../assets/pdf/AS-350-Brochure.pdf" target="_blank" class="gt-theme-btn">
+                                <span class="gt-text-btn">
+                                  <span class="gt-text-2"><i class="icon-icon-1"></i> DOWNLOAD NOW</span>
+                                </span>
+                              </a>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+                <h3 class="text">Enhance Crew Readiness!</h3>
+                <p>
+                  Train effectively in mixed‑reality environments. <span><a href="../../contact/">Request a VR/XR
+                      demo today</a></span>
+                </p>
+                <div class="faq-content">
+                  <h3>FAQs</h3>
+                  <div class="faq-accordion">
+                    <div class="accordion" id="accordion">
+                      <div class="accordion-item mb-4">
+                        <h5 class="accordion-header">
+                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq1">
+                            How immersive is the visual experience?
+                          </button>
+                        </h5>
+                        <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#accordion">
+                          <div class="accordion-body">
+                            Photoreal quality, mixed‑reality industry leading equipment with wide FOV.
                           </div>
                         </div>
                       </div>
-                    </section>
-                    <h3 class="text">Enhance Crew Readiness!</h3>
-                    <p>
-                      Train effectively in mixed‑reality environments. <span><a href="../../contact/">Request a VR/XR
-                          demo today</a></span>
-                    </p>
-                    <div class="faq-content">
-                      <h3>FAQs</h3>
-                      <div class="faq-accordion">
-                        <div class="accordion" id="accordion">
-                          <div class="accordion-item mb-4">
-                            <h5 class="accordion-header">
-                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#faq1">
-                                How immersive is the visual experience?
-                              </button>
-                            </h5>
-                            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#accordion">
-                              <div class="accordion-body">
-                                Photoreal quality, mixed‑reality industry leading equipment with wide FOV.
-                              </div>
-                            </div>
+                      <div class="accordion-item mb-4">
+                        <h5 class="accordion-header">
+                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq2">
+                            Does it feature real cockpit force feedback?
+                          </button>
+                        </h5>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#accordion">
+                          <div class="accordion-body">
+                            Yes, full control‑loading up to 2000 N for realistic feedback.
                           </div>
-                          <div class="accordion-item mb-4">
-                            <h5 class="accordion-header">
-                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#faq2">
-                                Does it feature real cockpit force feedback?
-                              </button>
-                            </h5>
-                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#accordion">
-                              <div class="accordion-body">
-                                Yes, full control‑loading up to 2000 N for realistic feedback.
-                              </div>
-                            </div>
+                        </div>
+                      </div>
+                      <div class="accordion-item mb-4">
+                        <h5 class="accordion-header">
+                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq3">
+                            Can multiple pilots train together?
+                          </button>
+                        </h5>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#accordion">
+                          <div class="accordion-body">
+                            Yes, supports multi‑crew modules like AeroMix and AeroFlex.
                           </div>
-                          <div class="accordion-item mb-4">
-                            <h5 class="accordion-header">
-                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#faq3">
-                                Can multiple pilots train together?
-                              </button>
-                            </h5>
-                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#accordion">
-                              <div class="accordion-body">
-                                Yes, supports multi‑crew modules like AeroMix and AeroFlex.
-                              </div>
-                            </div>
-                          </div>
-                          <div class="accordion-item">
-                            <h5 class="accordion-header">
-                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#faq4">
-                                Is instructor control integrated?
-                              </button>
-                            </h5>
-                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#accordion">
-                              <div class="accordion-body">
-                                Fully integrated IOS allows in‑session control and debriefing.
-                              </div>
-                            </div>
+                        </div>
+                      </div>
+                      <div class="accordion-item">
+                        <h5 class="accordion-header">
+                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq4">
+                            Is instructor control integrated?
+                          </button>
+                        </h5>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#accordion">
+                          <div class="accordion-body">
+                            Fully integrated IOS allows in‑session control and debriefing.
                           </div>
                         </div>
                       </div>
                     </div>
-                </div>
-
-
-              </div>
-            </div>
-            <div class="col-lg-4 col-12">
-              <div class="gt-main-sideber sticky-style">
-                <div class="gt-single-sideber-widget">
-                  <div class="gt-widget-title">
-                    <h3>Services</h3>
                   </div>
-                  <ul>
-                    <ul class="service-list">
-                      <li>
-                        <a href="../../services/full-motion-simulators/">Full Motion Simulators</a>
-                        <span><i class="icon-icon-3"></i></span>
-                      </li>
-                      <li>
-                        <a href="../../services/mixed-reality-vr-xr-simulators/">Mixed Reality Simulators</a>
-                        <span><i class="icon-icon-3"></i></span>
-                      </li>
-                      <li>
-                        <a href="../../services/custom-solutions/">Custom Solutions</a>
-                        <span><i class="icon-icon-3"></i></span>
-                      </li>
+                </div>
+            </div>
 
-                    </ul>
+
+          </div>
+        </div>
+        <div class="col-lg-4 col-12">
+          <div class="gt-main-sideber sticky-style">
+            <div class="gt-single-sideber-widget">
+              <div class="gt-widget-title">
+                <h3>Services</h3>
+              </div>
+              <ul>
+                <ul class="service-list">
+                  <li>
+                    <a href="../../services/full-motion-simulators/">Full Motion Simulators</a>
+                    <span><i class="icon-icon-3"></i></span>
+                  </li>
+                  <li>
+                    <a href="../../services/mixed-reality-vr-xr-simulators/">Mixed Reality Simulators</a>
+                    <span><i class="icon-icon-3"></i></span>
+                  </li>
+                  <li>
+                    <a href="../../services/custom-solutions/">Custom Solutions</a>
+                    <span><i class="icon-icon-3"></i></span>
+                  </li>
+
+                </ul>
+              </ul>
+            </div>
+            <div class="gt-contact-bg bg-cover">
+              <div class="gt-contact-content">
+                <h3 style="color: #18bed2;">Need Any Help</h3>
+                <p style="color: #1d1f20;">Nees Any Help, Call Us 24/7 Full Support</p>
+                <div class="gt-contact-item">
+                  <div class="gt-icon">
+                    <i class="fa-solid fa-phone"></i>
+                  </div>
+                  <ul class="gt-list">
+                    <li><span style="color: #1d1f20;">Call Us:</span></li>
+                    <li><a href="tel:++92515177639 " style="color: #1d1f20;">+92515177639</a></li>
                   </ul>
                 </div>
-                <div class="gt-contact-bg bg-cover" style="
-                      background-image: url(assets/img/inner-page/service-details/bg.jpg);
-                    ">
-                  <div class="gt-contact-content">
-                    <h3 style="color: #18bed2;">Need Any Help</h3>
-                    <p style="color: #1d1f20;">Nees Any Help, Call Us 24/7 Full Support</p>
-                    <div class="gt-contact-item">
-                      <div class="gt-icon">
-                        <i class="fa-solid fa-phone"></i>
-                      </div>
-                      <ul class="gt-list">
-                        <li><span style="color: #1d1f20;">Call Us:</span></li>
-                        <li><a href="tel:++92515177639 " style="color: #1d1f20;">+92515177639</a></li>
-                      </ul>
-                    </div>
-                    <div class="gt-contact-item">
-                      <div class="gt-icon">
-                        <i class="fa-regular fa-envelope"></i>
-                      </div>
-                      <ul class="gt-list">
-                        <li><span style="color: #1d1f20;">Mail Us</span></li>
-                        <li><a href="mailto:info@fsdcpak.com" style="color: #1d1f20;">
-                            info@fsdcpak.com
-                          </a></li>
-                      </ul>
-                    </div>
-                    <div class="gt-contact-item mb-0">
-                      <div class="gt-icon">
-                        <i class="fa-solid fa-location-dot"></i>
-                      </div>
-                      <ul class="gt-list">
-                        <li><span style="color: #1d1f20;">Location:</span></li>
-                        <li style="color: #1d1f20;">Rawalpindi, Pakistan</li>
-                      </ul>
-                    </div>
+                <div class="gt-contact-item">
+                  <div class="gt-icon">
+                    <i class="fa-regular fa-envelope"></i>
                   </div>
+                  <ul class="gt-list">
+                    <li><span style="color: #1d1f20;">Mail Us</span></li>
+                    <li><a href="mailto:info@fsdcpak.com" style="color: #1d1f20;">
+                        info@fsdcpak.com
+                      </a></li>
+                  </ul>
+                </div>
+                <div class="gt-contact-item mb-0">
+                  <div class="gt-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </div>
+                  <ul class="gt-list">
+                    <li><span style="color: #1d1f20;">Location:</span></li>
+                    <li style="color: #1d1f20;">Rawalpindi, Pakistan</li>
+                  </ul>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
 <?php include '../../includes/footer.php'; ?>

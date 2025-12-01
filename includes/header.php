@@ -2,16 +2,16 @@
 // Global Maintenance Check
 $maintenanceCheckPath = __DIR__ . '/../maintenance-check.php';
 if (file_exists($maintenanceCheckPath)) {
-    include $maintenanceCheckPath;
+  include $maintenanceCheckPath;
 }
 
 // Default base path to current directory if not set
 if (!isset($basePath)) {
-    $basePath = './';
+  $basePath = './';
 }
 // Default page title if not set
 if (!isset($pageTitle)) {
-    $pageTitle = 'FSDC | Realistic Flight Simulators';
+  $pageTitle = 'FSDC | Realistic Flight Simulators';
 }
 ?>
 <!DOCTYPE html>
@@ -60,14 +60,16 @@ if (!isset($pageTitle)) {
   <link rel="stylesheet" href="<?php echo $basePath; ?>assets/css/main.css" />
   <link rel="stylesheet" href="<?php echo $basePath; ?>gauge/css/style.css">
   <link rel="stylesheet" href="<?php echo $basePath; ?>gauge/css/flight-indicators.css">
-  <!-- Defer gauge script to improve initial load -->
-  <script type="module" src="<?php echo $basePath; ?>gauge/js/script.js" defer></script>
+  <?php if (!isset($skipGauges) || !$skipGauges): ?>
+    <!-- Defer gauge script to improve initial load -->
+    <script type="module" src="<?php echo $basePath; ?>gauge/js/script.js" defer></script>
+  <?php endif; ?>
 
-    <?php
-    if (isset($extraHead)) {
-        echo $extraHead;
-    }
-    ?>
+  <?php
+  if (isset($extraHead)) {
+    echo $extraHead;
+  }
+  ?>
 </head>
 
 <body>
@@ -81,16 +83,16 @@ if (!isset($pageTitle)) {
         <g class="helicopter-body">
           <!-- Main Fuselage -->
           <ellipse cx="100" cy="120" rx="45" ry="25" fill="#081a2b" stroke="#18bed2" stroke-width="2" />
-          
+
           <!-- Cockpit -->
           <ellipse cx="85" cy="115" rx="20" ry="15" fill="#18bed2" opacity="0.3" stroke="#18bed2" stroke-width="1" />
-          
+
           <!-- Tail Boom -->
           <rect x="140" y="115" width="35" height="10" fill="#081a2b" stroke="#18bed2" stroke-width="1" />
-          
+
           <!-- Vertical Stabilizer -->
           <polygon points="175,110 185,105 185,125 175,120" fill="#081a2b" stroke="#18bed2" stroke-width="1" />
-          
+
           <!-- Landing Skids -->
           <rect x="70" y="140" width="60" height="4" rx="2" fill="#18bed2" />
           <rect x="75" y="138" width="8" height="8" rx="1" fill="#081a2b" />
@@ -99,13 +101,13 @@ if (!isset($pageTitle)) {
 
         <!-- Main Rotor Hub -->
         <circle cx="100" cy="100" r="8" fill="#081a2b" stroke="#18bed2" stroke-width="2" class="rotor-hub" />
-        
+
         <!-- Main Rotor Blades -->
         <g class="main-rotor" transform-origin="100 100">
           <!-- Blade 1 -->
           <rect x="20" y="98" width="160" height="4" rx="2" fill="#18bed2" opacity="0.9" />
           <rect x="25" y="99" width="150" height="2" rx="1" fill="#ffffff" opacity="0.6" />
-          
+
           <!-- Blade 2 -->
           <rect x="98" y="20" width="4" height="160" rx="2" fill="#18bed2" opacity="0.9" />
           <rect x="99" y="25" width="2" height="150" rx="1" fill="#ffffff" opacity="0.6" />
@@ -113,19 +115,19 @@ if (!isset($pageTitle)) {
 
         <!-- Tail Rotor Hub -->
         <circle cx="180" cy="117" r="4" fill="#081a2b" stroke="#18bed2" stroke-width="1" class="tail-rotor-hub" />
-        
+
         <!-- Tail Rotor Blades -->
         <g class="tail-rotor" transform-origin="180 117">
           <!-- Tail Blade 1 -->
           <rect x="165" y="116" width="30" height="2" rx="1" fill="#18bed2" opacity="0.8" />
-          
+
           <!-- Tail Blade 2 -->
           <rect x="179" y="102" width="2" height="30" rx="1" fill="#18bed2" opacity="0.8" />
-          
+
           <!-- Tail Blade 3 -->
           <rect x="172" y="109" width="16" height="1.5" rx="0.5" fill="#ffffff" opacity="0.5"
             transform="rotate(45 180 117)" />
-          
+
           <!-- Tail Blade 4 -->
           <rect x="172" y="125" width="16" height="1.5" rx="0.5" fill="#ffffff" opacity="0.5"
             transform="rotate(-45 180 117)" />
@@ -136,7 +138,7 @@ if (!isset($pageTitle)) {
           font-weight="bold">
           FSDC AeroSolution
         </text>
-        
+
         <!-- Progress Dots -->
         <g class="loading-dots">
           <circle cx="85" cy="185" r="2" fill="#18bed2" opacity="0.4">
@@ -412,8 +414,11 @@ if (!isset($pageTitle)) {
                         <li>
                           <a href="<?php echo $basePath; ?>services/"> Services </a>
                           <ul class="submenu">
-                            <li><a href="<?php echo $basePath; ?>services/full-motion-simulators/">full-motion-simulators</a></li>
-                            <li><a href="<?php echo $basePath; ?>services/mixed-reality-vr-xr-simulators/">mixed-reality-vr-xr-simulators</a>
+                            <li><a
+                                href="<?php echo $basePath; ?>services/full-motion-simulators/">full-motion-simulators</a>
+                            </li>
+                            <li><a
+                                href="<?php echo $basePath; ?>services/mixed-reality-vr-xr-simulators/">mixed-reality-vr-xr-simulators</a>
                             </li>
                             <li><a href="<?php echo $basePath; ?>services/custom-solutions/">custom-solutions</a></li>
                           </ul>

@@ -357,6 +357,11 @@ EOT;
 include '../../includes/header.php';
 ?>
 
+<style>
+  .header-main .main-menu ul li a {
+    color: #1d1f20;
+  }
+</style>
 <!-- GT Service-details Section Start -->
 <section class="gt-service-details-section section-padding">
   <div class="container">
@@ -775,9 +780,7 @@ include '../../includes/header.php';
                 </ul>
               </ul>
             </div>
-            <div class="gt-contact-bg bg-cover" style="
-                      background-image: url(assets/img/inner-page/service-details/bg.jpg);
-                    ">
+            <div class="gt-contact-bg bg-cover">
               <div class="gt-contact-content">
                 <h3 style="color: #18bed2">Need Any Help</h3>
                 <p style="color: #1d1f20">
