@@ -12,35 +12,20 @@
 $maintenanceFlag = __DIR__ . '/.maintenance';
 $maintenanceEnabled = file_exists($maintenanceFlag);
 
-// Check if index.html exists
-$indexHtml = __DIR__ . '/index.html';
-$indexExists = file_exists($indexHtml);
-
-// If maintenance is enabled OR index.html doesn't exist, show maintenance page
-if ($maintenanceEnabled || !$indexExists) {
+// If maintenance is enabled, show maintenance page
+if ($maintenanceEnabled) {
     // Set 503 status code (Service Temporarily Unavailable)
     http_response_code(503);
     header('Retry-After: 3600'); // Tell search engines to retry after 1 hour
     
     // Include maintenance page
-    include __DIR__ . '/maintenance.html';
+    include __DIR__ . '/maintenance.php';
     exit;
 }
 
-// If we reach here, site is normal - redirect to index.html or include it
-if ($indexExists) {
-    // Option 1: Redirect to index.html
-    header('Location: /index.html');
-    exit;
-    
-    // Option 2: Include index.html content (uncomment if preferred)
-    // readfile($indexHtml);
-    // exit;
-}
+// If we reach here, site is normal - let the script continue
 
-// Fallback: Show maintenance if something goes wrong
-http_response_code(503);
-include __DIR__ . '/maintenance.html';
-exit;
+
+// End of check
 ?>
 

@@ -1,72 +1,25 @@
-# Enable MIME types for JavaScript modules
-AddType application/javascript .mjs
-AddType application/javascript .js
-
-# Enable CORS for modules if needed
+# Security Headers
 <IfModule mod_headers.c>
-    Header set Access-Control-Allow-Origin "*"
+    Header set X-XSS-Protection "1; mode=block"
+    Header set X-Content-Type-Options "nosniff"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
 </IfModule>
 
-# Enable compression
-<IfModule mod_deflate.c>
-    AddOutputFilterByType DEFLATE application/javascript
-    AddOutputFilterByType DEFLATE application/json
-    AddOutputFilterByType DEFLATE text/css
-    AddOutputFilterByType DEFLATE text/html
-    AddOutputFilterByType DEFLATE text/javascript
+# Protect dotfiles
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Disable directory browsing
+Options -Indexes
+
+# Error Pages
+ErrorDocument 404 /index.php
+ErrorDocument 403 /index.php
+
+# PHP Optimization (if applicable)
+<IfModule mod_php7.c>
+    php_value post_max_size 64M
+    php_value upload_max_filesize 64M
 </IfModule>
-
-# ============================================
-# MAINTENANCE MODE REDIRECT LOGIC
-# ============================================
-
-# Set DirectoryIndex - if index.html doesn't exist, use maintenance.html
-<IfModule mod_dir.c>
-    # Check if index.html exists, if not, use maintenance.html as fallback
-    DirectoryIndex index.html maintenance.html
-</IfModule>
-
-<IfModule mod_rewrite.c>
-    RewriteEngine On
-    
-    # Allow access to maintenance.html itself
-    RewriteCond %{REQUEST_URI} ^/maintenance\.html$ [OR]
-    RewriteCond %{REQUEST_URI} ^/maintenance\.html/$
-    RewriteRule ^ - [L]
-    
-    # Allow access to assets (CSS, JS, images, etc.) even during maintenance
-    RewriteCond %{REQUEST_URI} \.(css|js|jpg|jpeg|png|gif|svg|webp|woff|woff2|ttf|eot|pdf|ico)$ [NC,OR]
-    RewriteCond %{REQUEST_URI} ^/assets/ [NC,OR]
-    RewriteCond %{REQUEST_URI} ^/gauge/ [NC]
-    RewriteRule ^ - [L]
-    
-    # Check if maintenance mode is manually enabled via flag file
-    # To enable maintenance mode: Create an empty file named ".maintenance" in root directory
-    RewriteCond %{DOCUMENT_ROOT}/.maintenance -f
-    RewriteCond %{REQUEST_URI} !^/maintenance\.html$
-    RewriteCond %{REQUEST_URI} !\.(css|js|jpg|jpeg|png|gif|svg|webp|woff|woff2|ttf|eot|pdf|ico)$ [NC]
-    RewriteCond %{REQUEST_URI} !^/assets/ [NC]
-    RewriteCond %{REQUEST_URI} !^/gauge/ [NC]
-    RewriteRule ^(.*)$ /maintenance.html [R=503,L]
-    
-    # PRIMARY CHECK: If index.html doesn't exist, redirect ALL requests to maintenance
-    # This is the main logic for when index.html is missing/renamed
-    RewriteCond %{DOCUMENT_ROOT}/index.html !-f
-    RewriteCond %{REQUEST_URI} !^/maintenance\.html$
-    RewriteCond %{REQUEST_URI} !\.(css|js|jpg|jpeg|png|gif|svg|webp|woff|woff2|ttf|eot|pdf|ico)$ [NC]
-    RewriteCond %{REQUEST_URI} !^/assets/ [NC]
-    RewriteCond %{REQUEST_URI} !^/gauge/ [NC]
-    RewriteCond %{REQUEST_URI} !^/maintenance-check\.php$ [NC]
-    RewriteRule ^(.*)$ /maintenance.html [R=503,L]
-</IfModule>
-
-# Set 503 status for maintenance page (tells search engines it's temporary)
-# Note: The 503 status is set via RewriteRule [R=503] above
-# Additional headers for search engines
-<IfModule mod_headers.c>
-    <FilesMatch "maintenance\.html$">
-        Header set Retry-After "3600"
-        Header set Cache-Control "no-cache, no-store, must-revalidate"
-    </FilesMatch>
-</IfModule>
-
