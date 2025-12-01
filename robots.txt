@@ -3,3 +3,5 @@ Allow: /
 Disallow: /includes/
 Disallow: /assets/scss/
 Disallow: /.maintenance
+
+Sitemap: https://fsdcpak.com/sitemap.xml
