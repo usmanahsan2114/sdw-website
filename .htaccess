@@ -1,0 +1,25 @@
+# Security Headers
+<IfModule mod_headers.c>
+    Header set X-XSS-Protection "1; mode=block"
+    Header set X-Content-Type-Options "nosniff"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Protect dotfiles
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Disable directory browsing
+Options -Indexes
+
+# Error Pages
+ErrorDocument 404 /index.php
+ErrorDocument 403 /index.php
+
+# PHP Optimization (if applicable)
+<IfModule mod_php7.c>
+    php_value post_max_size 64M
+    php_value upload_max_filesize 64M
+</IfModule>

@@ -1,0 +1,882 @@
+.gt-hero-1 {
+    padding: 150px 0 0;
+    position: relative;
+    z-index: 9;
+
+    @include breakpoint (max-xl){
+        padding-bottom: 100px;
+    }
+
+    @include breakpoint (max-lg){
+        padding-bottom: 0;
+    }
+
+    .gt-hero-content {
+        @include breakpoint (max-md){
+            text-align: center;
+        }
+
+        h1 {
+            color: $gt-white;
+
+            span {
+                background-color: $gt-theme-color;
+                display: inline-block;
+                line-height: 1;
+                margin-top: 20px;
+            }
+        }
+
+        p {
+            font-size: 18px;
+            color: #FCFCFC;
+            opacity: .7;
+            max-width: 560px;
+            margin-top: 18px;
+
+            @include breakpoint(max-md){
+                font-size: 16px;
+            }
+
+            @include breakpoint(max-sm){
+                font-size: 15px;
+            }
+        }
+
+        .gt-hero-button {
+            margin-top: 50px;
+
+            @include breakpoint(max-md){
+                margin-top: 30px;
+            }
+
+            .gt-theme-btn {
+                .gt-text-btn {
+                    &::after {
+                        background-color: $gt-white;
+                    }
+                }
+            
+                .gt-icon-btn {
+            
+                    &::after {
+                        background-color: $gt-white;
+                    }
+            
+                    i {
+                        display: inline-block;
+                    }
+                }
+            
+                &:hover {
+                    .gt-text-btn {
+                       color: $gt-header-color;
+                    }
+            
+                    .gt-icon-btn {
+                        color: $gt-header-color;
+                    }
+                }
+            }
+        }
+    }
+
+    .gt-hero-image {
+        text-align: right;
+        position: relative;
+        z-index: 9;
+        overflow: hidden;
+
+        @include breakpoint (max-xxl){
+           text-align: center;
+
+           img {
+                @include imgw;
+           }
+        }
+    }
+
+    .gt-hero-line-shape {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        right: 10%;
+        z-index: -1;
+
+        @include breakpoint (max-xl){
+            display: none;
+        }
+
+        img {
+            height: 100%;
+        }
+    }
+}
+
+.gt-hero-2 {
+    position: relative;
+    padding: 200px 0 0;
+    z-index: 9;
+
+    @include breakpoint(max-xl){
+       padding-bottom: 130px;
+    }
+
+    @include breakpoint(max-lg){
+       padding-bottom: 0;
+       padding-top: 150px;
+    }
+
+    .gt-line-shape {
+        position: absolute;
+        top: -250px;
+        bottom: 0;
+        left: -180px;
+
+        @include breakpoint (max-xxxl){
+            display: none;
+        }
+
+        img {
+            height: 100%;
+        }
+    }
+
+    .gt-line-shape-animation {
+        height: 99px;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 12;
+
+        @include breakpoint (max-xxl){
+            display: none;
+        }
+    }
+
+    .gt-hero-image {
+        position: relative;
+        z-index: 9;
+
+        .gt-vector-shape {
+            position: absolute;
+            top: 30px;
+            z-index: -1;
+
+            @include breakpoint (max-xl){
+                display: none;
+            }
+        }
+
+        @include breakpoint(max-xl){
+            img {
+                @include imgw;
+            }
+        }
+
+    }
+
+    .gt-hero-content {
+        padding-top: 100px;
+        position: relative;
+
+        @include breakpoint(max-xl){
+            padding-top: 0;
+        }
+        
+        h6 {
+            font-size: 18px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            line-height: 1;
+            color: $gt-white;
+            font-family: $gt-heading-font;
+            position: relative;
+            padding-left: 30px;
+            padding-right: 30px;
+            display: inline-block;
+            margin-bottom: 25px;
+
+            &::after {
+                position: absolute;
+                top: 2px;
+                left: 0;
+                content: "\e901";
+                color: $gt-theme-color;
+                font-family: 'icomoon' !important;
+            }
+
+            &::before {
+                position: absolute;
+                top: 2px;
+                right: 0;
+                content: "\e902";
+                color: $gt-theme-color;
+                font-family: 'icomoon' !important;
+            }
+        }
+
+        h1 {
+            color: $gt-white;
+            font-size: 72px;
+
+            @include breakpoint(max-xl){
+                font-size: 65px;
+            }
+        
+            @include breakpoint(max-md){
+                font-size: 55px;
+            }
+        
+            @include breakpoint(max-sm){
+                font-size: 43px;
+            }
+        
+            @include breakpoint(max-xxs){
+                font-size: 32px;
+            }
+
+            span {
+                color: $gt-theme-color;
+            }
+        }
+
+        p {
+            font-size: 18px;
+            font-weight: 400;
+            color: #FCFCFC;
+            opacity: .7;
+            margin-top: 22px;
+        
+            @include breakpoint(max-lg){
+                font-size: 16px;
+            }
+
+            @include breakpoint(max-xxs){
+                font-size: 15px;
+            }
+        }
+
+        .gt-hero-button {
+            @include flex;
+            margin-top: 50px;
+            gap: 24px;
+
+            @include breakpoint(max-xl){
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+
+            @include breakpoint(max-md){
+                margin-top: 30px;
+            }
+
+            .button-text {
+                font-size: 16px;
+                font-weight: 700;
+                font-family: $gt-heading-font;
+                letter-spacing: 0.5px;
+                padding: 7px 7px;
+                display: inline-block;
+                padding-right: 22px;
+                position: relative;
+                overflow: hidden;
+                transition: all 700ms ease;
+                text-transform: uppercase;
+                z-index: 99;
+                border: 1.5px solid rgba(252, 252, 252, 0.12);
+                color: $gt-white;
+                @include transition;
+
+                .video-btn {
+                    width: 40px;
+                    height: 40px;
+                    line-height: 40px;
+                    text-align: center;
+                    display: inline-block;
+                    background: rgba(252, 252, 252, 0.12);
+                    color: $gt-theme-color;
+                }
+
+                &:hover {
+                    background-color: $gt-theme-color;
+
+                    .video-btn {
+                        background-color: $gt-white;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.hero-bg {
+	background-color: $gt-header-color;
+}
+
+.gt-hero-3 {
+    position: relative;
+    padding: 100px 0 20px;
+
+    .gt-car-shape {
+        position: absolute;
+        top: 0;
+        right: 0;
+    }
+
+    .gt-hero-content {
+        text-align: center;
+        padding-top: 100px;
+        position: relative;
+        z-index: 9;
+
+        @include breakpoint (max-xl){
+            padding-top: 50px;
+        }
+
+        h5 {
+            font-weight: 600;
+            border: 1px solid $gt-theme-color;
+            padding: 4px 16px;
+            display: inline-block;
+            color: $gt-white;
+            border-radius: 100px;
+            margin-bottom: 10px;
+            position: relative;
+            padding-left: 40px;
+
+            &::before {
+                position: absolute;
+                top: 5px;
+                left: 15px;
+                content: "\e902";
+                color: $gt-theme-color;
+                font-family: 'icomoon' !important;
+            }
+        }
+
+        h1 {
+            font-size: 72px;
+            color: $gt-white;
+            margin-bottom: 25px;
+
+            span {
+                color: $gt-theme-color;
+            }
+
+            @include breakpoint(max-xl){
+                font-size: 65px;
+            }
+        
+            @include breakpoint(max-md){
+                font-size: 55px;
+            }
+        
+            @include breakpoint(max-sm){
+                font-size: 43px;
+            }
+        
+            @include breakpoint(max-xxs){
+                font-size: 32px;
+            }
+        }
+
+        p {
+            max-width: 811px;
+            margin: 0 auto;
+            color: $gt-border-color;
+            opacity: 0.7;
+        }
+
+        .gt-hero-button {
+            margin-top: 45px;
+
+            @include breakpoint (max-md){
+                margin-top: 30px;
+            }
+        }
+    }
+
+    .gt-hero-image {
+        margin-top: 30px;
+        margin-right: -250px;
+
+        @include breakpoint (max-xl){
+            margin-right: 0;
+        }
+
+        img {
+            @include imgw;
+        }
+
+        &.scroll-in-right {
+            transform: translateX(700px); // come from right
+            transition: all 0.8s ease-in-out;
+            position: relative;
+            opacity: 0;
+          
+            &.in-view {
+              opacity: 1;
+              transform: translateX(0);
+            }
+          }
+          
+    }
+    
+}
+
+.gt-hero-4 {
+    position: relative;
+
+    @include breakpoint (max-lg){
+        padding-top: 80px;
+    }
+
+    .contact-info {
+        @include flex;
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
+        gap: 12px;
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        right: 30px;
+
+        @include breakpoint (max-xxxl){
+            display: none;
+        }
+
+        .icon {
+            width: 50px;
+            height: 50px;
+            line-height: 50px;
+            text-align: center;
+            background-color: $gt-theme-color;
+            color: $gt-white;
+            border-radius: 50%;
+        }
+
+        .content {
+            span {
+                color: #696B72;
+            }
+
+            h3 {
+                a {
+                    color: $gt-white;
+                }
+            }
+        }
+    }
+
+    .gt-hero-image {
+        margin-left: -220px;
+
+        @include breakpoint (max-lg){
+           margin-left: 0;
+        }
+
+        img {
+            @include imgw;
+        }
+    }
+
+    .gt-hero-content {
+        margin-left: 50px;
+
+        @include breakpoint (max-xl){
+            margin-left: 0;
+        }
+
+        .gt-sub-title {
+            letter-spacing: 0.5px;
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 1;
+            color: $gt-theme-color;
+            display: inline-block;
+            margin-bottom: 15px;
+
+            @include breakpoint (max-md){
+               font-size: 16px;
+            }
+
+            @include breakpoint (max-xxs){
+               font-size: 15px;
+            }
+
+            img {
+                margin-right: 8px;
+            }
+        }
+
+        h1 {
+            color: $gt-white;
+            font-size: 72px;
+
+            @include breakpoint(max-xxl){
+                font-size: 57px;
+            }
+
+            @include breakpoint(max-lg){
+                font-size: 65px;
+            }
+
+            @include breakpoint(max-md){
+                font-size: 55px;
+            }
+
+            @include breakpoint(max-sm){
+                font-size: 43px;
+            }
+
+            @include breakpoint(max-xxs){
+                font-size: 32px;
+            }
+        }
+
+        p {
+            font-size: 18px;
+            font-weight: 400;
+            color: #FCFCFC;
+            opacity: .7;
+            margin-top: 20px;
+        }
+
+        .gt-theme-btn {
+            margin-top: 50px;
+
+            .gt-icon-btn {
+               
+                &::after {
+                    background-color: $gt-white;
+                }
+
+                i {
+                    display: inline-block;
+                }
+            }
+
+            &:hover {
+                color: $gt-header-color !important;
+
+                .gt-text-btn {
+                    color: #fff;
+                }
+            }
+        }
+
+        .gt-text-btn {
+            background-color: $gt-white;
+            color: $gt-theme-color;
+
+            &::after {
+                background-color: $gt-theme-color !important;
+            }
+
+             &:hover {
+                color: $gt-white;
+            }
+        }
+    }
+
+    .gt-line-shape-animation {
+        height: 28px;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 12;
+        background-size: cover;
+
+        @include breakpoint (max-xxl){
+            display: none;
+        }
+    }
+
+}
+
+.gt-hero-5 {
+    position: relative;
+
+    .bg-shape {
+        position: absolute;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        z-index: 9;
+
+        @include breakpoint (max-xxxl){
+           width: 900px;
+        }
+
+        @include breakpoint (max-xxl){
+            display: none;
+        }
+
+        img {
+            height: 100%;
+            width: 100%;
+        }
+    }
+
+    .video-btn {
+        width: 88px;
+        height: 88px;
+        line-height: 88px;
+        text-align: center;
+        display: inline-block;
+        background-color: $gt-theme-color;
+        color: #fff;
+        font-size: 18px;
+        font-weight: 600;
+        border-radius: 50%;
+        position: absolute;
+        bottom: 170px;
+        left: 56%;
+        transform: translateX(-50%);
+        z-index: 99;
+
+        @include breakpoint (max-md){
+           display: none;
+        }
+
+        &::before {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            content: "";
+            width: 184px;
+            height: 184px;
+            border-radius: 1000px;
+            background: rgba(217, 217, 217, 0.08);
+            transform: translate(-50%,-50%);
+        }
+    }
+
+    .array-button {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        display: grid;
+        z-index: 9;
+        gap: 10px;
+        
+        @include breakpoint (max-lg){
+            display: none;
+        }
+
+        .array-prev,.array-next {
+            width: 80px;
+            height: 80px;
+            line-height: 80px;
+            font-size: 24px;
+        }
+
+        .arry-prev {
+            background-color: $gt-theme-color;
+            color: $gt-header-color;
+        }
+  
+    }
+
+    .swiper-slide-active .hero-image {
+        -webkit-transform: scale(1.12);
+        -moz-transform: scale(1.12);
+        transform: scale(1.12);
+    }
+
+    .hero-image {
+        overflow: hidden;
+        position: absolute !important;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 1;
+        z-index: -2;
+        background-size: cover;
+        transform: scale(1);
+        -webkit-transition: all 8s ease-out 0s;
+        -moz-transition: all 8s ease-out 0s;
+        -ms-transition: all 8s ease-out 0s;
+        -o-transition: all 8s ease-out 0s;
+        transition: all 8s ease-out 0s;
+        
+        &::before {
+            @include breakpoint (max-xxl){
+                @include before;
+                background-color: #1D1D1D;
+                opacity: .5;
+            }
+        }
+    }
+
+    .gt-hero-content {
+        padding: 200px 0;
+        position: relative;
+        z-index: 9;
+        max-width: 650px;
+
+        @include breakpoint (max-xl){
+            padding: 180px 0 180px;
+        }
+
+        @include breakpoint (max-lg){
+            padding: 160px 0 160px;
+        }
+
+        @include breakpoint (max-md){
+            padding: 130px 0 130px;
+        }
+
+         @include breakpoint (max-xxs){
+            padding: 100px 0 100px;
+        }
+
+        .gt-sub-title {
+            letter-spacing: 0.5px;
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 1;
+            color: $gt-theme-color;
+            display: inline-block;
+            margin-bottom: 15px;
+
+            @include breakpoint (max-md){
+               font-size: 16px;
+            }
+
+            @include breakpoint (max-xxs){
+               font-size: 15px;
+            }
+
+            img {
+                margin-right: 8px;
+            }
+        }
+
+        h1 {
+            color: $gt-white;
+            font-size: 72px;
+
+            @include breakpoint(max-xxl){
+                font-size: 57px;
+            }
+
+            @include breakpoint(max-lg){
+                font-size: 65px;
+            }
+
+            @include breakpoint(max-md){
+                font-size: 55px;
+            }
+
+            @include breakpoint(max-sm){
+                font-size: 43px;
+            }
+
+            @include breakpoint(max-xxs){
+                font-size: 32px;
+            }
+        }
+
+        p {
+            font-size: 18px;
+            font-weight: 400;
+            color: #FCFCFC;
+            opacity: .7;
+            margin-top: 20px;
+            max-width: 615px;
+        }
+
+        .gt-theme-btn {
+            margin-top: 50px;
+
+            .gt-icon-btn {
+               
+                &::after {
+                    background-color: $gt-white;
+                }
+
+                i {
+                    display: inline-block;
+                }
+            }
+
+            &:hover {
+                color: $gt-header-color !important;
+
+                .gt-text-btn {
+                    color: #fff;
+                }
+            }
+        }
+
+        .gt-text-btn {
+            background-color: $gt-white;
+            color: $gt-theme-color;
+
+            &::after {
+                background-color: $gt-theme-color !important;
+            }
+
+             &:hover {
+                color: $gt-white;
+            }
+        }
+    }
+
+    .social-text {
+        @include flex;
+        gap: 25px;
+        background-color: $gt-white;
+        padding: 30px 29px;
+        position: absolute;
+        top: 0;
+        right: 0;
+        z-index: 9;
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
+
+         @include breakpoint (max-xxl){
+            display: none;
+        }
+
+        li {
+            font-size: 18px;
+            font-weight: 600;
+            color: #1D1D1D;
+            font-family: $gt-heading-font;
+
+            a {
+                color: #1D1D1D;
+
+                &:hover {
+                    color: $gt-theme-color;
+                }
+            }
+        }
+    }
+
+    .container-fluid {
+        padding: 0 155px;
+
+        @include breakpoint (max-xxxl){
+            padding: 0 50px;
+        }
+
+        @include breakpoint (max-xxl){
+            padding: 0 40px;
+        }
+
+        @include breakpoint (max-xl){
+            padding: 0 30px;
+        }
+
+        @include breakpoint (max-xxs){
+            padding: 0 15px;
+        }
+    }
+}

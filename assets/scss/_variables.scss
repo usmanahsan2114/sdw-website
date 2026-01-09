@@ -1,0 +1,23 @@
+
+:root {
+    
+    --gt-body: #fff;
+    --gt-black: #000;
+    --gt-white: #fff;
+    --gt-theme: #18bed2;
+    --gt-header: #1D1D1D;
+    --gt-text: #595959;
+    --gt-border: #FCFCFC;
+    --gt-bg: #F2F2F2;
+    --gt-box-shadow: 0px 1px 14px 0px rgba(0, 0, 0, 0.13);
+}
+
+// Theme Color - Defualt Colors
+$gt-black: var(--gt-black);
+$gt-white: var(--gt-white);
+$gt-theme-color: var(--gt-theme);
+$gt-text-color: var(--gt-text);
+$gt-header-color: var(--gt-header);
+$gt-border-color: var(--gt-border);
+$gt-bg-color: var(--gt-bg);
+$gt-shadow: var(--gt-box-shadow);
